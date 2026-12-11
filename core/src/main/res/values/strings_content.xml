@@ -238,6 +238,12 @@
     <string name="content_no_channels_here">No channels here.</string>
     <!-- Translators: Empty-state message when a channel search returns no results. "query" is the user\'s search text. -->
     <string name="content_no_channels_found">No channels found for \u201c<xliff:g id="query">%1$s</xliff:g>\u201d</string>
+    <!-- Translators: Measured channel latency beside the channel name. "value" is a number of milliseconds. "ms" means milliseconds. -->
+    <string name="content_live_latency_ms"><xliff:g id="value">%1$d</xliff:g> ms</string>
+    <!-- Translators: Shown beside a channel name while its latency is still being measured. -->
+    <string name="content_live_latency_measuring">\u2026</string>
+    <!-- Translators: Shown beside a channel name whose stream could not be reached. A dash. -->
+    <string name="content_live_latency_unreachable">\u2014</string>
     <!-- Translators: Opens and labels the channel EPG matching flow. -->
     <string name="content_match_epg">Match EPG</string>
     <!-- Translators: Catch-up playback title showing which channel. "channel" is the channel name. -->

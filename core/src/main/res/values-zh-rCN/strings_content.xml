@@ -123,6 +123,9 @@
     <string name="content_remove_history">从观看记录中移除</string>
     <string name="content_no_channels_here">这里没有频道。</string>
     <string name="content_no_channels_found">未找到与“<xliff:g id="query">%1$s</xliff:g>”相关的频道</string>
+    <string name="content_live_latency_ms"><xliff:g id="value">%1$d</xliff:g> 毫秒</string>
+    <string name="content_live_latency_measuring">…</string>
+    <string name="content_live_latency_unreachable">—</string>
     <string name="content_match_epg">匹配电子节目指南（EPG）</string>
     <string name="content_catchup_title">回看 · <xliff:g id="channel">%1$s</xliff:g></string>
     <string name="content_rewind_at">回退 · <xliff:g id="time">%1$s</xliff:g></string>

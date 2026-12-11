@@ -378,6 +378,17 @@ val dataModule = module {
     // Who currently holds a stream on which playlist. Multiview tiles and recordings spend the same
     // provider connections, so both count against one register.
     single { tv.own.owntv.core.live.OpenStreamRegistry() }
+    // Per-channel latency for the channel list: asked for by the rows on screen, never for the whole
+    // playlist, and never on a playlist with no spare connection (see the class doc).
+    single { tv.own.owntv.core.live.ChannelLatencyProbe(get()) }
+    single {
+        tv.own.owntv.core.live.ChannelLatencyStore(
+            get(),
+            get(),
+            get(),
+            kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.SupervisorJob() + kotlinx.coroutines.Dispatchers.Default),
+        )
+    }
     // What the user is actually watching. Separate from the register above on purpose — see the
     // class doc: that one is the connection budget, this one is a playback signal.
     single { tv.own.owntv.core.live.WatchSession() }
