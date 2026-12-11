@@ -19,7 +19,9 @@ enum class AppFontFamily {
 /** App-only text scaling. Android's system font scale remains the base and is multiplied by this. */
 object UiFontScale {
     const val MIN = 60
-    const val MAX = 140
+    /** 200, not 140: TV text is read from across a room and 140 ran out of headroom. 100 stays the
+     *  default, so existing profiles are unchanged until the user moves the stepper. */
+    const val MAX = 200
     const val DEFAULT = 100
     const val STEP = 5
 
