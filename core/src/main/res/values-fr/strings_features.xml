@@ -137,8 +137,8 @@
     <string name="update_not_enough_space">Espace de stockage insuffisant pour la mise à jour. Libérez environ <xliff:g id="size">%1$s</xliff:g>, puis réessayez.</string>
     <string name="update_damaged_download">La mise à jour n’a pas été téléchargée entièrement. Vérifiez votre connexion, puis réessayez.</string>
     <string name="update_install_rejected">Le programme d’installation du système a refusé la mise à jour : <xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">OwnTV v<xliff:g id="available">%1$s</xliff:g> est prêt (vous utilisez la v<xliff:g id="current">%2$s</xliff:g>).</string>
-    <string name="recovery_title">OwnTV n’a pas pu ouvrir sa base de données</string>
+    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g> est prêt (vous utilisez la v<xliff:g id="current">%2$s</xliff:g>).</string>
+    <string name="recovery_title">MyTV n’a pas pu ouvrir sa base de données</string>
     <string name="recovery_data_safe_full">Vos profils, vos listes de lecture, vos favoris et votre historique N’ONT PAS été supprimés — il s’agit de l’échec d’une mise à niveau de la base de données et les données se trouvent toujours sur cet appareil.\n\nVeuillez signaler ce problème afin qu’il puisse être corrigé et incluez le message ci-dessous.</string>
     <string name="recovery_retry">Réessayer</string>
     <string name="recovery_backup_hint">Si vous avez un fichier de sauvegarde, vous pouvez réinitialiser l’application, puis restaurer vos données à partir de ce fichier. La réinitialisation supprime tout ce qui est stocké sur cet appareil.</string>
@@ -200,7 +200,7 @@
     <string name="home_trending_unavailable">Cette version n’est plus disponible</string>
     <string name="recording_notification_title">Enregistrement</string>
     <string name="auto_start_notification_channel">Démarrage auto au réveil</string>
-    <string name="auto_start_notification_text">OwnTV s’ouvre quand le téléviseur se réveille</string>
+    <string name="auto_start_notification_text">MyTV s’ouvre quand le téléviseur se réveille</string>
     <string name="recording_failed_no_space">Arrêté : plus d’espace disponible</string>
     <string name="recording_failed_no_connection">Aucune connexion disponible chez votre fournisseur</string>
     <string name="recording_failed_clash">Un autre enregistrement utilisait la connexion</string>
@@ -241,14 +241,14 @@
     <string name="settings_recording_pre_roll_description">Commencer ce temps avant l’heure annoncée, pour qu’un guide un peu en avance ne rate pas le début.</string>
     <string name="settings_recording_post_roll">Continuer après la fin</string>
     <string name="settings_recording_post_roll_description">Continuer ce temps après l’heure de fin annoncée, pour qu’un programme qui déborde ne soit pas coupé.</string>
-    <string name="settings_recording_timers_inexact">Cet appareil n’autorise pas OwnTV à programmer des alarmes exactes, donc un enregistrement peut démarrer avec quelques minutes de retard. Les enregistrements commencent plus tôt pour compenser.</string>
+    <string name="settings_recording_timers_inexact">Cet appareil n’autorise pas MyTV à programmer des alarmes exactes, donc un enregistrement peut démarrer avec quelques minutes de retard. Les enregistrements commencent plus tôt pour compenser.</string>
     <plurals name="recording_minutes">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> minute</item>
         <item quantity="many"><xliff:g id="count">%1$d</xliff:g> minutes</item>
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> minutes</item>
     </plurals>
     <string name="recording_failed_encrypted">Cette chaîne est chiffrée et ne peut pas être enregistrée</string>
-    <string name="recording_failed_drm">Cette chaîne est protégée par DRM : elle peut être regardée mais pas enregistrée. La protection vient de votre fournisseur, pas d\'OwnTV.</string>
+    <string name="recording_failed_drm">Cette chaîne est protégée par DRM : elle peut être regardée mais pas enregistrée. La protection vient de votre fournisseur, pas d\'MyTV.</string>
     <string name="recording_failed_metered">Non enregistré sur les données mobiles</string>
     <string name="recording_card_empty_title">Aucun enregistrement pour l’instant</string>
     <string name="recording_card_body">Choisissez un programme dans le guide TV puis Enregistrer, ou faites un appui long sur une chaîne et programmez une heure. Il arrive ici, même pendant que vous regardez autre chose.</string>
@@ -518,7 +518,7 @@
     <string name="sports_live_refresh_description">Seulement quand un écran sport ou un score est affiché</string>
     <string name="sports_about">À propos des données sportives</string>
     <string name="sports_about_summary">Scores : ESPN · chaînes : votre playlist et votre programme</string>
-    <string name="sports_alerts_when_closed">Alertes quand OwnTV est fermé</string>
+    <string name="sports_alerts_when_closed">Alertes quand MyTV est fermé</string>
     <string name="sports_alerts_when_closed_description">Demande une seule fois l’autorisation des notifications</string>
     <string name="sports_alert_me_about">M’alerter pour</string>
     <string name="sports_kind_goals">Buts et wickets</string>
@@ -529,7 +529,7 @@
     <string name="sports_live_card">Carte de score en direct</string>
     <string name="sports_live_card_offer">Proposer une carte de score en direct</string>
     <string name="sports_live_card_description">Mise à jour toutes les 30 s jusqu’à la fin ; à lancer depuis un match</string>
-    <string name="sports_alerts_footnote">Quand OwnTV est fermé, les alertes arrivent en général en moins d’une minute. Si le téléphone reste longtemps immobile écran éteint, Android peut les retenir jusqu’à environ 15 minutes. La carte de score en direct n’est pas retenue.</string>
+    <string name="sports_alerts_footnote">Quand MyTV est fermé, les alertes arrivent en général en moins d’une minute. Si le téléphone reste longtemps immobile écran éteint, Android peut les retenir jusqu’à environ 15 minutes. La carte de score en direct n’est pas retenue.</string>
     <string name="sports_search_teams">Rechercher équipes, joueurs, championnats</string>
     <string name="sports_suggested">Suggestions d’après ce que vous regardez</string>
     <plurals name="sports_watched_matches">
@@ -539,7 +539,7 @@
     </plurals>
     <string name="sports_league_label">Championnat</string>
     <string name="sports_no_playlist_title">Ajoutez une playlist pour regarder les matchs</string>
-    <string name="sports_no_playlist_body">Scores, classements et alertes fonctionnent sans. Avec une playlist, OwnTV trouve toutes les chaînes qui diffusent ce match.</string>
+    <string name="sports_no_playlist_body">Scores, classements et alertes fonctionnent sans. Avec une playlist, MyTV trouve toutes les chaînes qui diffusent ce match.</string>
     <string name="sports_add_playlist">Ajouter une playlist</string>
     <string name="sports_home_row">Sport en direct</string>
     <string name="sports_home_row_description">Matchs suivis, quand l’un est en direct ou sur le point de commencer</string>
@@ -549,7 +549,7 @@
     <string name="sports_sport_buttons">Boutons de sport</string>
     <string name="sports_sport_buttons_mine">Mes sports</string>
     <string name="sports_sport_buttons_all">Tous les sports</string>
-    <string name="sports_sport_buttons_description">Mes sports : uniquement vos choix. Tous les sports : chaque championnat connu d’OwnTV, plus long à charger.</string>
+    <string name="sports_sport_buttons_description">Mes sports : uniquement vos choix. Tous les sports : chaque championnat connu d’MyTV, plus long à charger.</string>
     <string name="sports_auto_rebuild">Reconstruction automatique</string>
     <string name="sports_auto_rebuild_description">Fréquence à laquelle les scores, les détails des matchs et les classements sont récupérés automatiquement</string>
     <plurals name="sports_auto_rebuild_hours">

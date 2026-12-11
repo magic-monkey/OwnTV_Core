@@ -42,7 +42,7 @@
     <string name="content_genre_scifi">خيال علمي</string>
     <string name="content_genre_series">مسلسلات</string>
     <string name="content_genre_sport">رياضة</string>
-    <string name="content_exit_owntv">هل تريد الخروج من OwnTV؟</string>
+    <string name="content_exit_owntv">هل تريد الخروج من MyTV؟</string>
     <string name="content_exit_confirmation">هل أنت متأكد من رغبتك في إغلاق التطبيق؟</string>
     <string name="content_restore_incomplete_title">لم تكتمل عملية الاستعادة</string>
     <string name="content_restore_incomplete_message">أُغلق التطبيق أثناء استعادة <xliff:g id="description">%1$s</xliff:g>، لذا قد يكون بعض المحتوى مفقودًا. لم يُحذف شيء — نفّذ عملية الاستعادة نفسها مجددًا من الإعدادات ← النسخ الاحتياطي والاستعادة لإكمال الباقي.</string>
@@ -210,7 +210,7 @@
     <string name="content_storage_choose_folder">اختيار مجلد آخر…</string>
     <string name="content_storage_chosen_folder">المجلد المختار</string>
     <string name="content_storage_folder_lost">لم يعد هذا المجلد متاحًا. اخترهُ مرة أخرى، أو اختر مجلدًا آخر.</string>
-    <string name="content_storage_folder_fallback">مجلد التنزيلات غير متاح الآن، لذا تُحفظ التنزيلات في مجلد OwnTV الخاص حتى يعود.</string>
+    <string name="content_storage_folder_fallback">مجلد التنزيلات غير متاح الآن، لذا تُحفظ التنزيلات في مجلد MyTV الخاص حتى يعود.</string>
     <string name="content_downloads_queued">في قائمة الانتظار…</string>
     <string name="content_downloads_failed_group">الفاشلة</string>
     <string name="content_downloads_play">تشغيل</string>
@@ -318,7 +318,7 @@
     <string name="content_epg_favourite">إضافة إلى المفضّلة</string>
     <string name="content_epg_unfavourite">إزالة من المفضّلة</string>
     <string name="content_epg_player_choice_description">عيّن اختيارًا دائمًا من الإعدادات › مشاهدة البث الفائت.</string>
-    <string name="content_epg_own_player">مشغّل OwnTV</string>
+    <string name="content_epg_own_player">مشغّل MyTV</string>
     <string name="content_epg_external_player">مشغّل خارجي</string>
     <string name="content_epg_time_offset">إزاحة توقيت دليل البرامج الإلكتروني</string>
     <string name="content_epg_shift_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="minutes">%2$s</xliff:g>د</string>

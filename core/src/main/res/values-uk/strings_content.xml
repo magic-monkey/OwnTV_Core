@@ -42,7 +42,7 @@
     <string name="content_genre_scifi">Фантастика</string>
     <string name="content_genre_series">Серіали</string>
     <string name="content_genre_sport">Спорт</string>
-    <string name="content_exit_owntv">Вийти з OwnTV?</string>
+    <string name="content_exit_owntv">Вийти з MyTV?</string>
     <string name="content_exit_confirmation">Справді закрити застосунок?</string>
     <string name="content_restore_incomplete_title">Відновлення не завершилося</string>
     <string name="content_restore_incomplete_message">Застосунок закрився під час відновлення <xliff:g id="description">%1$s</xliff:g>, тож чогось може бракувати. Нічого не видалено — запустіть те саме відновлення ще раз у «Налаштування → Резервне копіювання й відновлення», щоб заповнити решту.</string>
@@ -197,7 +197,7 @@
     <string name="content_storage_choose_folder">Вибрати іншу папку…</string>
     <string name="content_storage_chosen_folder">Вибрана папка</string>
     <string name="content_storage_folder_lost">Ця папка більше недоступна. Виберіть її знову або іншу.</string>
-    <string name="content_storage_folder_fallback">Ваша папка для завантажень зараз недоступна, тому завантаження зберігаються у власну папку OwnTV, доки вона не повернеться.</string>
+    <string name="content_storage_folder_fallback">Ваша папка для завантажень зараз недоступна, тому завантаження зберігаються у власну папку MyTV, доки вона не повернеться.</string>
     <string name="content_downloads_queued">У черзі…</string>
     <string name="content_downloads_failed_group">Невдалі</string>
     <string name="content_downloads_play">Відтворити</string>
@@ -298,7 +298,7 @@
     <string name="content_epg_favourite">В обране</string>
     <string name="content_epg_unfavourite">Прибрати з обраного</string>
     <string name="content_epg_player_choice_description">Постійний вибір можна задати в «Налаштування › Архів».</string>
-    <string name="content_epg_own_player">Плеєр OwnTV</string>
+    <string name="content_epg_own_player">Плеєр MyTV</string>
     <string name="content_epg_external_player">Зовнішній плеєр</string>
     <string name="content_epg_time_offset">Зсув часу EPG</string>
     <string name="content_epg_shift_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="minutes">%2$s</xliff:g>хв</string>

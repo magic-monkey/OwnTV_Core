@@ -137,8 +137,8 @@
     <string name="update_not_enough_space">Espaço de armazenamento insuficiente para a atualização. Liberte cerca de <xliff:g id="size">%1$s</xliff:g> e tente novamente.</string>
     <string name="update_damaged_download">A atualização não foi transferida por completo. Verifique a sua ligação e tente novamente.</string>
     <string name="update_install_rejected">O instalador do sistema recusou a atualização: <xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">OwnTV v<xliff:g id="available">%1$s</xliff:g> está pronta (tem a v<xliff:g id="current">%2$s</xliff:g>).</string>
-    <string name="recovery_title">OwnTV não conseguiu abrir a respetiva base de dados</string>
+    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g> está pronta (tem a v<xliff:g id="current">%2$s</xliff:g>).</string>
+    <string name="recovery_title">MyTV não conseguiu abrir a respetiva base de dados</string>
     <string name="recovery_data_safe_full">Os seus perfis, listas de reprodução, favoritos e histórico NÃO foram eliminados — trata-se de uma falha na atualização da base de dados e os dados continuam neste dispositivo.\n\nComunique este problema para que possa ser corrigido e inclua a mensagem abaixo.</string>
     <string name="recovery_retry">Tentar novamente</string>
     <string name="recovery_backup_hint">Se tiver um ficheiro de cópia de segurança, pode repor a aplicação e restaurá-lo posteriormente. A reposição apaga tudo o que está guardado neste dispositivo.</string>
@@ -200,7 +200,7 @@
     <string name="home_trending_unavailable">Esta versão já não está disponível</string>
     <string name="recording_notification_title">A gravar</string>
     <string name="auto_start_notification_channel">Iniciar ao despertar</string>
-    <string name="auto_start_notification_text">O OwnTV abre quando a TV desperta</string>
+    <string name="auto_start_notification_text">O MyTV abre quando a TV desperta</string>
     <string name="recording_failed_no_space">Parado: sem espaço livre</string>
     <string name="recording_failed_no_connection">Nenhuma ligação livre do seu fornecedor</string>
     <string name="recording_failed_clash">Outra gravação estava a usar a ligação</string>
@@ -241,14 +241,14 @@
     <string name="settings_recording_pre_roll_description">Começar este tempo antes da hora indicada, para que um guia um pouco adiantado não perca o início.</string>
     <string name="settings_recording_post_roll">Continuar após o fim</string>
     <string name="settings_recording_post_roll_description">Continuar este tempo depois da hora de fim indicada, para que um programa que se prolongue não seja cortado.</string>
-    <string name="settings_recording_timers_inexact">Este dispositivo não permite que o OwnTV defina alarmes exactos, por isso uma gravação pode começar alguns minutos atrasada. As gravações começam mais cedo para compensar.</string>
+    <string name="settings_recording_timers_inexact">Este dispositivo não permite que o MyTV defina alarmes exactos, por isso uma gravação pode começar alguns minutos atrasada. As gravações começam mais cedo para compensar.</string>
     <plurals name="recording_minutes">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> minuto</item>
         <item quantity="many"><xliff:g id="count">%1$d</xliff:g> minutos</item>
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> minutos</item>
     </plurals>
     <string name="recording_failed_encrypted">Este canal é encriptado e não pode ser gravado</string>
-    <string name="recording_failed_drm">Este canal está protegido por DRM, pelo que pode ser visto mas não gravado. A proteção vem do seu fornecedor, não do OwnTV.</string>
+    <string name="recording_failed_drm">Este canal está protegido por DRM, pelo que pode ser visto mas não gravado. A proteção vem do seu fornecedor, não do MyTV.</string>
     <string name="recording_failed_metered">Não gravado com dados móveis</string>
     <string name="recording_card_empty_title">Ainda nada gravado</string>
     <string name="recording_card_body">Escolha um programa no guia de TV e selecione Gravar, ou mantenha premido um canal e agende uma hora. A gravação aparece aqui, mesmo enquanto vê outra coisa.</string>
@@ -518,7 +518,7 @@
     <string name="sports_live_refresh_description">Só enquanto um ecrã de desporto ou um resultado estiver visível</string>
     <string name="sports_about">Sobre os dados de desporto</string>
     <string name="sports_about_summary">Resultados: ESPN · canais: a sua lista e o seu guia</string>
-    <string name="sports_alerts_when_closed">Alertas com o OwnTV fechado</string>
+    <string name="sports_alerts_when_closed">Alertas com o MyTV fechado</string>
     <string name="sports_alerts_when_closed_description">Pede autorização de notificações uma vez</string>
     <string name="sports_alert_me_about">Alertar sobre</string>
     <string name="sports_kind_goals">Golos e wickets</string>
@@ -529,7 +529,7 @@
     <string name="sports_live_card">Cartão de resultado em direto</string>
     <string name="sports_live_card_offer">Oferecer cartão de resultado em direto</string>
     <string name="sports_live_card_description">Atualiza a cada 30 s até ao fim; inicia-o a partir de um jogo</string>
-    <string name="sports_alerts_footnote">Com o OwnTV fechado, os alertas chegam normalmente em menos de um minuto. Se o telemóvel estiver parado com o ecrã desligado durante muito tempo, o Android pode atrasá-los até cerca de 15 minutos. O cartão de resultado em direto não é atrasado.</string>
+    <string name="sports_alerts_footnote">Com o MyTV fechado, os alertas chegam normalmente em menos de um minuto. Se o telemóvel estiver parado com o ecrã desligado durante muito tempo, o Android pode atrasá-los até cerca de 15 minutos. O cartão de resultado em direto não é atrasado.</string>
     <string name="sports_search_teams">Pesquisar equipas, jogadores, ligas</string>
     <string name="sports_suggested">Sugestões com base no que vê</string>
     <plurals name="sports_watched_matches">
@@ -539,7 +539,7 @@
     </plurals>
     <string name="sports_league_label">Liga</string>
     <string name="sports_no_playlist_title">Adicione uma lista para ver os jogos</string>
-    <string name="sports_no_playlist_body">Resultados, classificações e alertas funcionam sem ela. Com uma lista, o OwnTV encontra todos os canais que transmitem este jogo.</string>
+    <string name="sports_no_playlist_body">Resultados, classificações e alertas funcionam sem ela. Com uma lista, o MyTV encontra todos os canais que transmitem este jogo.</string>
     <string name="sports_add_playlist">Adicionar lista</string>
     <string name="sports_home_row">Desporto em direto</string>
     <string name="sports_home_row_description">Jogos seguidos, enquanto um está em direto ou prestes a começar</string>
@@ -549,7 +549,7 @@
     <string name="sports_sport_buttons">Botões de desportos</string>
     <string name="sports_sport_buttons_mine">Os meus desportos</string>
     <string name="sports_sport_buttons_all">Todos os desportos</string>
-    <string name="sports_sport_buttons_description">Os meus desportos: só o que escolheu. Todos os desportos: todas as ligas que o OwnTV conhece, o que demora mais a carregar.</string>
+    <string name="sports_sport_buttons_description">Os meus desportos: só o que escolheu. Todos os desportos: todas as ligas que o MyTV conhece, o que demora mais a carregar.</string>
     <string name="sports_auto_rebuild">Reconstrução automática</string>
     <string name="sports_auto_rebuild_description">Com que frequência resultados, detalhes dos jogos e classificações são obtidos de novo automaticamente</string>
     <plurals name="sports_auto_rebuild_hours">

@@ -31,7 +31,7 @@
     <string name="settings_static">Статическое</string>
     <string name="settings_dynamic">Динамическое</string>
     <string name="settings_use_proxy">Использовать прокси</string>
-    <string name="settings_proxy_description">Направлять весь трафик OwnTV и воспроизведение через HTTP-прокси.</string>
+    <string name="settings_proxy_description">Направлять весь трафик MyTV и воспроизведение через HTTP-прокси.</string>
     <string name="settings_host">Хост</string>
     <string name="settings_proxy_host_hint">proxy.example.com</string>
     <string name="settings_port">Порт</string>
@@ -148,15 +148,15 @@
         <item quantity="other">осталось <xliff:g id="remaining">%1$d</xliff:g> / <xliff:g id="limit">%2$d</xliff:g></item>
     </plurals>
     <string name="settings_metadata_active_source">Активный источник</string>
-    <string name="settings_metadata_shared_worker_description">OwnTV Worker · без настройки</string>
+    <string name="settings_metadata_shared_worker_description">MyTV Worker · без настройки</string>
     <string name="settings_metadata_connection">Подключение</string>
     <string name="settings_metadata_remote_advanced">Получить расширенные данные TMDB</string>
     <string name="settings_metadata_remote_advanced_description">Используйте свой ключ API TMDB или собственный Worker вместо общего сервиса по умолчанию.</string>
     <string name="settings_metadata_key_label">Ключ</string>
     <string name="settings_metadata_server_label">Сервер</string>
     <string name="settings_metadata_clear_advanced_title">Перестать использовать свой ключ?</string>
-    <string name="settings_metadata_clear_advanced_message">Ваш ключ API TMDB и адрес вашего сервера будут удалены с этого устройства, а OwnTV вернётся к встроенному общему сервису с его дневной долей.</string>
-    <string name="settings_metadata_fair_share">Встроенный сервис метаданных используется всеми пользователями OwnTV, поэтому каждое устройство получает собственную дневную долю. Если вы израсходуете свою долю, постеры и описания приостановятся до её обновления — информация из вашего собственного плейлиста продолжит работать как обычно. Собственный ключ API TMDB или сервер снимает это ограничение: он бесплатный, а у личного ключа практически нет лимита.</string>
+    <string name="settings_metadata_clear_advanced_message">Ваш ключ API TMDB и адрес вашего сервера будут удалены с этого устройства, а MyTV вернётся к встроенному общему сервису с его дневной долей.</string>
+    <string name="settings_metadata_fair_share">Встроенный сервис метаданных используется всеми пользователями MyTV, поэтому каждое устройство получает собственную дневную долю. Если вы израсходуете свою долю, постеры и описания приостановятся до её обновления — информация из вашего собственного плейлиста продолжит работать как обычно. Собственный ключ API TMDB или сервер снимает это ограничение: он бесплатный, а у личного ключа практически нет лимита.</string>
     <string name="settings_metadata_limit_reached">Дневная доля метаданных израсходована — добавьте собственный ключ TMDB в разделе «Настройки → Метаданные», чтобы снять это ограничение.</string>
     <string name="settings_metadata_language">Язык метаданных</string>
     <string name="settings_metadata_language_description">Язык описаний, жанров и названий из TMDB. Поля, которые TMDB не перевёл, останутся на английском. Подробности кэшируются для каждого языка, поэтому переключение обратно происходит мгновенно.</string>
@@ -259,9 +259,9 @@
     <string name="settings_audio_passthrough">Прямая передача Dolby и DTS</string>
     <string name="settings_audio_passthrough_description">Вкл.: Dolby и DTS передаются без декодирования на телевизор, саундбар или ресивер, если он сообщает, что может их воспроизвести (ExoPlayer). Выкл.: приложение декодирует их само, по-прежнему в объёмном звуке, где это позволяет «Объёмный звук». mpv всегда декодирует. Не используется, пока работает «Ночной режим» или «Выравнивание громкости».</string>
     <string name="settings_ffmpeg_audio">Звук через FFmpeg в ExoPlayer</string>
-    <string name="settings_ffmpeg_audio_description">Вкл.: ExoPlayer может декодировать и звук, для которого на устройстве нет декодера, например DTS, TrueHD или MP2. Собственные декодеры устройства по-прежнему имеют приоритет. Выкл.: ExoPlayer использует только декодеры устройства. mpv всегда декодирует через FFmpeg. При изменении OwnTV перезапустится.</string>
+    <string name="settings_ffmpeg_audio_description">Вкл.: ExoPlayer может декодировать и звук, для которого на устройстве нет декодера, например DTS, TrueHD или MP2. Собственные декодеры устройства по-прежнему имеют приоритет. Выкл.: ExoPlayer использует только декодеры устройства. mpv всегда декодирует через FFmpeg. При изменении MyTV перезапустится.</string>
     <string name="settings_line_ffmpeg_audio">Для звука, который устройство не может декодировать</string>
-    <string name="settings_ffmpeg_audio_restart_message">Аудиодекодер сменится после перезапуска OwnTV.</string>
+    <string name="settings_ffmpeg_audio_restart_message">Аудиодекодер сменится после перезапуска MyTV.</string>
     <string name="settings_night_mode">Ночной режим</string>
     <string name="settings_night_mode_description">Приглушает громкие сцены и усиливает тихие диалоги — для просмотра на малой громкости.</string>
     <string name="settings_volume_leveling">Выравнивание громкости</string>
@@ -289,15 +289,15 @@
     <string name="settings_player_zoom">Масштаб плеера</string>
     <string name="settings_app_group">Приложение</string>
     <string name="settings_app_startup">Запуск приложения</string>
-    <string name="settings_app_startup_description">Какой экран OwnTV открывает при запуске</string>
+    <string name="settings_app_startup_description">Какой экран MyTV открывает при запуске</string>
     <string name="settings_check_updates">Проверить обновления</string>
     <string name="settings_check_updates_description">Получить последнюю версию из GitHub Releases</string>
     <string name="settings_update_startup">Проверять обновления при запуске</string>
     <string name="settings_update_startup_description">Искать новую версию при открытии приложения</string>
     <string name="settings_auto_start_boot">Автозапуск при включении</string>
-    <string name="settings_auto_start_boot_description">Открывать OwnTV при включении телевизора</string>
+    <string name="settings_auto_start_boot_description">Открывать MyTV при включении телевизора</string>
     <string name="settings_auto_start_wake">Автозапуск при пробуждении</string>
-    <string name="settings_auto_start_wake_description">Открывать OwnTV, когда телевизор выходит из спящего режима</string>
+    <string name="settings_auto_start_wake_description">Открывать MyTV, когда телевизор выходит из спящего режима</string>
     <string name="settings_auto_start_needs_overlay">Нужно разрешение «Поверх других приложений»</string>
     <string name="settings_about">О приложении</string>
     <string name="settings_live_latency">Задержка прямого эфира</string>
@@ -514,7 +514,7 @@
     <string name="settings_open_subtitles_api_key">Ключ API приложения OpenSubtitles</string>
     <string name="settings_worker_server_url">URL-адрес Worker / сервера</string>
     <string name="settings_shared">Общий</string>
-    <string name="settings_open_subtitles_access_priority">Оставьте оба поля пустыми, чтобы использовать общий Worker OwnTV. Свой URL-адрес Worker имеет приоритет над прямым ключом API. Сеансы учётной записи остаются отдельными для каждого профиля.</string>
+    <string name="settings_open_subtitles_access_priority">Оставьте оба поля пустыми, чтобы использовать общий Worker MyTV. Свой URL-адрес Worker имеет приоритет над прямым ключом API. Сеансы учётной записи остаются отдельными для каждого профиля.</string>
     <string name="settings_remove_custom_access">Удалить свой доступ</string>
     <string name="settings_preferred_audio_language">Предпочитаемый язык звука</string>
     <string name="settings_audio_sync">Синхронизация звука</string>
@@ -600,7 +600,7 @@
     <string name="settings_guide_synced">Программа передач синхронизирована</string>
     <string name="settings_guide_sync_failed">Не удалось синхронизировать программу передач</string>
     <string name="settings_restore_remote_title">Восстановление с другого устройства</string>
-    <string name="settings_restore_remote_description">На любом устройстве с браузером в той же сети Wi-Fi — телефоне, компьютере или другом телевизоре — отсканируйте QR-код (или откройте адрес), введите этот PIN, выберите файл резервной копии OwnTV и отправьте его. Затем здесь выберите, что восстановить.</string>
+    <string name="settings_restore_remote_description">На любом устройстве с браузером в той же сети Wi-Fi — телефоне, компьютере или другом телевизоре — отсканируйте QR-код (или откройте адрес), введите этот PIN, выберите файл резервной копии MyTV и отправьте его. Затем здесь выберите, что восстановить.</string>
     <string name="settings_try_again">Повторить</string>
     <string name="settings_new_pin">Начать заново с новым PIN</string>
     <string name="settings_download_remote_title">Загрузка на другое устройство</string>
@@ -615,7 +615,7 @@
     <string name="settings_catchup_timezone_automatic">Автоматически</string>
     <string name="settings_catchup_timezone_device">Устройство</string>
     <string name="settings_catchup_player_ask">Всегда спрашивать</string>
-    <string name="settings_catchup_player_internal">Плеер OwnTV</string>
+    <string name="settings_catchup_player_internal">Плеер MyTV</string>
     <string name="settings_catchup_player_external">Внешний плеер</string>
     <string name="settings_download_folder_title">Выберите папку для загрузок</string>
     <string name="settings_pick_background_title">Выберите фоновое изображение</string>
@@ -761,9 +761,9 @@
     <string name="settings_sources_ignore_limit">Не учитывать лимит подключений</string>
     <string name="settings_sources_ignore_limit_on">Лимит подключений не учитывается: мультиэкран и записи могут открыть больше потоков, чем указано для этого плейлиста. Если провайдер отклонит поток, об этом по-прежнему будет сообщено.</string>
     <string name="settings_sources_probe_title">Проверить этот плейлист?</string>
-    <string name="settings_sources_probe_warning">Многие провайдеры не сообщают, сколько каналов можно смотреть одновременно, поэтому OwnTV выясняет это, открывая несколько каналов и наблюдая, какие из них продолжают работать. Всё, что сейчас воспроизводится, остановится, и это может занять до двух минут.</string>
+    <string name="settings_sources_probe_warning">Многие провайдеры не сообщают, сколько каналов можно смотреть одновременно, поэтому MyTV выясняет это, открывая несколько каналов и наблюдая, какие из них продолжают работать. Всё, что сейчас воспроизводится, остановится, и это может занять до двух минут.</string>
     <string name="settings_sources_probe_running">Проверяем, сколько каналов разрешает этот провайдер… (<xliff:g id="current">%1$d</xliff:g> из <xliff:g id="total">%2$d</xliff:g>)</string>
-    <string name="settings_sources_probe_unknown">OwnTV не смог определить, сколько каналов разрешает этот провайдер.</string>
+    <string name="settings_sources_probe_unknown">MyTV не смог определить, сколько каналов разрешает этот провайдер.</string>
     <string name="settings_sources_probe_skip">Пропустить</string>
     <string name="settings_sources_auto_refresh">⟳ <xliff:g id="mode">%1$s</xliff:g></string>
     <string name="settings_sources_default">ПО УМОЛЧАНИЮ</string>
@@ -1038,7 +1038,7 @@
     <string name="settings_move_category_keep">Также оставить в категории «<xliff:g id="name">%1$s</xliff:g>»</string>
     <string name="settings_move_category_action">Переместить</string>
     <string name="settings_dns_description">Использовать пользовательский DNS-сервер для разрешения доменных имён</string>
-    <string name="settings_dns_toggle_description">Обрабатывать все запросы OwnTV на разрешение доменных имён через пользовательский DNS-сервер.</string>
+    <string name="settings_dns_toggle_description">Обрабатывать все запросы MyTV на разрешение доменных имён через пользовательский DNS-сервер.</string>
     <string name="settings_dns_use_custom">Использовать пользовательский DNS</string>
     <string name="settings_dns_server_missing">Пользовательский DNS включён, но сервер не настроен. Введите адрес сервера и выберите «Сохранить» либо отключите эту функцию.</string>
     <string name="settings_dns_server">DNS-сервер</string>
@@ -1084,7 +1084,7 @@
     <string name="settings_live_preroll">Предварительная буферизация прямых эфиров</string>
     <string name="settings_live_preroll_description">Собирает такой объём видео перед началом воспроизведения канала прямого эфира и ещё раз после прерывания. Это объём видео, а не обратный отсчёт. Режим «Выкл.» обеспечивает максимально быстрый запуск.</string>
     <string name="settings_live_tune_timeout">Прекращать попытки через</string>
-    <string name="settings_live_tune_timeout_description">Если за это время на прямом канале не появилось изображение, OwnTV прекращает попытки и сообщает вам об этом, вместо того чтобы держать чёрный экран, перебирая все свои плееры. «Никогда» продолжает попытки, а на канале, удалённом провайдером, это может занять заметно больше минуты. Ожидание, о котором просит сам провайдер, не учитывается.</string>
+    <string name="settings_live_tune_timeout_description">Если за это время на прямом канале не появилось изображение, MyTV прекращает попытки и сообщает вам об этом, вместо того чтобы держать чёрный экран, перебирая все свои плееры. «Никогда» продолжает попытки, а на канале, удалённом провайдером, это может занять заметно больше минуты. Ожидание, о котором просит сам провайдер, не учитывается.</string>
     <string name="settings_live_preroll_per_playlist">Предварительная буферизация для плейлиста</string>
     <string name="settings_live_preroll_per_playlist_description">Переопределяет указанную выше настройку для одного плейлиста, сохраняя быстрый запуск остальных плейлистов.</string>
     <string name="settings_live_engine_per_playlist">Плеер прямого эфира для плейлиста</string>
@@ -1108,7 +1108,7 @@
     <string name="settings_surround_auto_description_mobile">Авто — пробовать объёмный звук Dolby/DTS и автоматически возвращаться к стерео, если динамик, наушники или подключённый ресивер его не воспроизводят. Рекомендуется.</string>
     <string name="settings_surround_stereo_description">Только стерео — всегда декодировать в приложении и передавать обычный звук 2.0. Используйте на встроенных динамиках телевизора или стерео-саундбаре, а также если звук отстаёт от картинки.</string>
     <string name="settings_surround_stereo_description_mobile">Только стерео — всегда декодировать в приложении и передавать обычный звук 2.0. Используйте со встроенным динамиком, наушниками или стерео-саундбаром, а также если звук отстаёт от картинки.</string>
-    <string name="settings_surround_forced_description">Объёмный звук — передавать Dolby/DTS на настоящий ресивер 5.1/7.1. Если звук пропадает или прерывается, OwnTV всё равно переключится на стерео и сообщит вам.</string>
+    <string name="settings_surround_forced_description">Объёмный звук — передавать Dolby/DTS на настоящий ресивер 5.1/7.1. Если звук пропадает или прерывается, MyTV всё равно переключится на стерео и сообщит вам.</string>
     <string name="settings_panel_width">Настройка ширины панелей</string>
     <string name="settings_panel_width_description">Изменение размера панелей категорий, списка и предпросмотра в разделах «Прямой эфир», «Фильмы» и «Сериалы».</string>
     <string name="settings_vod_layout">Оформление Фильмов и Сериалов</string>
@@ -1159,8 +1159,8 @@
     <string name="settings_auto_frame_rate_warning_suffix">Не рекомендуется на этом телевизоре: на Android ниже 12 частота не может меняться плавно.</string>
     <string name="settings_auto_frame_rate_warning_title">Не рекомендуется на этом телевизоре</string>
     <string name="settings_auto_frame_rate_warning_title_mobile">Не рекомендуется на этом устройстве</string>
-    <string name="settings_auto_frame_rate_warning_description">На этом устройстве установлен Android <xliff:g id="android_version">%1$s</xliff:g>. На Android ниже 12 телевизор не может сообщить OwnTV, между какими частотами обновления он может переключаться плавно, поэтому смена частоты может погасить экран на секунду-другую — иногда не один раз за время передачи.\n\nМы рекомендуем оставить автоподбор частоты кадров выключенным здесь. Если ваш телевизор переключается без проблем, включите его и проверьте: вы сможете вернуть всё обратно в любой момент.</string>
-    <string name="settings_auto_frame_rate_warning_description_mobile">На этом устройстве установлен Android <xliff:g id="android_version">%1$s</xliff:g>. На Android ниже 12 устройство не может сообщить OwnTV, между какими частотами обновления оно может переключаться плавно, поэтому смена частоты может погасить экран на секунду-другую — иногда не один раз за время передачи.\n\nМы рекомендуем оставить автоподбор частоты кадров выключенным здесь. Если ваш экран переключается без проблем, включите его и проверьте: вы сможете вернуть всё обратно в любой момент.</string>
+    <string name="settings_auto_frame_rate_warning_description">На этом устройстве установлен Android <xliff:g id="android_version">%1$s</xliff:g>. На Android ниже 12 телевизор не может сообщить MyTV, между какими частотами обновления он может переключаться плавно, поэтому смена частоты может погасить экран на секунду-другую — иногда не один раз за время передачи.\n\nМы рекомендуем оставить автоподбор частоты кадров выключенным здесь. Если ваш телевизор переключается без проблем, включите его и проверьте: вы сможете вернуть всё обратно в любой момент.</string>
+    <string name="settings_auto_frame_rate_warning_description_mobile">На этом устройстве установлен Android <xliff:g id="android_version">%1$s</xliff:g>. На Android ниже 12 устройство не может сообщить MyTV, между какими частотами обновления оно может переключаться плавно, поэтому смена частоты может погасить экран на секунду-другую — иногда не один раз за время передачи.\n\nМы рекомендуем оставить автоподбор частоты кадров выключенным здесь. Если ваш экран переключается без проблем, включите его и проверьте: вы сможете вернуть всё обратно в любой момент.</string>
     <string name="settings_auto_frame_rate_keep_off">Оставить выключенным</string>
     <string name="settings_auto_frame_rate_turn_on_anyway">Включить всё равно</string>
     <string name="settings_language_request_workflow">Хотите добавить язык, которого нет в списке? Сначала отправьте заявку на язык. Сопровождающий зарегистрирует его и подготовит базовые файлы перевода; как только язык появится на Hosted Weblate, вы сможете начать вносить свой вклад.</string>
@@ -1299,7 +1299,7 @@
     <string name="local_sync_received_items">Полученные элементы: <xliff:g id="count">%1$d</xliff:g></string>
     <string name="local_sync_sent">Ваши данные отправлены</string>
     <string name="local_sync_failed">Синхронизация не удалась</string>
-    <string name="local_sync_error_unreachable">Не удалось связаться с этим устройством. Откройте на нём OwnTV → Ещё → Локальная синхронизация и включите режим синхронизации. Оба устройства должны быть в одной сети Wi-Fi.</string>
+    <string name="local_sync_error_unreachable">Не удалось связаться с этим устройством. Откройте на нём MyTV → Ещё → Локальная синхронизация и включите режим синхронизации. Оба устройства должны быть в одной сети Wi-Fi.</string>
     <string name="local_sync_error_unauthorized">Другое устройство отказало. Возможно, PIN-код неверен или это устройство было забыто.</string>
     <string name="local_sync_error_bad_payload">Не удалось прочитать полученные данные. Если вы использовали пароль, проверьте, что он одинаков на обоих устройствах.</string>
     <string name="local_sync_error_unknown">Что-то пошло не так. Попробуйте ещё раз.</string>
@@ -1317,7 +1317,7 @@
     <string name="local_auto_sync_waiting">Ожидание разрешения от <xliff:g id="device">%1$s</xliff:g>…</string>
     <string name="local_auto_sync_declined"><xliff:g id="device">%1$s</xliff:g> не разрешило автосинхронизацию.</string>
     <string name="local_auto_sync_accept_title">Разрешить автосинхронизацию?</string>
-    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> хочет само синхронизироваться с этим устройством, когда OwnTV открыт на обоих. Поступает только то, что вы разрешите на этом устройстве, и любое из них может её выключить.</string>
+    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> хочет само синхронизироваться с этим устройством, когда MyTV открыт на обоих. Поступает только то, что вы разрешите на этом устройстве, и любое из них может её выключить.</string>
     <string name="local_auto_sync_accept">Разрешить</string>
     <string name="local_auto_sync_decline">Не разрешать</string>
     <string name="local_auto_sync_what_to_sync">Что синхронизирует это устройство</string>
@@ -1333,7 +1333,7 @@
     <string name="local_auto_sync_turned_off">Автосинхронизация выключена на <xliff:g id="device">%1$s</xliff:g></string>
     <string name="local_auto_sync_unreachable">Не удалось связаться с <xliff:g id="device">%1$s</xliff:g>, повтор позже</string>
     <string name="local_auto_sync_listen">Ждать автосинхронизацию</string>
-    <string name="local_auto_sync_listen_description">Вкл.: сопряжённые устройства могут синхронизироваться с этим, пока здесь открыт OwnTV. Выкл.: только когда включён режим синхронизации.</string>
+    <string name="local_auto_sync_listen_description">Вкл.: сопряжённые устройства могут синхронизироваться с этим, пока здесь открыт MyTV. Выкл.: только когда включён режим синхронизации.</string>
     <string name="local_auto_sync_listening">Ожидает</string>
     <string name="more_pane_last_backup">Последняя копия</string>
     <string name="more_pane_encrypted">Зашифрована</string>
@@ -1425,8 +1425,8 @@
     <string name="settings_multiview_keep_two">Оставить 2</string>
     <string name="settings_multiview_use_anyway">Всё равно использовать</string>
     <string name="settings_app_icon">Значок приложения</string>
-    <string name="settings_app_icon_summary">Цвет значка и логотипа OwnTV</string>
-    <string name="settings_app_icon_sheet_mobile">Как OwnTV выглядит на главном экране. Приложение перезапустится один раз.</string>
+    <string name="settings_app_icon_summary">Цвет значка и логотипа MyTV</string>
+    <string name="settings_app_icon_sheet_mobile">Как MyTV выглядит на главном экране. Приложение перезапустится один раз.</string>
     <string name="settings_brand_accent">Логотип в цвете акцента</string>
     <string name="app_icon_petrol">Петроль</string>
     <string name="app_icon_sunflower">Подсолнух</string>
@@ -1437,8 +1437,8 @@
     <string name="app_icon_olive">Оливковый</string>
     <string name="app_icon_olive_cream">Оливковый на кремовом</string>
     <string name="app_icon_pixel">Pixel</string>
-    <string name="app_icon_restart_title">Перезапустить OwnTV?</string>
-    <string name="app_icon_restart_message">Вы выбрали новый значок и логотип. Они вступят в силу после перезапуска OwnTV.</string>
+    <string name="app_icon_restart_title">Перезапустить MyTV?</string>
+    <string name="app_icon_restart_message">Вы выбрали новый значок и логотип. Они вступят в силу после перезапуска MyTV.</string>
     <string name="app_icon_restart_now">Перезапустить сейчас</string>
     <string name="settings_navigation">Навигация</string>
     <string name="settings_navigation_description">Как ведёт себя меню слева</string>
@@ -1610,10 +1610,10 @@
     <string name="settings_help_epg_sources">Добавьте источник телегида XMLTV по ссылке, обновите или удалите его. Источники заполняют телегид и строки передач в прямом эфире.</string>
     <string name="settings_help_guide_days">Сколько дней передач телегид хранит вперёд. Чем меньше дней, тем быстрее обновление и меньше база данных.</string>
     <string name="settings_help_catchup_timezone">Архив воспроизводит передачи из хранилища провайдера. В автоматическом режиме используется часовой пояс, который сообщает провайдер, а если он его не сообщает, часы телевизора; выберите фиксированное смещение UTC, если архив всё равно начинается не вовремя. Здесь же выбирается плеер для архива.</string>
-    <string name="settings_help_theme">OwnTV создан для тёмной темы. Системная следует настройке телевизора, если она есть; светлая подходит для яркой комнаты.</string>
+    <string name="settings_help_theme">MyTV создан для тёмной темы. Системная следует настройке телевизора, если она есть; светлая подходит для яркой комнаты.</string>
     <string name="settings_help_accent">Окрашивает кнопки, свечение выделения, полосы прогресса и акценты везде. Выберите готовый цвет или нажмите OK, чтобы открыть палитру и ввести любой HEX-код.</string>
     <string name="settings_help_focus">Рамка вокруг выделенного элемента. Выберите её цвет и толщину, чтобы она была хорошо видна с дивана.</string>
-    <string name="settings_help_fonts">Шрифт во всём OwnTV и размер текста. Всплывающие окна используют тот же шрифт.</string>
+    <string name="settings_help_fonts">Шрифт во всём MyTV и размер текста. Всплывающие окна используют тот же шрифт.</string>
     <string name="settings_help_popup_size">Увеличивает или уменьшает окна, меню и диалоги целиком. Пригодится, если они тесные или закрывают слишком много экрана.</string>
     <string name="settings_help_zoom">Масштабирует всё на экране. Крупнее — легче читать издалека, мельче — больше помещается. Ниже 85 %% приставкам с малым объёмом памяти может её не хватить.</string>
     <string name="settings_help_animations">Когда включено, панели, меню и выделение движутся плавно. Если выключить, всё меняется мгновенно.</string>
@@ -1623,13 +1623,13 @@
     <string name="settings_help_vod_layout">Кинорежим показывает изображение выбранного фильма за сеткой постеров. Раздельный показывает категории, названия и подробности рядом.</string>
     <string name="settings_help_home">Выберите, какие строки показывать на главной и в каком порядке, и как выглядит строка «Сейчас в тренде».</string>
     <string name="settings_help_customize">Скройте категории и элементы, которые вы не смотрите, дайте категориям свои названия и расставьте их по-своему. Скрытое возвращается отсюда и никогда не теряется.</string>
-    <string name="settings_help_app_icon">Значок OwnTV на главном экране телевизора. Лаунчеру может понадобиться немного времени, чтобы показать изменение.</string>
-    <string name="settings_help_brand_accent">Логотип OwnTV в меню, разделе «О приложении» и настройке показывает треугольник воспроизведения в вашем цвете акцента. Значок на главном экране сохраняет свои цвета.</string>
-    <string name="settings_help_startup">Что OwnTV показывает при запуске: главную, последний просмотренный канал, избранное или выбранный вами канал.</string>
-    <string name="settings_help_check_updates">Сейчас же ищет на GitHub новую версию OwnTV и предлагает установить её. Плейлисты, избранное и настройки останутся прежними.</string>
-    <string name="settings_help_update_startup">Ищет новую версию при каждом запуске OwnTV и сообщает, если она есть. Ничего не устанавливается без вашего согласия.</string>
-    <string name="settings_help_auto_start_boot">Открывает OwnTV сам по себе после загрузки телевизора — на экране, выбранном в настройке Запуск приложения. Android разрешает приложению открываться самому, только если ему можно показываться поверх других приложений, поэтому при включении открывается экран этого разрешения. На некоторых телевизорах его нет, и там автозапуск работать не может.</string>
-    <string name="settings_help_auto_start_wake">Открывает OwnTV каждый раз, когда телевизор выходит из спящего режима, даже если его разбудили ради другого приложения. Если Запуск приложения открывает канал, каждое пробуждение запускает этот поток. Пока параметр включён, OwnTV держит небольшую фоновую службу с беззвучным уведомлением. Как и автозапуску при включении, ему нужно разрешение на показ поверх других приложений.</string>
+    <string name="settings_help_app_icon">Значок MyTV на главном экране телевизора. Лаунчеру может понадобиться немного времени, чтобы показать изменение.</string>
+    <string name="settings_help_brand_accent">Логотип MyTV в меню, разделе «О приложении» и настройке показывает треугольник воспроизведения в вашем цвете акцента. Значок на главном экране сохраняет свои цвета.</string>
+    <string name="settings_help_startup">Что MyTV показывает при запуске: главную, последний просмотренный канал, избранное или выбранный вами канал.</string>
+    <string name="settings_help_check_updates">Сейчас же ищет на GitHub новую версию MyTV и предлагает установить её. Плейлисты, избранное и настройки останутся прежними.</string>
+    <string name="settings_help_update_startup">Ищет новую версию при каждом запуске MyTV и сообщает, если она есть. Ничего не устанавливается без вашего согласия.</string>
+    <string name="settings_help_auto_start_boot">Открывает MyTV сам по себе после загрузки телевизора — на экране, выбранном в настройке Запуск приложения. Android разрешает приложению открываться самому, только если ему можно показываться поверх других приложений, поэтому при включении открывается экран этого разрешения. На некоторых телевизорах его нет, и там автозапуск работать не может.</string>
+    <string name="settings_help_auto_start_wake">Открывает MyTV каждый раз, когда телевизор выходит из спящего режима, даже если его разбудили ради другого приложения. Если Запуск приложения открывает канал, каждое пробуждение запускает этот поток. Пока параметр включён, MyTV держит небольшую фоновую службу с беззвучным уведомлением. Как и автозапуску при включении, ему нужно разрешение на показ поверх других приложений.</string>
     <string name="settings_help_dns">Ищет адреса провайдера через выбранный вами DNS-сервер вместо сервера вашей сети — полезно, если сеть их блокирует или перенаправляет.</string>
     <string name="settings_help_live_engine">ExoPlayer открывает каналы намного быстрее и единственный поддерживает субтитры в эфире. mpv воспроизводит каналы, с которыми ExoPlayer не справляется, в том числе с необычным звуком. Комбинированные варианты пробуют второй плеер, если первый не смог.</string>
     <string name="settings_help_hw">Использует аппаратный декодер телевизора: плавное 4K и меньше нагрева. Выключайте, только если некоторые потоки дёргаются или рассыпаются на блоки; тогда работу берёт программный декодер.</string>
@@ -1644,7 +1644,7 @@
     <string name="settings_help_timeshift_window">Насколько далеко назад можно отмотать паузой и перемоткой эфира на канале без архива. Чем больше, тем больше канала хранится на этом устройстве.</string>
     <string name="settings_help_resume">«Спрашивать» предлагает «Продолжить» или «Сначала», если у фильма или серии есть сохранённая позиция. «Всегда продолжать» продолжает с места остановки; «Никогда не продолжать» начинает сначала.</string>
     <string name="settings_help_mini">Маленький плеер, который продолжает показывать канал в углу, пока вы листаете. Выберите размер и угол.</string>
-    <string name="settings_help_pip">Нажмите «Главная» или откройте другое приложение, пока видео идёт на весь экран или в мини-плеере, и оно продолжит играть в маленьком окне поверх остального экрана телевизора. Откройте OwnTV снова, чтобы вернуть его на весь экран; закройте окно, чтобы остановить воспроизведение. Мультиэкран остаётся в OwnTV.</string>
+    <string name="settings_help_pip">Нажмите «Главная» или откройте другое приложение, пока видео идёт на весь экран или в мини-плеере, и оно продолжит играть в маленьком окне поверх остального экрана телевизора. Откройте MyTV снова, чтобы вернуть его на весь экран; закройте окно, чтобы остановить воспроизведение. Мультиэкран остаётся в MyTV.</string>
     <string name="settings_key_palette">Палитра</string>
     <string name="settings_live_preview_note">Изменения видны здесь сразу, ещё до того, как вы уйдёте со строки.</string>
     <string name="settings_synced_at">Синхронизировано: <xliff:g id="when">%1$s</xliff:g></string>
@@ -1655,10 +1655,10 @@
     <string name="settings_profile_add">Добавить профиль</string>
     <string name="settings_profile_add_line">Зритель со своим избранным, историей и настройками</string>
     <plurals name="settings_help_language">
-        <item quantity="one">Язык всех меню и сообщений OwnTV. <xliff:g id="count">%1$d</xliff:g> язык; пока вы не выберете, используется язык телевизора.</item>
-        <item quantity="few">Язык всех меню и сообщений OwnTV. <xliff:g id="count">%1$d</xliff:g> языка; пока вы не выберете, используется язык телевизора.</item>
-        <item quantity="many">Язык всех меню и сообщений OwnTV. <xliff:g id="count">%1$d</xliff:g> языков; пока вы не выберете, используется язык телевизора.</item>
-        <item quantity="other">Язык всех меню и сообщений OwnTV. <xliff:g id="count">%1$d</xliff:g> языков; пока вы не выберете, используется язык телевизора.</item>
+        <item quantity="one">Язык всех меню и сообщений MyTV. <xliff:g id="count">%1$d</xliff:g> язык; пока вы не выберете, используется язык телевизора.</item>
+        <item quantity="few">Язык всех меню и сообщений MyTV. <xliff:g id="count">%1$d</xliff:g> языка; пока вы не выберете, используется язык телевизора.</item>
+        <item quantity="many">Язык всех меню и сообщений MyTV. <xliff:g id="count">%1$d</xliff:g> языков; пока вы не выберете, используется язык телевизора.</item>
+        <item quantity="other">Язык всех меню и сообщений MyTV. <xliff:g id="count">%1$d</xliff:g> языков; пока вы не выберете, используется язык телевизора.</item>
     </plurals>
     <plurals name="settings_profile_count">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> профиль</item>
@@ -1699,8 +1699,8 @@
     <string name="settings_home_show_row">Показать эту строку</string>
     <string name="settings_home_move_row">Переместить (▲ ▼, затем OK)</string>
     <string name="settings_line_remote_shortcuts_on">Выключение сохраняет назначения</string>
-    <string name="settings_language_system_help">OwnTV использует язык телевизора (сейчас <xliff:g id="language">%1$s</xliff:g>). Выберите язык ниже, чтобы использовать его только в OwnTV.</string>
-    <string name="settings_language_pick_help">Использовать <xliff:g id="language">%1$s</xliff:g> в OwnTV независимо от языка телевизора.</string>
+    <string name="settings_language_system_help">MyTV использует язык телевизора (сейчас <xliff:g id="language">%1$s</xliff:g>). Выберите язык ниже, чтобы использовать его только в MyTV.</string>
+    <string name="settings_language_pick_help">Использовать <xliff:g id="language">%1$s</xliff:g> в MyTV независимо от языка телевизора.</string>
     <string name="settings_key_use">Выбрать</string>
     <string name="settings_line_metadata_source">Откуда берутся сведения о фильмах и сериалах</string>
     <string name="settings_line_metadata_language">Сюжеты, жанры и названия из TMDB</string>
@@ -1756,7 +1756,7 @@
     <string name="settings_line_glass_bg">Фон, вид картинки, стекло</string>
     <string name="settings_bg_background">Фон</string>
     <string name="settings_line_bg_background">Что находится за каждым экраном</string>
-    <string name="settings_help_bg_background">Stage показывает собственные мягкие цвета OwnTV. Картинка показывает вашу картинку за каждым экраном. Простой — ровная тёмная заливка.</string>
+    <string name="settings_help_bg_background">Stage показывает собственные мягкие цвета MyTV. Картинка показывает вашу картинку за каждым экраном. Простой — ровная тёмная заливка.</string>
     <string name="settings_bg_stage">Stage</string>
     <string name="settings_bg_picture">Картинка</string>
     <string name="settings_bg_plain">Простой</string>

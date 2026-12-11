@@ -323,7 +323,7 @@
     <string name="multiview_tile_show_picture">Bild anzeigen</string>
     <string name="multiview_sound_only_note">Nur Ton — belegt trotzdem einen Stream deines Anbieters</string>
     <string name="player_trailer_skip">10 s springen</string>
-    <string name="player_trailer_blocked_title">Dieser Trailer kann nicht in OwnTV abgespielt werden</string>
+    <string name="player_trailer_blocked_title">Dieser Trailer kann nicht in MyTV abgespielt werden</string>
     <string name="player_trailer_blocked_body">Der Inhaber erlaubt die Wiedergabe nur auf YouTube.</string>
     <string name="player_trailer_open_youtube">In YouTube öffnen</string>
     <string name="player_lock_screen">Bildschirm sperren</string>

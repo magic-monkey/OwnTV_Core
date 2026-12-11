@@ -36,7 +36,7 @@
     <string name="content_genre_scifi">Sci-fi</string>
     <string name="content_genre_series">Seriály</string>
     <string name="content_genre_sport">Sport</string>
-    <string name="content_exit_owntv">Ukončit OwnTV?</string>
+    <string name="content_exit_owntv">Ukončit MyTV?</string>
     <string name="content_exit_confirmation">Opravdu chcete aplikaci zavřít?</string>
     <string name="content_restore_incomplete_title">Obnovení nebylo dokončeno</string>
     <string name="content_restore_incomplete_message">Aplikace se během obnovování <xliff:g id="description">%1$s</xliff:g> zavřela, takže některé části mohou chybět. Nic nebylo smazáno — spusťte stejné obnovení znovu v Nastavení → Záloha a obnovení, aby se doplnil zbytek.</string>
@@ -194,7 +194,7 @@
     <string name="content_storage_choose_folder">Zvolit jinou složku…</string>
     <string name="content_storage_chosen_folder">Zvolená složka</string>
     <string name="content_storage_folder_lost">Tato složka už není dostupná. Zvolte ji znovu, nebo vyberte jinou.</string>
-    <string name="content_storage_folder_fallback">Složka pro stahování teď není dostupná, takže se stahování ukládá do vlastní složky OwnTV, dokud nebude zpět.</string>
+    <string name="content_storage_folder_fallback">Složka pro stahování teď není dostupná, takže se stahování ukládá do vlastní složky MyTV, dokud nebude zpět.</string>
     <string name="content_downloads_queued">Ve frontě…</string>
     <string name="content_downloads_failed_group">Nezdařené</string>
     <string name="content_downloads_play">Přehrát</string>
@@ -296,7 +296,7 @@
     <string name="content_epg_favourite">Přidat k oblíbeným</string>
     <string name="content_epg_unfavourite">Odebrat z oblíbených</string>
     <string name="content_epg_player_choice_description">Trvalou volbu nastavíte v Nastavení › TV archiv.</string>
-    <string name="content_epg_own_player">Přehrávač OwnTV</string>
+    <string name="content_epg_own_player">Přehrávač MyTV</string>
     <string name="content_epg_external_player">Externí přehrávač</string>
     <string name="content_epg_time_offset">Časový posun EPG</string>
     <string name="content_epg_shift_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="minutes">%2$s</xliff:g>min</string>

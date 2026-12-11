@@ -27,7 +27,7 @@
     <string name="content_genre_scifi">科幻</string>
     <string name="content_genre_series">剧集</string>
     <string name="content_genre_sport">体育</string>
-    <string name="content_exit_owntv">退出 OwnTV？</string>
+    <string name="content_exit_owntv">退出 MyTV？</string>
     <string name="content_exit_confirmation">确定要关闭此应用吗？</string>
     <string name="content_restore_incomplete_title">恢复未完成</string>
     <string name="content_restore_incomplete_message">应用在恢复 <xliff:g id="description">%1$s</xliff:g> 时关闭，因此部分内容可能缺失。没有删除任何内容——请前往设置 → 备份与恢复，再次执行相同的恢复操作以补全其余内容。</string>
@@ -170,7 +170,7 @@
     <string name="content_storage_choose_folder">选择其他文件夹…</string>
     <string name="content_storage_chosen_folder">所选文件夹</string>
     <string name="content_storage_folder_lost">该文件夹已不可用。请重新选择该文件夹，或选择其他文件夹。</string>
-    <string name="content_storage_folder_fallback">下载文件夹当前不可用，因此在它恢复之前，下载内容会保存到 OwnTV 自己的文件夹。</string>
+    <string name="content_storage_folder_fallback">下载文件夹当前不可用，因此在它恢复之前，下载内容会保存到 MyTV 自己的文件夹。</string>
     <string name="content_downloads_queued">已排队…</string>
     <string name="content_downloads_failed_group">失败</string>
     <string name="content_downloads_play">播放</string>
@@ -263,7 +263,7 @@
     <string name="content_epg_favourite">收藏</string>
     <string name="content_epg_unfavourite">取消收藏</string>
     <string name="content_epg_player_choice_description">前往设置 › 回看以设置永久选项。</string>
-    <string name="content_epg_own_player">OwnTV 播放器</string>
+    <string name="content_epg_own_player">MyTV 播放器</string>
     <string name="content_epg_external_player">外部播放器</string>
     <string name="content_epg_time_offset">电子节目指南时间偏移</string>
     <string name="content_epg_shift_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="minutes">%2$s</xliff:g>分钟</string>

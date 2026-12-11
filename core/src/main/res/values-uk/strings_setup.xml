@@ -29,15 +29,15 @@
     <string name="setup_get_started">Почати роботу</string>
     <string name="setup_display_size_title">Зробіть читання зручним</string>
     <string name="setup_before_you_start">Перш ніж почати</string>
-    <string name="setup_disclaimer">OwnTV — це лише медіаплеєр. Він не містить каналів, плейлистів чи контенту. Ви несете відповідальність за додавання власних легально доступних джерел Xtream, M3U, Stalker або Jellyfin.</string>
+    <string name="setup_disclaimer">MyTV — це лише медіаплеєр. Він не містить каналів, плейлистів чи контенту. Ви несете відповідальність за додавання власних легально доступних джерел Xtream, M3U, Stalker або Jellyfin.</string>
     <string name="setup_i_understand">Я розумію</string>
-    <string name="setup_set_up_owntv">Налаштувати OwnTV</string>
+    <string name="setup_set_up_owntv">Налаштувати MyTV</string>
     <string name="setup_setup_choice_description">Почніть з чистого аркуша або відновіть свої профілі, плейлисти й обране з файлу резервної копії чи іншого пристрою.</string>
     <string name="setup_new_profile">Новий профіль</string>
     <string name="setup_create_profile_add_sources">Створити профіль і додати джерела</string>
     <string name="setup_import_profiles_playlists">Імпортувати профілі й плейлисти з файлу</string>
     <string name="setup_sync_device">З іншого пристрою</string>
-    <string name="setup_sync_device_description">Скопіювати все з іншого пристрою OwnTV через Wi-Fi</string>
+    <string name="setup_sync_device_description">Скопіювати все з іншого пристрою MyTV через Wi-Fi</string>
     <string name="setup_add_playlist">Додати плейлист</string>
     <string name="setup_add_playlist_description">Додайте джерело для цього профілю або налаштуйте його пізніше.</string>
     <string name="setup_existing">Наявний</string>
@@ -101,7 +101,7 @@
     <string name="setup_edit_source">Редагувати джерело</string>
     <string name="setup_edit_from_phone">Редагувати з іншого пристрою</string>
     <string name="setup_edit_source_description">Оновіть дані цього джерела або змініть налаштування автооновлення.</string>
-    <string name="setup_byo_source_description">OwnTV — це плеєр. Додайте власне джерело Xtream, M3U, Stalker або Jellyfin.</string>
+    <string name="setup_byo_source_description">MyTV — це плеєр. Додайте власне джерело Xtream, M3U, Stalker або Jellyfin.</string>
     <string name="setup_xtream">Xtream</string>
     <string name="setup_m3u">M3U / M3U8</string>
     <string name="setup_stalker_mac">Stalker (MAC)</string>
@@ -165,7 +165,7 @@
     <string name="setup_mag254">MAG254</string>
     <string name="setup_mag270">MAG270</string>
     <string name="setup_mag420">MAG420</string>
-    <string name="companion_pin_page_title">OwnTV — Введіть PIN-код</string>
+    <string name="companion_pin_page_title">MyTV — Введіть PIN-код</string>
     <string name="companion_pin_heading">Введіть PIN-код</string>
     <string name="companion_pin_description">Введіть 6-значний PIN-код, показаний на вашому телевізорі, щоб продовжити.</string>
     <string name="companion_pin_placeholder">••••••</string>
@@ -179,9 +179,9 @@
     <string name="companion_open_subtitles_description">Увійдіть в OpenSubtitles для вашого телевізора. Власні дані API додавайте нижче, лише якщо вони у вас є.</string>
     <string name="companion_service_config_sent">Дані підключення вже чекають на вашому телевізорі. Перегляньте та збережіть їх там.</string>
     <string name="companion_service_config_again">Надіслати інші дані підключення</string>
-    <string name="companion_add_page_title">OwnTV — Додати джерело</string>
+    <string name="companion_add_page_title">MyTV — Додати джерело</string>
     <string name="companion_add_heading">Додати джерело</string>
-    <string name="companion_saved_page_title">OwnTV — Надіслано</string>
+    <string name="companion_saved_page_title">MyTV — Надіслано</string>
     <string name="companion_saved_heading">Надіслано на ваш телевізор ✓</string>
     <string name="companion_send_to_tv">Надіслати на ТВ</string>
     <string name="companion_saved_source_body"><xliff:g id="name">%1$s</xliff:g> тепер на екрані «Додати джерело» на телевізорі. Перевірте там дані й натисніть «Почати імпорт» на пульті дистанційного керування.</string>
@@ -190,7 +190,7 @@
     <string name="companion_sync_xtream_hint">Що синхронізувати: «Одразу» імпортується першим, «У фоні» синхронізується у фоновому режимі, «Ніколи» не завантажується.</string>
     <string name="companion_sync_stalker_hint">Що синхронізувати: для «ТБ наживо» за замовчуванням «Одразу», для «Фільмів» і «Серіалів» «У фоні» (VOD у Stalker повільний).</string>
     <string name="companion_saved_send_another">Надіслати ще одне джерело</string>
-    <string name="companion_edit_page_title">OwnTV — Редагувати джерело</string>
+    <string name="companion_edit_page_title">MyTV — Редагувати джерело</string>
     <string name="companion_edit_heading">Редагувати <xliff:g id="name">%1$s</xliff:g></string>
     <string name="companion_edit_description">Змініть потрібне й натисніть «Надіслати на ТВ». Поле, яке лишилося порожнім, зберігає поточне значення. Зміни зʼявляться на телевізорі, там натисніть «Зберегти» на пульті.</string>
     <string name="companion_keep_current">Залиште порожнім, щоб зберегти поточне значення</string>
@@ -200,9 +200,9 @@
     <string name="companion_saved_backup_link">Надіслати інший файл</string>
     <string name="companion_saved_image_body">Ваше зображення тепер слугує тлом інтерфейсу на телевізорі.</string>
     <string name="companion_saved_image_link">Надіслати інше зображення</string>
-    <string name="companion_backup_page_title">OwnTV — Відновити резервну копію</string>
+    <string name="companion_backup_page_title">MyTV — Відновити резервну копію</string>
     <string name="companion_backup_heading">Відновити з резервної копії</string>
-    <string name="companion_backup_description">Виберіть файл резервної копії OwnTV (.own або старіший .json) і натисніть «Надіслати на ТВ». Його буде передано на телевізор, там візьміть пульт і виберіть, що відновити.</string>
+    <string name="companion_backup_description">Виберіть файл резервної копії MyTV (.own або старіший .json) і натисніть «Надіслати на ТВ». Його буде передано на телевізор, там візьміть пульт і виберіть, що відновити.</string>
     <string name="companion_backup_file">Файл резервної копії</string>
     <string name="companion_choose_backup">Спершу виберіть файл резервної копії.</string>
     <string name="companion_playlist_file">Або завантажте файл плейлиста</string>
@@ -211,23 +211,23 @@
     <string name="companion_upload_failed">Не вдалося надіслати (HTTP <xliff:g id="status">%1$d</xliff:g>). Перевірте PIN-код і спробуйте ще раз.</string>
     <string name="companion_could_not_reach">Не вдалося зв\'язатися з телевізором. Переконайтеся, що ви в тій самій мережі Wi-Fi, і спробуйте ще раз.</string>
     <string name="companion_could_not_read">Не вдалося прочитати цей файл.</string>
-    <string name="companion_image_page_title">OwnTV — Фонове зображення</string>
+    <string name="companion_image_page_title">MyTV — Фонове зображення</string>
     <string name="companion_image_heading">Надіслати фонове зображення</string>
     <string name="companion_image_description">Виберіть фото (JPG, PNG або WebP) і натисніть «Надіслати на ТВ». Воно стане тлом інтерфейсу телевізора.</string>
     <string name="companion_image_file">Файл зображення</string>
     <string name="companion_choose_image">Спершу виберіть зображення.</string>
     <string name="companion_image_too_large">Це зображення завелике (максимум 25 МБ).</string>
-    <string name="companion_download_page_title">OwnTV — Завантажити резервну копію</string>
+    <string name="companion_download_page_title">MyTV — Завантажити резервну копію</string>
     <string name="companion_download_heading">Завантажте свою резервну копію</string>
-    <string name="companion_download_description">Ваш телевізор підготував файл резервної копії OwnTV. Натисніть кнопку, щоб зберегти його на цьому пристрої (owntv-backup.own). Зберігайте його в надійному місці: пізніше з нього можна буде відновитися.</string>
+    <string name="companion_download_description">Ваш телевізор підготував файл резервної копії MyTV. Натисніть кнопку, щоб зберегти його на цьому пристрої (owntv-backup.own). Зберігайте його в надійному місці: пізніше з нього можна буде відновитися.</string>
     <string name="companion_download_backup">Завантажити резервну копію</string>
     <string name="companion_error_bad_request">Некоректний запит</string>
     <string name="companion_error_body_too_large">Тіло запиту завелике.</string>
     <string name="companion_error_unauthorized">Немає доступу. Перевірте PIN-код і спробуйте ще раз.</string>
     <string name="companion_error_not_found">Не знайдено.</string>
     <string name="companion_error_pair_failed">Не вдалося створити пару з цим пристроєм.</string>
-    <string name="local_sync_browser_title">OwnTV: локальна синхронізація</string>
-    <string name="local_sync_browser_body">Ця адреса призначена для застосунку OwnTV на вашому іншому пристрої. Відкрийте там «Локальну синхронізацію» й виберіть цей пристрій зі списку.</string>
+    <string name="local_sync_browser_title">MyTV: локальна синхронізація</string>
+    <string name="local_sync_browser_body">Ця адреса призначена для застосунку MyTV на вашому іншому пристрої. Відкрийте там «Локальну синхронізацію» й виберіть цей пристрій зі списку.</string>
     <string name="companion_error_no_backup">Резервної копії немає.</string>
     <string name="companion_error_backup_too_large">Резервна копія завелика.</string>
     <string name="companion_error_empty_backup">Резервна копія порожня.</string>
@@ -264,7 +264,7 @@
     <string name="setup_step_playlist">Плейлист</string>
     <string name="setup_step_ready">Готово</string>
     <string name="setup_key_previous_step">Попередній крок</string>
-    <string name="setup_welcome_title">Ласкаво просимо до OwnTV</string>
+    <string name="setup_welcome_title">Ласкаво просимо до MyTV</string>
     <string name="setup_welcome_sub">Ваш власний IPTV-плеєр. Виберіть мову, щоб почати — пізніше її можна змінити в «Налаштуваннях».</string>
     <plurals name="setup_languages_all">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> мова</item>
@@ -276,8 +276,8 @@
     <string name="setup_display_sub_mobile">Наскільки великими є інтерфейс і його текст на цьому телефоні. Рядок нижче змінюється в міру вибору.</string>
     <string name="setup_line_zoom">Усе на екрані</string>
     <string name="setup_line_font">Лише текст</string>
-    <string name="setup_line_app_icon">Як OwnTV виглядає на головному екрані телевізора</string>
-    <string name="setup_line_app_icon_mobile">Як OwnTV виглядає на вашому головному екрані</string>
+    <string name="setup_line_app_icon">Як MyTV виглядає на головному екрані телевізора</string>
+    <string name="setup_line_app_icon_mobile">Як MyTV виглядає на вашому головному екрані</string>
     <string name="setup_restore_card_line">З файлу або через «Інший пристрій» з іншого пристрою</string>
     <string name="setup_device_appear">Тут з’являються пристрої з увімкненою локальною синхронізацією</string>
     <string name="setup_device_address_hint">або введіть адресу іншого пристрою</string>

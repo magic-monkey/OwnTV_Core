@@ -29,15 +29,15 @@
     <string name="setup_get_started">शुरू करें</string>
     <string name="setup_display_size_title">पढ़ने में आरामदायक बनाएं</string>
     <string name="setup_before_you_start">शुरू करने से पहले</string>
-    <string name="setup_disclaimer">OwnTV केवल एक मीडिया प्लेयर है। इसमें कोई चैनल, प्लेलिस्ट या सामग्री शामिल नहीं है। अपने ऐसे Xtream, M3U, Stalker या Jellyfin स्रोत जोड़ने की ज़िम्मेदारी आपकी है जिन तक आपकी कानूनी पहुँच है।</string>
+    <string name="setup_disclaimer">MyTV केवल एक मीडिया प्लेयर है। इसमें कोई चैनल, प्लेलिस्ट या सामग्री शामिल नहीं है। अपने ऐसे Xtream, M3U, Stalker या Jellyfin स्रोत जोड़ने की ज़िम्मेदारी आपकी है जिन तक आपकी कानूनी पहुँच है।</string>
     <string name="setup_i_understand">मैं समझ गया</string>
-    <string name="setup_set_up_owntv">OwnTV सेट अप करें</string>
+    <string name="setup_set_up_owntv">MyTV सेट अप करें</string>
     <string name="setup_setup_choice_description">नई शुरुआत करें या किसी बैकअप फ़ाइल या दूसरे डिवाइस से अपनी प्रोफ़ाइलें, प्लेलिस्ट और पसंदीदा वापस लाएँ।</string>
     <string name="setup_new_profile">नई प्रोफ़ाइल</string>
     <string name="setup_create_profile_add_sources">प्रोफ़ाइल बनाएँ और स्रोत जोड़ें</string>
     <string name="setup_import_profiles_playlists">फ़ाइल से प्रोफ़ाइलें और प्लेलिस्ट इंपोर्ट करें</string>
     <string name="setup_sync_device">दूसरे डिवाइस से</string>
-    <string name="setup_sync_device_description">वाई-फ़ाई से अपने दूसरे OwnTV डिवाइस से सब कुछ कॉपी करें</string>
+    <string name="setup_sync_device_description">वाई-फ़ाई से अपने दूसरे MyTV डिवाइस से सब कुछ कॉपी करें</string>
     <string name="setup_add_playlist">प्लेलिस्ट जोड़ें</string>
     <string name="setup_add_playlist_description">इस प्रोफ़ाइल के लिए कोई स्रोत जोड़ें या बाद में सेट अप करें।</string>
     <string name="setup_existing">मौजूदा</string>
@@ -94,7 +94,7 @@
     <string name="setup_edit_source">स्रोत में बदलाव करें</string>
     <string name="setup_edit_from_phone">दूसरे डिवाइस से बदलें</string>
     <string name="setup_edit_source_description">इस स्रोत का विवरण अपडेट करें या इसकी ऑटो रीफ़्रेश सेटिंग बदलें।</string>
-    <string name="setup_byo_source_description">OwnTV एक प्लेयर है — अपना Xtream, M3U, Stalker या Jellyfin स्रोत जोड़ें।</string>
+    <string name="setup_byo_source_description">MyTV एक प्लेयर है — अपना Xtream, M3U, Stalker या Jellyfin स्रोत जोड़ें।</string>
     <string name="setup_xtream">Xtream</string>
     <string name="setup_m3u">M3U / M3U8</string>
     <string name="setup_stalker_mac">Stalker (MAC)</string>
@@ -153,7 +153,7 @@
     <string name="setup_mag254">MAG254</string>
     <string name="setup_mag270">MAG270</string>
     <string name="setup_mag420">MAG420</string>
-    <string name="companion_pin_page_title">OwnTV — PIN दर्ज करें</string>
+    <string name="companion_pin_page_title">MyTV — PIN दर्ज करें</string>
     <string name="companion_pin_heading">PIN दर्ज करें</string>
     <string name="companion_pin_description">जारी रखने के लिए अपने टीवी पर दिखाया गया 6 अंकों का PIN लिखें।</string>
     <string name="companion_pin_placeholder">••••••</string>
@@ -168,18 +168,18 @@
     <string name="companion_open_subtitles_description">अपने टीवी के लिए OpenSubtitles में साइन इन करें। अपनी API जानकारी नीचे तभी जोड़ें जब आपके पास हो।</string>
     <string name="companion_service_config_sent">कनेक्शन जानकारी अब आपके टीवी पर इंतज़ार कर रही है। वहीं जाँचें और सेव करें।</string>
     <string name="companion_service_config_again">दूसरी कनेक्शन जानकारी भेजें</string>
-    <string name="companion_add_page_title">OwnTV — स्रोत जोड़ें</string>
+    <string name="companion_add_page_title">MyTV — स्रोत जोड़ें</string>
     <string name="companion_add_heading">स्रोत जोड़ें</string>
     <string name="companion_add_description">एक स्रोत की जानकारी भरें और भेजें दबाएँ। वह टीवी पर दिखाई देगा — तैयार होने पर रिमोट कंट्रोल उठाएँ और वहाँ इंपोर्ट शुरू करें दबाएँ।</string>
     <string name="companion_default_playlist">डिफ़ॉल्ट प्लेलिस्ट</string>
     <string name="companion_send_to_tv">टीवी पर भेजें</string>
     <string name="companion_sync_xtream_hint">क्या सिंक करना है — अभी से पहले इंपोर्ट होता है, बाद में से बैकग्राउंड में सिंक होता है और बंद का डेटा कभी प्राप्त नहीं किया जाता।</string>
     <string name="companion_sync_stalker_hint">क्या सिंक करना है — लाइव टीवी के लिए डिफ़ॉल्ट रूप से अभी और फ़िल्मों/सीरीज़ के लिए बाद में चुना जाता है (Stalker VOD धीमा है)।</string>
-    <string name="companion_saved_page_title">OwnTV — भेजा गया</string>
+    <string name="companion_saved_page_title">MyTV — भेजा गया</string>
     <string name="companion_saved_heading">आपके टीवी पर भेज दिया गया ✓</string>
     <string name="companion_saved_source_body"><xliff:g id="name">%1$s</xliff:g> अब टीवी की स्रोत जोड़ें स्क्रीन पर है। वहाँ विवरण जाँचें और रिमोट कंट्रोल पर इंपोर्ट शुरू करें दबाएँ।</string>
     <string name="companion_saved_send_another">कोई दूसरा स्रोत भेजें</string>
-    <string name="companion_edit_page_title">OwnTV — स्रोत में बदलाव करें</string>
+    <string name="companion_edit_page_title">MyTV — स्रोत में बदलाव करें</string>
     <string name="companion_edit_heading"><xliff:g id="name">%1$s</xliff:g> में बदलाव करें</string>
     <string name="companion_edit_description">जो बदलना है बदलें और टीवी पर भेजें दबाएं। खाली छोड़ा गया फ़ील्ड अपना मौजूदा मान रखता है। बदलाव टीवी पर दिखेंगे — वहां रिमोट से सहेजें दबाएं।</string>
     <string name="companion_keep_current">मौजूदा मान रखने के लिए खाली छोड़ें</string>
@@ -189,9 +189,9 @@
     <string name="companion_saved_backup_link">कोई दूसरी फ़ाइल भेजें</string>
     <string name="companion_saved_image_body">आपका चित्र अब टीवी की पृष्ठभूमि है।</string>
     <string name="companion_saved_image_link">कोई दूसरा चित्र भेजें</string>
-    <string name="companion_backup_page_title">OwnTV — बैकअप रीस्टोर करें</string>
+    <string name="companion_backup_page_title">MyTV — बैकअप रीस्टोर करें</string>
     <string name="companion_backup_heading">बैकअप रीस्टोर करें</string>
-    <string name="companion_backup_description">कोई OwnTV बैकअप फ़ाइल (.own या पुरानी .json) चुनें और भेजें दबाएँ। उसे टीवी पर भेज दिया जाएगा — रिमोट कंट्रोल उठाएँ और वहाँ चुनें कि क्या रीस्टोर करना है।</string>
+    <string name="companion_backup_description">कोई MyTV बैकअप फ़ाइल (.own या पुरानी .json) चुनें और भेजें दबाएँ। उसे टीवी पर भेज दिया जाएगा — रिमोट कंट्रोल उठाएँ और वहाँ चुनें कि क्या रीस्टोर करना है।</string>
     <string name="companion_backup_file">बैकअप फ़ाइल</string>
     <string name="companion_choose_backup">कृपया पहले कोई बैकअप फ़ाइल चुनें।</string>
     <string name="companion_playlist_file">या कोई प्लेलिस्ट फ़ाइल अपलोड करें</string>
@@ -200,15 +200,15 @@
     <string name="companion_upload_failed">अपलोड नहीं हो सका (HTTP <xliff:g id="status">%1$d</xliff:g>)। PIN जाँचें और फिर से कोशिश करें।</string>
     <string name="companion_could_not_reach">टीवी से संपर्क नहीं हो सका। उसी Wi-Fi से जुड़े रहें और फिर से कोशिश करें।</string>
     <string name="companion_could_not_read">वह फ़ाइल पढ़ी नहीं जा सकी।</string>
-    <string name="companion_image_page_title">OwnTV — पृष्ठभूमि चित्र</string>
+    <string name="companion_image_page_title">MyTV — पृष्ठभूमि चित्र</string>
     <string name="companion_image_heading">पृष्ठभूमि चित्र भेजें</string>
     <string name="companion_image_description">कोई फ़ोटो (JPG, PNG या WebP) चुनें और भेजें दबाएँ। वह टीवी इंटरफ़ेस के पीछे पृष्ठभूमि चित्र बन जाएगा।</string>
     <string name="companion_image_file">चित्र फ़ाइल</string>
     <string name="companion_choose_image">कृपया पहले कोई चित्र चुनें।</string>
     <string name="companion_image_too_large">वह चित्र बहुत बड़ा है (अधिकतम 25 MB)।</string>
-    <string name="companion_download_page_title">OwnTV — बैकअप डाउनलोड करें</string>
+    <string name="companion_download_page_title">MyTV — बैकअप डाउनलोड करें</string>
     <string name="companion_download_heading">अपना बैकअप डाउनलोड करें</string>
-    <string name="companion_download_description">आपके टीवी ने OwnTV बैकअप फ़ाइल तैयार की है। इसे इस डिवाइस पर सहेजने के लिए बटन पर टैप करें (owntv-बैकअप.own)। इसे किसी सुरक्षित जगह पर रखें — आप बाद में इससे रीस्टोर कर सकते हैं।</string>
+    <string name="companion_download_description">आपके टीवी ने MyTV बैकअप फ़ाइल तैयार की है। इसे इस डिवाइस पर सहेजने के लिए बटन पर टैप करें (owntv-बैकअप.own)। इसे किसी सुरक्षित जगह पर रखें — आप बाद में इससे रीस्टोर कर सकते हैं।</string>
     <string name="companion_download_backup">बैकअप डाउनलोड करें</string>
     <string name="companion_error_bad_request">अमान्य अनुरोध</string>
     <string name="companion_error_body_too_large">रिक्वेस्ट बॉडी बहुत बड़ी है।</string>
@@ -252,13 +252,13 @@
     <string name="setup_stalker_device_id2_optional">डिवाइस ID2 (वैकल्पिक)</string>
     <string name="setup_stalker_signature_optional">हस्ताक्षर (वैकल्पिक)</string>
     <string name="companion_error_pair_failed">इस डिवाइस के साथ पेयर नहीं हो सका।</string>
-    <string name="local_sync_browser_title">OwnTV लोकल सिंक</string>
-    <string name="local_sync_browser_body">यह पता आपके दूसरे डिवाइस के OwnTV ऐप के लिए है। वहाँ लोकल सिंक खोलें और सूची में से यह डिवाइस चुनें।</string>
+    <string name="local_sync_browser_title">MyTV लोकल सिंक</string>
+    <string name="local_sync_browser_body">यह पता आपके दूसरे डिवाइस के MyTV ऐप के लिए है। वहाँ लोकल सिंक खोलें और सूची में से यह डिवाइस चुनें।</string>
     <string name="setup_step_display">डिस्प्ले</string>
     <string name="setup_step_playlist">प्लेलिस्ट</string>
     <string name="setup_step_ready">तैयार</string>
     <string name="setup_key_previous_step">पिछला चरण</string>
-    <string name="setup_welcome_title">OwnTV में आपका स्वागत है</string>
+    <string name="setup_welcome_title">MyTV में आपका स्वागत है</string>
     <string name="setup_welcome_sub">आपका अपना IPTV प्लेयर। शुरू करने के लिए भाषा चुनें — बाद में सेटिंग्स में बदल सकते हैं।</string>
     <plurals name="setup_languages_all">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> भाषा</item>
@@ -268,8 +268,8 @@
     <string name="setup_display_sub_mobile">इस फ़ोन पर इंटरफ़ेस और उसका टेक्स्ट कितना बड़ा है। नीचे की पंक्ति साथ-साथ बदलती है।</string>
     <string name="setup_line_zoom">स्क्रीन पर सब कुछ</string>
     <string name="setup_line_font">सिर्फ़ टेक्स्ट</string>
-    <string name="setup_line_app_icon">टीवी की होम स्क्रीन पर OwnTV कैसा दिखता है</string>
-    <string name="setup_line_app_icon_mobile">आपकी होम स्क्रीन पर OwnTV कैसा दिखता है</string>
+    <string name="setup_line_app_icon">टीवी की होम स्क्रीन पर MyTV कैसा दिखता है</string>
+    <string name="setup_line_app_icon_mobile">आपकी होम स्क्रीन पर MyTV कैसा दिखता है</string>
     <string name="setup_restore_card_line">किसी फ़ाइल से, या दूसरे डिवाइस से दूर से</string>
     <string name="setup_device_appear">सिंक मोड चालू वाले डिवाइस यहाँ दिखते हैं</string>
     <string name="setup_device_address_hint">या दूसरे डिवाइस का पता लिखें</string>

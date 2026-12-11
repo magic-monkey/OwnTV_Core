@@ -40,7 +40,7 @@
     <!-- Translators: Text-field label for a name input. -->
     <string name="common_name">Name</string>
     <!-- Translators: Default user display name placeholder. -->
-    <string name="common_own_tv_user">OwnTV User</string>
+    <string name="common_own_tv_user">MyTV User</string>
     <!-- Translators: Short label for proxy settings or status. -->
     <string name="common_proxy">Proxy</string>
     <!-- Translators: Text-field label for a title input. -->

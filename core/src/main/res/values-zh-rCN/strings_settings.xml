@@ -31,7 +31,7 @@
     <string name="settings_static">静态</string>
     <string name="settings_dynamic">动态</string>
     <string name="settings_use_proxy">使用代理</string>
-    <string name="settings_proxy_description">通过 HTTP 代理传输 OwnTV 的所有流量和播放数据。</string>
+    <string name="settings_proxy_description">通过 HTTP 代理传输 MyTV 的所有流量和播放数据。</string>
     <string name="settings_host">主机</string>
     <string name="settings_proxy_host_hint">proxy.example.com</string>
     <string name="settings_port">端口</string>
@@ -145,15 +145,15 @@
         <item quantity="other">剩余 <xliff:g id="remaining">%1$d</xliff:g> / <xliff:g id="limit">%2$d</xliff:g></item>
     </plurals>
     <string name="settings_metadata_active_source">当前来源</string>
-    <string name="settings_metadata_shared_worker_description">OwnTV Worker · 无需设置</string>
+    <string name="settings_metadata_shared_worker_description">MyTV Worker · 无需设置</string>
     <string name="settings_metadata_connection">连接</string>
     <string name="settings_metadata_remote_advanced">获取高级 TMDB 信息</string>
     <string name="settings_metadata_remote_advanced_description">使用你自己的 TMDB API 密钥或自建 Worker，而不是共享的默认服务。</string>
     <string name="settings_metadata_key_label">密钥</string>
     <string name="settings_metadata_server_label">服务器</string>
     <string name="settings_metadata_clear_advanced_title">不再使用你自己的密钥？</string>
-    <string name="settings_metadata_clear_advanced_message">你的 TMDB API 密钥和自有服务器地址将从此设备删除，OwnTV 将回到带有每日额度的内置共享服务。</string>
-    <string name="settings_metadata_fair_share">内置元数据服务由所有 OwnTV 用户共享，因此每台设备每天都有自己的额度。用完额度后，海报和简介会暂停显示，直到额度恢复；播放列表自带的信息不受影响。添加你自己的 TMDB API 密钥或服务器即可取消此限制：它是免费的，而且个人密钥几乎没有限制。</string>
+    <string name="settings_metadata_clear_advanced_message">你的 TMDB API 密钥和自有服务器地址将从此设备删除，MyTV 将回到带有每日额度的内置共享服务。</string>
+    <string name="settings_metadata_fair_share">内置元数据服务由所有 MyTV 用户共享，因此每台设备每天都有自己的额度。用完额度后，海报和简介会暂停显示，直到额度恢复；播放列表自带的信息不受影响。添加你自己的 TMDB API 密钥或服务器即可取消此限制：它是免费的，而且个人密钥几乎没有限制。</string>
     <string name="settings_metadata_limit_reached">今日元数据额度已用完 — 在“设置 → 元数据”中添加你自己的 TMDB 密钥即可取消此限制。</string>
     <string name="settings_metadata_language">元数据语言</string>
     <string name="settings_metadata_language_description">TMDB 提供的剧情、类型和标题的语言。TMDB 未翻译的字段将保持英文。详细信息按语言分别缓存，因此切换回来是即时的。</string>
@@ -256,9 +256,9 @@
     <string name="settings_audio_passthrough">Dolby/DTS 直通</string>
     <string name="settings_audio_passthrough_description">开启：当电视、回音壁或功放表示可以播放时，Dolby 和 DTS 不经解码直接发送（ExoPlayer）。关闭：由应用解码，在环绕声允许时仍为环绕声。mpv 始终解码。夜间模式或音量均衡开启时不使用。</string>
     <string name="settings_ffmpeg_audio">ExoPlayer 使用 FFmpeg 音频解码</string>
-    <string name="settings_ffmpeg_audio_description">开启：ExoPlayer 还能解码设备没有解码器的音频，例如 DTS、TrueHD 或 MP2。设备自带的解码器仍然优先。关闭：ExoPlayer 只使用设备的解码器。mpv 始终使用 FFmpeg 解码。更改后 OwnTV 将重启。</string>
+    <string name="settings_ffmpeg_audio_description">开启：ExoPlayer 还能解码设备没有解码器的音频，例如 DTS、TrueHD 或 MP2。设备自带的解码器仍然优先。关闭：ExoPlayer 只使用设备的解码器。mpv 始终使用 FFmpeg 解码。更改后 MyTV 将重启。</string>
     <string name="settings_line_ffmpeg_audio">用于设备无法解码的音频</string>
-    <string name="settings_ffmpeg_audio_restart_message">音频解码器将在 OwnTV 重启后切换。</string>
+    <string name="settings_ffmpeg_audio_restart_message">音频解码器将在 MyTV 重启后切换。</string>
     <string name="settings_night_mode">夜间模式</string>
     <string name="settings_night_mode_description">调低响亮的场景、调高轻声的对白，适合低音量观看。</string>
     <string name="settings_volume_leveling">音量均衡</string>
@@ -283,15 +283,15 @@
     <string name="settings_player_zoom">播放器缩放</string>
     <string name="settings_app_group">应用</string>
     <string name="settings_app_startup">应用启动</string>
-    <string name="settings_app_startup_description">OwnTV 启动时打开的内容</string>
+    <string name="settings_app_startup_description">MyTV 启动时打开的内容</string>
     <string name="settings_check_updates">检查更新</string>
     <string name="settings_check_updates_description">从 GitHub Releases 获取最新版本</string>
     <string name="settings_update_startup">启动时检查更新</string>
     <string name="settings_update_startup_description">应用打开时检查是否有新版本</string>
     <string name="settings_auto_start_boot">开机时自动启动</string>
-    <string name="settings_auto_start_boot_description">电视开机后打开 OwnTV</string>
+    <string name="settings_auto_start_boot_description">电视开机后打开 MyTV</string>
     <string name="settings_auto_start_wake">唤醒时自动启动</string>
-    <string name="settings_auto_start_wake_description">电视从待机唤醒后打开 OwnTV</string>
+    <string name="settings_auto_start_wake_description">电视从待机唤醒后打开 MyTV</string>
     <string name="settings_auto_start_needs_overlay">需要“显示在其他应用的上层”</string>
     <string name="settings_about">关于</string>
     <string name="settings_live_latency">直播延迟</string>
@@ -508,7 +508,7 @@
     <string name="settings_open_subtitles_api_key">OpenSubtitles 应用 API 密钥</string>
     <string name="settings_worker_server_url">Worker / 服务器网址</string>
     <string name="settings_shared">共享</string>
-    <string name="settings_open_subtitles_access_priority">两项都留空即使用 OwnTV 的共享 Worker。自定义 Worker 网址优先于直接填写的 API 密钥。账号登录状态仍按配置文件分别保存。</string>
+    <string name="settings_open_subtitles_access_priority">两项都留空即使用 MyTV 的共享 Worker。自定义 Worker 网址优先于直接填写的 API 密钥。账号登录状态仍按配置文件分别保存。</string>
     <string name="settings_remove_custom_access">移除自定义访问</string>
     <string name="settings_preferred_audio_language">首选音频语言</string>
     <string name="settings_audio_sync">音视频同步</string>
@@ -591,7 +591,7 @@
     <string name="settings_guide_synced">电视节目指南已同步</string>
     <string name="settings_guide_sync_failed">电视节目指南同步失败</string>
     <string name="settings_restore_remote_title">从其他设备恢复</string>
-    <string name="settings_restore_remote_description">在同一 Wi-Fi 下任何带浏览器的设备（手机、电脑或另一台电视）上扫描二维码（或打开网址），输入此 PIN，选择你的 OwnTV 备份文件并发送。然后在这里选择要恢复的内容。</string>
+    <string name="settings_restore_remote_description">在同一 Wi-Fi 下任何带浏览器的设备（手机、电脑或另一台电视）上扫描二维码（或打开网址），输入此 PIN，选择你的 MyTV 备份文件并发送。然后在这里选择要恢复的内容。</string>
     <string name="settings_try_again">重试</string>
     <string name="settings_new_pin">使用新 PIN 重新开始</string>
     <string name="settings_download_remote_title">在其他设备上下载</string>
@@ -606,7 +606,7 @@
     <string name="settings_catchup_timezone_automatic">自动</string>
     <string name="settings_catchup_timezone_device">设备</string>
     <string name="settings_catchup_player_ask">总是询问</string>
-    <string name="settings_catchup_player_internal">OwnTV 播放器</string>
+    <string name="settings_catchup_player_internal">MyTV 播放器</string>
     <string name="settings_catchup_player_external">外部播放器</string>
     <string name="settings_download_folder_title">选择下载文件夹</string>
     <string name="settings_pick_background_title">选择背景图</string>
@@ -746,9 +746,9 @@
     <string name="settings_sources_ignore_limit">忽略连接数限制</string>
     <string name="settings_sources_ignore_limit_on">已忽略连接数限制：多画面和录制可能会打开超过此播放列表所报告数量的流。提供商拒绝的流仍会照常提示。</string>
     <string name="settings_sources_probe_title">测试此播放列表？</string>
-    <string name="settings_sources_probe_warning">许多运营商从不说明你可以同时观看多少个频道，因此 OwnTV 会打开几个频道，看哪些能够持续播放，以此来确定。当前正在播放的内容会停止，此过程最多需要两分钟。</string>
+    <string name="settings_sources_probe_warning">许多运营商从不说明你可以同时观看多少个频道，因此 MyTV 会打开几个频道，看哪些能够持续播放，以此来确定。当前正在播放的内容会停止，此过程最多需要两分钟。</string>
     <string name="settings_sources_probe_running">正在检测此运营商允许的频道数量…（<xliff:g id="current">%1$d</xliff:g>/<xliff:g id="total">%2$d</xliff:g>）</string>
-    <string name="settings_sources_probe_unknown">OwnTV 无法确定此运营商允许多少个频道。</string>
+    <string name="settings_sources_probe_unknown">MyTV 无法确定此运营商允许多少个频道。</string>
     <string name="settings_sources_probe_skip">跳过</string>
     <string name="settings_sources_auto_refresh">⟳ <xliff:g id="mode">%1$s</xliff:g></string>
     <string name="settings_sources_default">默认</string>
@@ -984,7 +984,7 @@
     <string name="settings_move_category_keep">同时保留在“<xliff:g id="name">%1$s</xliff:g>”中</string>
     <string name="settings_move_category_action">移动</string>
     <string name="settings_dns_description">使用自定义 DNS 服务器进行域名查询</string>
-    <string name="settings_dns_toggle_description">通过自定义 DNS 服务器解析 OwnTV 的所有域名查询。</string>
+    <string name="settings_dns_toggle_description">通过自定义 DNS 服务器解析 MyTV 的所有域名查询。</string>
     <string name="settings_dns_use_custom">使用自定义 DNS</string>
     <string name="settings_dns_server_missing">自定义 DNS 已启用，但尚未配置服务器。请输入服务器地址并选择“保存”，或关闭此选项。</string>
     <string name="settings_dns_server">DNS 服务器</string>
@@ -1030,7 +1030,7 @@
     <string name="settings_live_preroll">预缓冲直播流</string>
     <string name="settings_live_preroll_description">在直播频道开始播放前以及出现卡顿后，先缓冲这么多视频。这是视频数据量，不是倒计时。关闭可获得最快的启动速度。</string>
     <string name="settings_live_tune_timeout">放弃频道的等待时间</string>
-    <string name="settings_live_tune_timeout_description">如果直播频道在此时间内仍未出画面，OwnTV 会停止尝试并告知你，而不是一边逐个试遍所有播放器一边留着黑屏。选择“从不”会一直尝试，在供应商已下架的频道上可能远超一分钟。供应商自己要求的等待时间不计入其中。</string>
+    <string name="settings_live_tune_timeout_description">如果直播频道在此时间内仍未出画面，MyTV 会停止尝试并告知你，而不是一边逐个试遍所有播放器一边留着黑屏。选择“从不”会一直尝试，在供应商已下架的频道上可能远超一分钟。供应商自己要求的等待时间不计入其中。</string>
     <string name="settings_live_preroll_per_playlist">按播放列表预缓冲</string>
     <string name="settings_live_preroll_per_playlist_description">可为单个播放列表覆盖上述设置，同时保持其他播放列表快速启动。</string>
     <string name="settings_live_engine_per_playlist">按播放列表设置直播电视播放器</string>
@@ -1051,7 +1051,7 @@
     <string name="settings_surround_auto_description_mobile">自动 — 尝试 Dolby/DTS 环绕声，如果扬声器、耳机或连接的接收器无法播放，则自动切换回立体声。推荐使用。</string>
     <string name="settings_surround_stereo_description">仅立体声 — 始终在应用内解码并输出普通 2.0 声音。适用于电视扬声器或立体声条形音箱，或音频落后于画面时使用。</string>
     <string name="settings_surround_stereo_description_mobile">仅立体声 — 始终在应用内解码并输出普通 2.0 声音。适用于内置扬声器、耳机或立体声条形音箱，或音频落后于画面时使用。</string>
-    <string name="settings_surround_forced_description">环绕声 — 将 Dolby/DTS 发送到真正的 5.1/7.1 接收器。如果声音消失或出现卡顿，OwnTV 仍会回退到立体声并通知你。</string>
+    <string name="settings_surround_forced_description">环绕声 — 将 Dolby/DTS 发送到真正的 5.1/7.1 接收器。如果声音消失或出现卡顿，MyTV 仍会回退到立体声并通知你。</string>
     <string name="settings_panel_width">面板宽度调整</string>
     <string name="settings_panel_width_description">调整电视直播、电影和剧集中的分类、列表和预览面板大小。</string>
     <string name="settings_vod_layout">影片与剧集布局</string>
@@ -1102,8 +1102,8 @@
     <string name="settings_auto_frame_rate_warning_suffix">不建议在此电视上使用：低于 Android 12 时无法平滑更改刷新率。</string>
     <string name="settings_auto_frame_rate_warning_title">不建议在此电视上使用</string>
     <string name="settings_auto_frame_rate_warning_title_mobile">不建议在此设备上使用</string>
-    <string name="settings_auto_frame_rate_warning_description">此设备运行的是 Android <xliff:g id="android_version">%1$s</xliff:g>。低于 Android 12 时，电视无法告知 OwnTV 它能平滑切换哪些刷新率，因此更改刷新率可能会导致屏幕黑屏一两秒——有时在播放一个节目期间还不止一次。\n\n我们建议在此设备上保持自动帧率关闭。如果您的电视切换得很顺畅，可以打开试试：您随时都可以改回来。</string>
-    <string name="settings_auto_frame_rate_warning_description_mobile">此设备运行的是 Android <xliff:g id="android_version">%1$s</xliff:g>。低于 Android 12 时，设备无法告知 OwnTV 它能平滑切换哪些刷新率，因此更改刷新率可能会导致屏幕黑屏一两秒——有时在播放一个节目期间还不止一次。\n\n我们建议在此设备上保持自动帧率关闭。如果您的屏幕切换得很顺畅，可以打开试试：您随时都可以改回来。</string>
+    <string name="settings_auto_frame_rate_warning_description">此设备运行的是 Android <xliff:g id="android_version">%1$s</xliff:g>。低于 Android 12 时，电视无法告知 MyTV 它能平滑切换哪些刷新率，因此更改刷新率可能会导致屏幕黑屏一两秒——有时在播放一个节目期间还不止一次。\n\n我们建议在此设备上保持自动帧率关闭。如果您的电视切换得很顺畅，可以打开试试：您随时都可以改回来。</string>
+    <string name="settings_auto_frame_rate_warning_description_mobile">此设备运行的是 Android <xliff:g id="android_version">%1$s</xliff:g>。低于 Android 12 时，设备无法告知 MyTV 它能平滑切换哪些刷新率，因此更改刷新率可能会导致屏幕黑屏一两秒——有时在播放一个节目期间还不止一次。\n\n我们建议在此设备上保持自动帧率关闭。如果您的屏幕切换得很顺畅，可以打开试试：您随时都可以改回来。</string>
     <string name="settings_auto_frame_rate_keep_off">保持关闭</string>
     <string name="settings_auto_frame_rate_turn_on_anyway">仍然开启</string>
     <string name="settings_language_request_workflow">想添加未列出的语言？请先提出语言请求。维护者会注册该语言并准备基础翻译文件；一旦它出现在 Hosted Weblate 上，你就可以开始贡献了。</string>
@@ -1236,7 +1236,7 @@
     <string name="local_sync_received_items">已接收的项目: <xliff:g id="count">%1$d</xliff:g></string>
     <string name="local_sync_sent">你的数据已发送</string>
     <string name="local_sync_failed">同步失败</string>
-    <string name="local_sync_error_unreachable">无法连接到该设备。请在那台设备上打开 OwnTV → 更多 → 本地同步，并开启同步模式。两台设备必须连接同一个 Wi-Fi。</string>
+    <string name="local_sync_error_unreachable">无法连接到该设备。请在那台设备上打开 MyTV → 更多 → 本地同步，并开启同步模式。两台设备必须连接同一个 Wi-Fi。</string>
     <string name="local_sync_error_unauthorized">另一台设备拒绝了连接。可能是 PIN 码不对，或者它已忘记本机。</string>
     <string name="local_sync_error_bad_payload">无法读取收到的内容。如果使用了密码，请确认两台设备上的密码相同。</string>
     <string name="local_sync_error_unknown">出了点问题，请重试。</string>
@@ -1254,7 +1254,7 @@
     <string name="local_auto_sync_waiting">正在等待 <xliff:g id="device">%1$s</xliff:g> 允许…</string>
     <string name="local_auto_sync_declined"><xliff:g id="device">%1$s</xliff:g> 未允许自动同步。</string>
     <string name="local_auto_sync_accept_title">允许自动同步？</string>
-    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> 希望在两台设备都打开 OwnTV 时与此设备自动同步。只有您在此设备上允许的内容才会传入，两台设备都可以关闭它。</string>
+    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> 希望在两台设备都打开 MyTV 时与此设备自动同步。只有您在此设备上允许的内容才会传入，两台设备都可以关闭它。</string>
     <string name="local_auto_sync_accept">允许</string>
     <string name="local_auto_sync_decline">不允许</string>
     <string name="local_auto_sync_what_to_sync">此设备同步的内容</string>
@@ -1270,7 +1270,7 @@
     <string name="local_auto_sync_turned_off"><xliff:g id="device">%1$s</xliff:g> 上的自动同步已关闭</string>
     <string name="local_auto_sync_unreachable">无法连接 <xliff:g id="device">%1$s</xliff:g>，稍后将重试</string>
     <string name="local_auto_sync_listen">保持自动同步监听</string>
-    <string name="local_auto_sync_listen_description">开启：只要此处打开了 OwnTV，已配对的设备就能与它同步。关闭：仅在同步模式开启时。</string>
+    <string name="local_auto_sync_listen_description">开启：只要此处打开了 MyTV，已配对的设备就能与它同步。关闭：仅在同步模式开启时。</string>
     <string name="local_auto_sync_listening">正在监听</string>
     <string name="more_pane_last_backup">上次备份</string>
     <string name="more_pane_encrypted">已加密</string>
@@ -1344,8 +1344,8 @@
     <string name="settings_multiview_keep_two">保持 2 个</string>
     <string name="settings_multiview_use_anyway">仍然使用</string>
     <string name="settings_app_icon">应用图标</string>
-    <string name="settings_app_icon_summary">OwnTV 图标和标志的颜色</string>
-    <string name="settings_app_icon_sheet_mobile">OwnTV 在主屏幕上的样子。应用会重启一次。</string>
+    <string name="settings_app_icon_summary">MyTV 图标和标志的颜色</string>
+    <string name="settings_app_icon_sheet_mobile">MyTV 在主屏幕上的样子。应用会重启一次。</string>
     <string name="settings_brand_accent">强调色徽标</string>
     <string name="app_icon_petrol">石油蓝</string>
     <string name="app_icon_sunflower">向日葵</string>
@@ -1356,8 +1356,8 @@
     <string name="app_icon_olive">橄榄绿</string>
     <string name="app_icon_olive_cream">奶油橄榄绿</string>
     <string name="app_icon_pixel">Pixel</string>
-    <string name="app_icon_restart_title">重启 OwnTV？</string>
-    <string name="app_icon_restart_message">你选择了新的图标和标志，重启 OwnTV 后生效。</string>
+    <string name="app_icon_restart_title">重启 MyTV？</string>
+    <string name="app_icon_restart_message">你选择了新的图标和标志，重启 MyTV 后生效。</string>
     <string name="app_icon_restart_now">立即重启</string>
     <string name="settings_navigation">导航</string>
     <string name="settings_navigation_description">左侧菜单的行为方式</string>
@@ -1526,10 +1526,10 @@
     <string name="settings_help_epg_sources">通过链接添加 XMLTV 节目指南源，或刷新、删除它。这些源会填充节目指南和直播电视中的节目信息。</string>
     <string name="settings_help_guide_days">节目指南预先保存多少天的节目。天数越少，指南刷新越快，数据库也越小。</string>
     <string name="settings_help_catchup_timezone">回看会播放提供商存档中的节目。自动模式使用提供商报告的时区，如未报告则按电视自身的时钟运行；如果回看开始时间仍然不对，请选择固定的 UTC 偏移。回看使用哪个播放器也在这里选择。</string>
-    <string name="settings_help_theme">OwnTV 是为深色主题设计的。“系统”在电视有相应设置时跟随电视；浅色适合明亮的房间。</string>
+    <string name="settings_help_theme">MyTV 是为深色主题设计的。“系统”在电视有相应设置时跟随电视；浅色适合明亮的房间。</string>
     <string name="settings_help_accent">为按钮、焦点光晕、进度条和高亮统一着色。选择一个预设，或按 OK 打开调色板并输入任意十六进制代码。</string>
     <string name="settings_help_focus">焦点项目周围的边框。选择它的颜色和粗细，让你坐在沙发上也能看清。</string>
-    <string name="settings_help_fonts">OwnTV 全局使用的字体，以及文字显示的大小。弹出窗口也使用同一字体。</string>
+    <string name="settings_help_fonts">MyTV 全局使用的字体，以及文字显示的大小。弹出窗口也使用同一字体。</string>
     <string name="settings_help_popup_size">整体放大或缩小弹出窗口、菜单和对话框。弹窗显得拥挤或遮住太多屏幕时可以调整。</string>
     <string name="settings_help_zoom">缩放屏幕上的所有内容。放大后远处更易阅读；缩小后能显示更多。低于 85%% 时，内存较小的电视盒可能内存不足。</string>
     <string name="settings_help_animations">开启时，面板、菜单和焦点会平滑移动。关闭后所有变化都会立即完成。</string>
@@ -1539,13 +1539,13 @@
     <string name="settings_help_vod_layout">影院式在海报网格后方显示焦点作品的图片。分栏则把分类、作品和详情并排显示。</string>
     <string name="settings_help_home">选择主页显示哪些行、按什么顺序，以及“正在热门”行的样式。</string>
     <string name="settings_help_customize">隐藏你从不看的分类和条目，给分类起自己的名字并按你的顺序排列。隐藏的内容可在这里恢复，不会丢失。</string>
-    <string name="settings_help_app_icon">电视主屏幕上的 OwnTV 图标。启动器可能需要片刻才会显示变化。</string>
-    <string name="settings_help_brand_accent">菜单、关于和设置向导中的 OwnTV 徽标会以你的强调色显示播放三角形。主屏幕上的图标保持原有颜色。</string>
-    <string name="settings_help_startup">OwnTV 启动时显示的内容：主页、上次观看的频道、你的收藏，或你指定的频道。</string>
-    <string name="settings_help_check_updates">立即在 GitHub 上查找较新的 OwnTV 并提示安装。你的播放列表、收藏和设置都会保留。</string>
-    <string name="settings_help_update_startup">每次启动 OwnTV 时查找新版本，有新版本时会告诉你。未经询问不会安装任何内容。</string>
-    <string name="settings_help_auto_start_boot">电视启动完成后自动打开 OwnTV，并显示应用启动中选择的界面。Android 只允许能显示在其他应用上层的应用自行打开，因此开启此项会打开该权限的设置页面。有些电视没有这项权限，在这些电视上无法自动启动。</string>
-    <string name="settings_help_auto_start_wake">每次电视从待机唤醒时打开 OwnTV，即使您是为了使用其他应用而唤醒电视。如果应用启动设置为打开某个频道，每次唤醒都会开始播放该直播流。开启期间，OwnTV 会保持一个带静默通知的小型后台服务。与开机时自动启动一样，它需要显示在其他应用上层的权限。</string>
+    <string name="settings_help_app_icon">电视主屏幕上的 MyTV 图标。启动器可能需要片刻才会显示变化。</string>
+    <string name="settings_help_brand_accent">菜单、关于和设置向导中的 MyTV 徽标会以你的强调色显示播放三角形。主屏幕上的图标保持原有颜色。</string>
+    <string name="settings_help_startup">MyTV 启动时显示的内容：主页、上次观看的频道、你的收藏，或你指定的频道。</string>
+    <string name="settings_help_check_updates">立即在 GitHub 上查找较新的 MyTV 并提示安装。你的播放列表、收藏和设置都会保留。</string>
+    <string name="settings_help_update_startup">每次启动 MyTV 时查找新版本，有新版本时会告诉你。未经询问不会安装任何内容。</string>
+    <string name="settings_help_auto_start_boot">电视启动完成后自动打开 MyTV，并显示应用启动中选择的界面。Android 只允许能显示在其他应用上层的应用自行打开，因此开启此项会打开该权限的设置页面。有些电视没有这项权限，在这些电视上无法自动启动。</string>
+    <string name="settings_help_auto_start_wake">每次电视从待机唤醒时打开 MyTV，即使您是为了使用其他应用而唤醒电视。如果应用启动设置为打开某个频道，每次唤醒都会开始播放该直播流。开启期间，MyTV 会保持一个带静默通知的小型后台服务。与开机时自动启动一样，它需要显示在其他应用上层的权限。</string>
     <string name="settings_help_dns">使用你选择的 DNS 服务器（而不是网络自带的）解析提供商的地址——当你的网络屏蔽或重定向这些地址时很有用。</string>
     <string name="settings_help_live_engine">ExoPlayer 打开频道快得多，也是唯一支持直播字幕的播放器。mpv 能播放 ExoPlayer 无法播放的频道，包括一些特殊音频。组合选项会在第一个播放器失败时尝试另一个。</string>
     <string name="settings_help_hw">使用电视的硬件解码器：4K 流畅、发热更少。只有在部分流卡顿或出现马赛克时才关闭，届时由软件解码器处理。</string>
@@ -1560,7 +1560,7 @@
     <string name="settings_help_timeshift_window">在没有回看的频道上，“暂停和倒回直播电视”最多能倒回多久。越长，此设备存储中保留的频道内容越多。</string>
     <string name="settings_help_resume">“询问是否继续”会在电影或剧集有已保存位置时提供“继续”或“从头开始”。“总是继续”从上次停止处播放；“从不继续”从头开始。</string>
     <string name="settings_help_mini">浏览时在角落继续播放频道的小播放器。可选择大小和所在角落。</string>
-    <string name="settings_help_pip">视频全屏或在迷你播放器中播放时，按主页键或打开其他应用，视频会在电视其他画面上方的小窗口中继续播放。再次打开 OwnTV 可恢复全屏；关闭窗口即停止播放。多画面只在 OwnTV 内使用。</string>
+    <string name="settings_help_pip">视频全屏或在迷你播放器中播放时，按主页键或打开其他应用，视频会在电视其他画面上方的小窗口中继续播放。再次打开 MyTV 可恢复全屏；关闭窗口即停止播放。多画面只在 MyTV 内使用。</string>
     <string name="settings_key_palette">调色板</string>
     <string name="settings_live_preview_note">移动时变化就会显示在这里，无需离开该行。</string>
     <string name="settings_synced_at"><xliff:g id="when">%1$s</xliff:g>同步</string>
@@ -1571,7 +1571,7 @@
     <string name="settings_profile_add">添加配置文件</string>
     <string name="settings_profile_add_line">拥有独立收藏、记录和设置的观众</string>
     <plurals name="settings_help_language">
-        <item quantity="other">OwnTV 所有菜单和消息使用的语言。支持 <xliff:g id="count">%1$d</xliff:g> 种语言；在你选择之前跟随电视自身的语言。</item>
+        <item quantity="other">MyTV 所有菜单和消息使用的语言。支持 <xliff:g id="count">%1$d</xliff:g> 种语言；在你选择之前跟随电视自身的语言。</item>
     </plurals>
     <plurals name="settings_profile_count">
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 个配置文件</item>
@@ -1606,8 +1606,8 @@
     <string name="settings_home_show_row">显示此行</string>
     <string name="settings_home_move_row">移动（▲ ▼，然后按 OK）</string>
     <string name="settings_line_remote_shortcuts_on">关闭后保留按键分配</string>
-    <string name="settings_language_system_help">OwnTV 跟随电视语言（当前为 <xliff:g id="language">%1$s</xliff:g>）。在下方选择一种语言，仅在 OwnTV 中使用。</string>
-    <string name="settings_language_pick_help">在 OwnTV 中使用 <xliff:g id="language">%1$s</xliff:g>，不受电视语言影响。</string>
+    <string name="settings_language_system_help">MyTV 跟随电视语言（当前为 <xliff:g id="language">%1$s</xliff:g>）。在下方选择一种语言，仅在 MyTV 中使用。</string>
+    <string name="settings_language_pick_help">在 MyTV 中使用 <xliff:g id="language">%1$s</xliff:g>，不受电视语言影响。</string>
     <string name="settings_key_use">使用</string>
     <string name="settings_line_metadata_source">电影和剧集详情的来源</string>
     <string name="settings_line_metadata_language">来自 TMDB 的简介、类型和标题</string>
@@ -1654,7 +1654,7 @@
     <string name="settings_line_glass_bg">背景、图片效果、玻璃</string>
     <string name="settings_bg_background">背景</string>
     <string name="settings_line_bg_background">每个屏幕后面的内容</string>
-    <string name="settings_help_bg_background">Stage 显示 OwnTV 自带的柔和颜色。图片在每个屏幕后面显示你自己的图片。纯色是平整的深色填充。</string>
+    <string name="settings_help_bg_background">Stage 显示 MyTV 自带的柔和颜色。图片在每个屏幕后面显示你自己的图片。纯色是平整的深色填充。</string>
     <string name="settings_bg_stage">Stage</string>
     <string name="settings_bg_picture">图片</string>
     <string name="settings_bg_plain">纯色</string>

@@ -29,15 +29,15 @@
     <string name="setup_get_started">始める</string>
     <string name="setup_display_size_title">読みやすい大きさに調整</string>
     <string name="setup_before_you_start">始める前に</string>
-    <string name="setup_disclaimer">OwnTVはメディアプレーヤーにすぎません。チャンネル、プレイリスト、コンテンツは一切含まれていません。合法的にアクセスできるご自身のXtream、M3U、Stalker、またはJellyfinソースを追加する責任はユーザーにあります。</string>
+    <string name="setup_disclaimer">MyTVはメディアプレーヤーにすぎません。チャンネル、プレイリスト、コンテンツは一切含まれていません。合法的にアクセスできるご自身のXtream、M3U、Stalker、またはJellyfinソースを追加する責任はユーザーにあります。</string>
     <string name="setup_i_understand">理解しました</string>
-    <string name="setup_set_up_owntv">OwnTVをセットアップ</string>
+    <string name="setup_set_up_owntv">MyTVをセットアップ</string>
     <string name="setup_setup_choice_description">新しく始めるか、バックアップファイルまたは別の端末からプロフィール、プレイリスト、お気に入りを復元します。</string>
     <string name="setup_new_profile">新しいプロフィール</string>
     <string name="setup_create_profile_add_sources">プロフィールを作成してソースを追加</string>
     <string name="setup_import_profiles_playlists">ファイルからプロフィールとプレイリストをインポート</string>
     <string name="setup_sync_device">別の端末から</string>
-    <string name="setup_sync_device_description">Wi-Fi 経由でもう一方の OwnTV 端末からすべてをコピーします</string>
+    <string name="setup_sync_device_description">Wi-Fi 経由でもう一方の MyTV 端末からすべてをコピーします</string>
     <string name="setup_add_playlist">プレイリストを追加</string>
     <string name="setup_add_playlist_description">このプロフィールにソースを追加するか、後でセットアップします。</string>
     <string name="setup_existing">既存</string>
@@ -91,7 +91,7 @@
     <string name="setup_edit_source">ソースを編集</string>
     <string name="setup_edit_from_phone">別の端末から編集</string>
     <string name="setup_edit_source_description">このソースの詳細を更新するか、自動更新設定を変更します。</string>
-    <string name="setup_byo_source_description">OwnTVはプレーヤーです。ご自身のXtream、M3U、Stalker、またはJellyfinソースを追加してください。</string>
+    <string name="setup_byo_source_description">MyTVはプレーヤーです。ご自身のXtream、M3U、Stalker、またはJellyfinソースを追加してください。</string>
     <string name="setup_xtream">Xtream</string>
     <string name="setup_m3u">M3U / M3U8</string>
     <string name="setup_stalker_mac">Stalker（MAC）</string>
@@ -150,7 +150,7 @@
     <string name="setup_mag254">MAG254</string>
     <string name="setup_mag270">MAG270</string>
     <string name="setup_mag420">MAG420</string>
-    <string name="companion_pin_page_title">OwnTV — PINを入力</string>
+    <string name="companion_pin_page_title">MyTV — PINを入力</string>
     <string name="companion_pin_heading">PINを入力</string>
     <string name="companion_pin_description">続行するには、TVに表示されている6桁のPINを入力してください。</string>
     <string name="companion_pin_placeholder">••••••</string>
@@ -165,18 +165,18 @@
     <string name="companion_open_subtitles_description">テレビ用にOpenSubtitlesへサインインします。ご自身のAPI情報は、お持ちの場合のみ下に入力してください。</string>
     <string name="companion_service_config_sent">接続情報がテレビで待機しています。テレビ側で確認して保存してください。</string>
     <string name="companion_service_config_again">別の接続情報を送信</string>
-    <string name="companion_add_page_title">OwnTV — ソースを追加</string>
+    <string name="companion_add_page_title">MyTV — ソースを追加</string>
     <string name="companion_add_heading">ソースを追加</string>
     <string name="companion_add_description">1つのソースの情報を入力して［送信］を押してください。TVに表示されたら、準備ができた時点でリモコンを手に取り、TV側で［インポートを開始］を押してください。</string>
     <string name="companion_default_playlist">デフォルトのプレイリスト</string>
     <string name="companion_send_to_tv">TVに送信</string>
     <string name="companion_sync_xtream_hint">同期する項目 — ［今すぐ］は最初にインポートし、［後で］はバックグラウンドで同期します。［オフ］は取得しません。</string>
     <string name="companion_sync_stalker_hint">同期する項目 — ライブTVのデフォルトは［今すぐ］、映画／シリーズのデフォルトは［後で］です（Stalker VODは低速です）。</string>
-    <string name="companion_saved_page_title">OwnTV — 送信完了</string>
+    <string name="companion_saved_page_title">MyTV — 送信完了</string>
     <string name="companion_saved_heading">TVに送信しました ✓</string>
     <string name="companion_saved_source_body"><xliff:g id="name">%1$s</xliff:g>がTVの［ソースを追加］画面に表示されています。そこで詳細を確認し、リモコンで［インポートを開始］を押してください。</string>
     <string name="companion_saved_send_another">別のソースを送信</string>
-    <string name="companion_edit_page_title">OwnTV — ソースを編集</string>
+    <string name="companion_edit_page_title">MyTV — ソースを編集</string>
     <string name="companion_edit_heading"><xliff:g id="name">%1$s</xliff:g> を編集</string>
     <string name="companion_edit_description">必要な箇所を変更して「TVに送信」を押してください。空欄のままの項目は現在の値が保たれます。変更は TV に表示されるので、リモコンで「保存」を押してください。</string>
     <string name="companion_keep_current">空欄のままにすると現在の値を保持します</string>
@@ -186,9 +186,9 @@
     <string name="companion_saved_backup_link">別のファイルを送信</string>
     <string name="companion_saved_image_body">画像がTVの背景になりました。</string>
     <string name="companion_saved_image_link">別の画像を送信</string>
-    <string name="companion_backup_page_title">OwnTV — バックアップを復元</string>
+    <string name="companion_backup_page_title">MyTV — バックアップを復元</string>
     <string name="companion_backup_heading">バックアップを復元</string>
-    <string name="companion_backup_description">OwnTVのバックアップファイル（.ownまたは旧形式の.json）を選択し、［送信］を押してください。TVに転送されたら、リモコンを手に取り、TV側で復元する項目を選択してください。</string>
+    <string name="companion_backup_description">MyTVのバックアップファイル（.ownまたは旧形式の.json）を選択し、［送信］を押してください。TVに転送されたら、リモコンを手に取り、TV側で復元する項目を選択してください。</string>
     <string name="companion_backup_file">バックアップファイル</string>
     <string name="companion_choose_backup">先にバックアップファイルを選択してください。</string>
     <string name="companion_playlist_file">またはプレイリストファイルをアップロード</string>
@@ -197,15 +197,15 @@
     <string name="companion_upload_failed">アップロードに失敗しました（HTTP <xliff:g id="status">%1$d</xliff:g>）。PINを確認して、もう一度試してください。</string>
     <string name="companion_could_not_reach">TVに接続できませんでした。同じWi-Fiに接続したまま、もう一度試してください。</string>
     <string name="companion_could_not_read">そのファイルを読み取れませんでした。</string>
-    <string name="companion_image_page_title">OwnTV — 背景画像</string>
+    <string name="companion_image_page_title">MyTV — 背景画像</string>
     <string name="companion_image_heading">背景画像を送信</string>
     <string name="companion_image_description">写真（JPG、PNG、またはWebP）を選択し、［送信］を押してください。TVインターフェースの背後に表示される背景画像になります。</string>
     <string name="companion_image_file">画像ファイル</string>
     <string name="companion_choose_image">先に画像を選択してください。</string>
     <string name="companion_image_too_large">その画像は大きすぎます（最大25 MB）。</string>
-    <string name="companion_download_page_title">OwnTV — バックアップをダウンロード</string>
+    <string name="companion_download_page_title">MyTV — バックアップをダウンロード</string>
     <string name="companion_download_heading">バックアップをダウンロード</string>
-    <string name="companion_download_description">テレビでOwnTVのバックアップファイルを準備しました。ボタンをタップして、このデバイスに保存してください（owntv-backup.own）。後で復元できるよう、安全な場所に保管してください。</string>
+    <string name="companion_download_description">テレビでMyTVのバックアップファイルを準備しました。ボタンをタップして、このデバイスに保存してください（owntv-backup.own）。後で復元できるよう、安全な場所に保管してください。</string>
     <string name="companion_download_backup">バックアップをダウンロード</string>
     <string name="companion_error_bad_request">不正なリクエスト</string>
     <string name="companion_error_body_too_large">リクエスト本文が大きすぎます。</string>
@@ -249,13 +249,13 @@
     <string name="setup_stalker_device_id2_optional">デバイスID2（任意）</string>
     <string name="setup_stalker_signature_optional">署名（任意）</string>
     <string name="companion_error_pair_failed">この端末とペアリングできませんでした。</string>
-    <string name="local_sync_browser_title">OwnTV ローカル同期</string>
-    <string name="local_sync_browser_body">このアドレスは、もう一方の端末の OwnTV アプリ用です。そちらでローカル同期を開き、一覧からこの端末を選んでください。</string>
+    <string name="local_sync_browser_title">MyTV ローカル同期</string>
+    <string name="local_sync_browser_body">このアドレスは、もう一方の端末の MyTV アプリ用です。そちらでローカル同期を開き、一覧からこの端末を選んでください。</string>
     <string name="setup_step_display">表示</string>
     <string name="setup_step_playlist">プレイリスト</string>
     <string name="setup_step_ready">完了</string>
     <string name="setup_key_previous_step">前の手順</string>
-    <string name="setup_welcome_title">OwnTV へようこそ</string>
+    <string name="setup_welcome_title">MyTV へようこそ</string>
     <string name="setup_welcome_sub">あなた専用の IPTV プレーヤーです。まず言語を選んでください。あとで設定から変更できます。</string>
     <plurals name="setup_languages_all">
         <item quantity="other">全 <xliff:g id="count">%1$d</xliff:g> 言語</item>
@@ -264,8 +264,8 @@
     <string name="setup_display_sub_mobile">このスマートフォンでの画面と文字の大きさ。下の行が操作に合わせて変わります。</string>
     <string name="setup_line_zoom">画面のすべて</string>
     <string name="setup_line_font">文字のみ</string>
-    <string name="setup_line_app_icon">テレビのホーム画面での OwnTV の見え方</string>
-    <string name="setup_line_app_icon_mobile">ホーム画面での OwnTV の見え方</string>
+    <string name="setup_line_app_icon">テレビのホーム画面での MyTV の見え方</string>
+    <string name="setup_line_app_icon_mobile">ホーム画面での MyTV の見え方</string>
     <string name="setup_restore_card_line">ファイルから、または別の機器からリモートで</string>
     <string name="setup_device_appear">同期モードがオンの機器がここに表示されます</string>
     <string name="setup_device_address_hint">または相手の機器のアドレスを入力</string>

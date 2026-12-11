@@ -30,7 +30,7 @@
     <string name="content_genre_scifi">Sci-fi</string>
     <string name="content_genre_series">Sorozatok</string>
     <string name="content_genre_sport">Sport</string>
-    <string name="content_exit_owntv">Kilépsz az OwnTV-ből?</string>
+    <string name="content_exit_owntv">Kilépsz az MyTV-ből?</string>
     <string name="content_exit_confirmation">Biztosan bezárod az alkalmazást?</string>
     <string name="content_restore_incomplete_title">Egy visszaállítás nem fejeződött be</string>
     <string name="content_restore_incomplete_message">Az alkalmazás bezárult, miközben a(z) <xliff:g id="description">%1$s</xliff:g> visszaállítása folyt, ezért egy része hiányozhat. Semmi nem törlődött — futtasd le ugyanazt a visszaállítást újra a Beállítások → Biztonsági mentés és visszaállítás menüben a hiányzó rész pótlásához.</string>
@@ -178,7 +178,7 @@
     <string name="content_storage_choose_folder">Másik mappa választása…</string>
     <string name="content_storage_chosen_folder">Kiválasztott mappa</string>
     <string name="content_storage_folder_lost">Ez a mappa már nem érhető el. Válassza ki újra, vagy válasszon másikat.</string>
-    <string name="content_storage_folder_fallback">A letöltési mappa most nem érhető el, ezért a letöltések az OwnTV saját mappájába kerülnek, amíg vissza nem tér.</string>
+    <string name="content_storage_folder_fallback">A letöltési mappa most nem érhető el, ezért a letöltések az MyTV saját mappájába kerülnek, amíg vissza nem tér.</string>
     <string name="content_downloads_queued">Sorban áll…</string>
     <string name="content_downloads_failed_group">Sikertelen</string>
     <string name="content_downloads_play">Lejátszás</string>
@@ -274,7 +274,7 @@
     <string name="content_epg_favourite">Kedvenc</string>
     <string name="content_epg_unfavourite">Eltávolítás a kedvencekből</string>
     <string name="content_epg_player_choice_description">Állíts be állandó választást a Beállítások › Visszanézés menüben.</string>
-    <string name="content_epg_own_player">OwnTV-lejátszó</string>
+    <string name="content_epg_own_player">MyTV-lejátszó</string>
     <string name="content_epg_external_player">Külső lejátszó</string>
     <string name="content_epg_time_offset">EPG-időeltolás</string>
     <string name="content_epg_shift_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="minutes">%2$s</xliff:g>p</string>

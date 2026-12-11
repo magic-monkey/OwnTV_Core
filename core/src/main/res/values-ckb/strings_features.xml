@@ -180,8 +180,8 @@
     <string name="update_not_enough_space">بۆ نوێکردنەوە بۆشایی پێویست نییە. نزیکەی <xliff:g id="size">%1$s</xliff:g> بەتاڵ بکەرەوە و دووبارە هەوڵ بدەرەوە.</string>
     <string name="update_damaged_download">نوێکردنەوەکە نە\'کرا بە تەواوی دابگیرێت. پەیوەندییەکەت بپشکنە و دووبارە هەوڵ بدەرەوە.</string>
     <string name="update_install_rejected">دامەزرێنەری سیستەم نوێکردنەوەکەی ڕەت کردەوە: <xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">OwnTV v<xliff:g id="available">%1$s</xliff:g> ئامادەیە (وەشانی ئێستات v<xliff:g id="current">%2$s</xliff:g>ـە).</string>
-    <string name="recovery_title">OwnTV نەیتوانی بنکەدراوەکەی بکاتەوە</string>
+    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g> ئامادەیە (وەشانی ئێستات v<xliff:g id="current">%2$s</xliff:g>ـە).</string>
+    <string name="recovery_title">MyTV نەیتوانی بنکەدراوەکەی بکاتەوە</string>
     <string name="recovery_data_safe_full">پرۆفایلەکانت, لیستەکانی لێدانت, دڵخوازەکان و مێژوو نەسڕاونەتەوە — ئەمە شکستی بەرزکردنەوەی وەشانی بنکەدراوەیە, و داتاکان هێشتا لەسەر ئەم ئامێرەن.\n\nتکایە ڕاپۆرتی ئەمە بنێرە تا چاک بکرێت, و پەیامی خوارەوەش لەگەڵیدا بنێرە.</string>
     <string name="recovery_retry">دووبارە هەوڵ بدەرەوە</string>
     <string name="recovery_backup_hint">ئەگەر فایلێکی پاشەکەوتت هەیە دەتوانیت ئەپەکە ڕێکبخەیتەوە و دواتر پاشەکەوتەکە بگەڕێنیتەوە. ڕێکخستنەوە هەموو شتێکی هەڵگیراو لەسەر ئەم ئامێرە دەسڕێتەوە.</string>
@@ -189,7 +189,7 @@
     <string name="recovery_reset">ڕێکخستنەوەی داتاکانی ئەپ (دوایین چارە)</string>
     <string name="recording_notification_title">تۆمارکردن</string>
     <string name="auto_start_notification_channel">دەستپێکردنی خۆکار لە کاتی هەستان-ەوە</string>
-    <string name="auto_start_notification_text">OwnTV کاتێک تەلەڤیزیۆنەکە هەڵدەستێتەوە دەکرێتەوە</string>
+    <string name="auto_start_notification_text">MyTV کاتێک تەلەڤیزیۆنەکە هەڵدەستێتەوە دەکرێتەوە</string>
     <string name="recording_failed_no_space">وەستا: هیچ بۆشاییەک نەماوە</string>
     <string name="recording_failed_no_connection">هیچ پەیوەندییەکی بەردەست لە دابینکەرەکەت نییە</string>
     <string name="recording_failed_clash">تۆمارکردنێکی تر پەیوەندییەکەی بەکاردەهێنا</string>
@@ -230,13 +230,13 @@
     <string name="settings_recording_pre_roll_description">بە ئەم ماوەیە پێش کاتی دەستپێکی دیاریکراو دەست پێ بکە, بۆ ئەوەی ئەگەر پەخش کەمێک زووتر دەستی پێکرد سەرەتاکەی تۆمار بکرێت.</string>
     <string name="settings_recording_post_roll">دوای کۆتایی بەردەوام بە</string>
     <string name="settings_recording_post_roll_description">بە ئەم ماوەیە دوای کاتی کۆتایی دیاریکراو بەردەوام بە, بۆ ئەوەی بەرنامەیەک کە درێژتر دەخایەنێت نەبڕدرێت.</string>
-    <string name="settings_recording_timers_inexact">ئەم ئامێرە ڕێگە بە OwnTV نادات ئاگادارکەرەوەی ورد دابنێت, بۆیە لەوانەیە تۆمارکردن چەند خولەکێک درەنگ دەست پێ بکات. تۆمارکردن زووتر دەست پێ دەکات بۆ قەرەبووکردنەوەی ئەمە.</string>
+    <string name="settings_recording_timers_inexact">ئەم ئامێرە ڕێگە بە MyTV نادات ئاگادارکەرەوەی ورد دابنێت, بۆیە لەوانەیە تۆمارکردن چەند خولەکێک درەنگ دەست پێ بکات. تۆمارکردن زووتر دەست پێ دەکات بۆ قەرەبووکردنەوەی ئەمە.</string>
     <plurals name="recording_minutes">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> خولەک</item>
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> خولەک</item>
     </plurals>
     <string name="recording_failed_encrypted">ئەم کەناڵە کۆدکراوە و ناتوانرێت تۆمار بکرێت</string>
-    <string name="recording_failed_drm">ئەم کەناڵە بە DRM-پارێزراوە, بۆیە دەکرێت سەیر بکرێت بەڵام تۆمار ناکرێت. ئەم پاراستنە لەلایەن دابینکەرەکەتەوەیە, نەک OwnTV.</string>
+    <string name="recording_failed_drm">ئەم کەناڵە بە DRM-پارێزراوە, بۆیە دەکرێت سەیر بکرێت بەڵام تۆمار ناکرێت. ئەم پاراستنە لەلایەن دابینکەرەکەتەوەیە, نەک MyTV.</string>
     <string name="recording_failed_metered">بە داتای مۆبایل تۆمار نەکرا</string>
     <string name="recording_card_empty_title">هێشتا هیچ تۆمار نەکراوە</string>
     <string name="recording_card_body">لە ڕێبەری تەلەڤیزیۆن بەرنامەیەک هەڵبژێرە و تۆمار بکە هەڵبژێرە, یان لەسەر کەناڵێک پەنجە-ڕابگرە و کاتێک دیاری بکە. تۆمارەکە لێرە دەردەکەوێت, تەنانەت کاتێک شتێکی تر سەیر دەکەیت.</string>
@@ -496,7 +496,7 @@
     <string name="sports_live_refresh_description">تەنها لە کاتی پیشاندانی پەڕەیەکی وەرزشی یان ئەنجامێک</string>
     <string name="sports_about">دەربارەی داتای وەرزشی</string>
     <string name="sports_about_summary">ئەنجامەکان: ESPN · کەناڵەکان: لیستی پەخش و ڕێبەری بەرنامەکانت</string>
-    <string name="sports_alerts_when_closed">ئاگادارکردنەوە کاتێک OwnTV داخراوە</string>
+    <string name="sports_alerts_when_closed">ئاگادارکردنەوە کاتێک MyTV داخراوە</string>
     <string name="sports_alerts_when_closed_description">یەک جار داوای مۆڵەتی ئاگادارکردنەوە دەکات</string>
     <string name="sports_alert_me_about">ئاگادارم بکەرەوە لە</string>
     <string name="sports_kind_goals">گۆڵ و ویکێتەکان</string>
@@ -507,7 +507,7 @@
     <string name="sports_live_card">کارتی ئەنجامی ڕاستەوخۆ</string>
     <string name="sports_live_card_offer">پێشنیاری کارتی ئەنجامی ڕاستەوخۆ بکە</string>
     <string name="sports_live_card_description">هەر 30 چرکەیەک تا کۆتایی یاری نوێ دەبێتەوە; لە یارییەکەوە دەستی پێ دەکەیت</string>
-    <string name="sports_alerts_footnote">کاتێک OwnTV داخراوە, ئاگادارکردنەوەکان زۆرجار لە ماوەی خولەکێکدا دەگەن. ئەگەر مۆبایلەکە ماوەیەکی زۆر بێجووڵە و بە شاشەی کوژاوە مابێتەوە, ڕەنگە Android تا نزیکەی 15 خولەک دوايان بخات. کارتی ئەنجامی ڕاستەوخۆ دوا ناکەوێت.</string>
+    <string name="sports_alerts_footnote">کاتێک MyTV داخراوە, ئاگادارکردنەوەکان زۆرجار لە ماوەی خولەکێکدا دەگەن. ئەگەر مۆبایلەکە ماوەیەکی زۆر بێجووڵە و بە شاشەی کوژاوە مابێتەوە, ڕەنگە Android تا نزیکەی 15 خولەک دوايان بخات. کارتی ئەنجامی ڕاستەوخۆ دوا ناکەوێت.</string>
     <string name="sports_search_teams">گەڕان بەدوای تیمەکان, یاریزانەکان, خولەکان</string>
     <string name="sports_suggested">پێشنیارکراو بەپێی ئەوەی سەیری دەکەیت</string>
     <plurals name="sports_watched_matches">
@@ -516,7 +516,7 @@
     </plurals>
     <string name="sports_league_label">خول</string>
     <string name="sports_no_playlist_title">لیستی پەخشێک زیاد بکە بۆ سەیرکردنی یارییەکان</string>
-    <string name="sports_no_playlist_body">ئەنجامەکان, خشتەکان و ئاگادارکردنەوەکان بەبێ لیستی پەخشیش کار دەکەن. بە لیستی پەخشێک, OwnTV هەموو ئەو کەناڵانە دەدۆزێتەوە کە ئەم یارییە پەخش دەکەن.</string>
+    <string name="sports_no_playlist_body">ئەنجامەکان, خشتەکان و ئاگادارکردنەوەکان بەبێ لیستی پەخشیش کار دەکەن. بە لیستی پەخشێک, MyTV هەموو ئەو کەناڵانە دەدۆزێتەوە کە ئەم یارییە پەخش دەکەن.</string>
     <string name="sports_add_playlist">زیادکردنی لیستی پەخش</string>
     <string name="sports_home_row">وەرزشی ڕاستەوخۆ</string>
     <string name="sports_home_row_description">یارییە بەدواداچوونکراوەکان, کاتێک یەکێکیان ڕاستەوخۆیە یان خەریکە دەست پێ دەکات</string>
@@ -526,7 +526,7 @@
     <string name="sports_sport_buttons">دوگمەکانی وەرزش</string>
     <string name="sports_sport_buttons_mine">وەرزشەکانی من</string>
     <string name="sports_sport_buttons_all">هەموو وەرزشەکان</string>
-    <string name="sports_sport_buttons_description">وەرزشەکانی من: تەنها ئەوانەی هەڵتبژاردوون. هەموو وەرزشەکان: هەموو ئەو خولانەی OwnTV دەیانناسێت, کە بارکردنیان کاتی زیاتر دەخایەنێت.</string>
+    <string name="sports_sport_buttons_description">وەرزشەکانی من: تەنها ئەوانەی هەڵتبژاردوون. هەموو وەرزشەکان: هەموو ئەو خولانەی MyTV دەیانناسێت, کە بارکردنیان کاتی زیاتر دەخایەنێت.</string>
     <string name="sports_auto_rebuild">ئامادەکردنەوەی خۆکار</string>
     <string name="sports_auto_rebuild_description">ئەنجامەکان, وردەکاریی یارییەکان و خشتەکان هەر چەند جارێک بە خۆکار دووبارە وەردەگیرێن</string>
     <plurals name="sports_auto_rebuild_hours">
