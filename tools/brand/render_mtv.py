@@ -41,6 +41,15 @@ PAL = {
     'pixel':       dict(bg='#0E1618', ink='#F5EDDA', acc='#52DBC8', tri='#0E1618'),
 }
 
+# The wordmark's "TV" colour per theme, for the splash branding image. These are the old brand
+# palette's accents: the badge disc above uses a different, stronger colour on several themes
+# (eggshell's badge is red, its "TV" the pale cyan), and the splash has always used the wordmark's.
+SPLASH_ACC = {
+    'petrol': '#5CC2BC', 'sunflower': '#FFD24D', 'cobalt': '#8AAAFF', 'tomato': '#FF9C84',
+    'board': '#52DBC8', 'eggshell': '#86D3DB', 'olive': '#A5CC4E', 'olive_cream': '#A5CC4E',
+    'pixel': '#52DBC8',
+}
+
 # ---- the mark, in the 108-unit design canvas -----------------------------------------------------
 M_STROKE = 11.5
 M_POINTS = [(30, 80), (30, 36), (54, 62), (78, 36), (78, 80)]
@@ -196,6 +205,40 @@ def write(path, text):
         fh.write(HEADER + text)
 
 
+def splash_name(acc, w, h, font_path):
+    """Android 12+ splash branding image: "MyTV" alone, "My" white and "TV" in the theme accent.
+
+    Same artboard as the old wordmark image (200x80 dp, ink 0.325 of the height, centred), so the
+    splash layout does not shift.
+    """
+    img = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    fpx = round(h * 0.325 / 0.72)        # cap height = 0.325 h, Jakarta's cap is ~0.72 em
+    f = ImageFont.truetype(font_path, fpx)
+    try:
+        f.set_variation_by_axes([800, 100])
+    except Exception:
+        pass
+    tr = -0.025 * fpx
+    parts = [('My', '#FFFFFF'), ('TV', acc)]
+
+    tw = sum(f.getlength(t) for t, _ in parts) + tr * (sum(len(t) for t in parts) - 1)
+    x0 = (w - tw) / 2
+    asc, desc = f.getmetrics()
+    d = ImageDraw.Draw(img)
+    x = x0
+    # lay the letters out on the baseline first, then shift so the ink is vertically centred
+    y = h / 2 - (asc + desc) / 2
+    for text, colour in parts:
+        for ch in text:
+            d.text((x, y), ch, font=f, fill=rgb(colour), anchor='la')
+            x += f.getlength(ch) + tr
+    bb = img.getbbox()
+    if bb:
+        img = img.transform(img.size, Image.AFFINE,
+                            (1, 0, 0, 0, 1, (bb[1] + bb[3]) / 2 - h / 2), resample=Image.BICUBIC)
+    return img
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', required=True, help='core/src/main/res')
@@ -213,6 +256,16 @@ def main():
         banner(p, 320, 180, a.font).convert('RGB').save(
             os.path.join(res, 'drawable-xhdpi', f'owntv_banner_{key}.png'))
         print('theme', key, 'ok')
+
+    # Splash branding image: the accent is the wordmark's, not the badge's (eggshell's TV is the pale
+    # cyan, its badge red), so it comes from the old brand palette.
+    for key in themes:
+        acc = SPLASH_ACC.get(key, PAL[key]['acc'])
+        for dens, k in DENSITIES.items():
+            d = os.path.join(res, f'drawable-{dens}')
+            splash_name(acc, round(200 * k), round(80 * k), a.font).save(
+                os.path.join(d, f'owntv_splash_name_{key}.png'))
+    print('splash names ok')
 
     write(os.path.join(res, 'drawable', 'owntv_icon_monochrome.xml'), monochrome())
     print('monochrome ok')

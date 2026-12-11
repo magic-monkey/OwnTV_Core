@@ -75,7 +75,7 @@
         <ignore path="src/main/res/drawable/owntv_splash_static_pixel.xml" />
     </issue>
     <issue id="VectorRaster">
-        <ignore path="src/main/res/drawable/owntv_wordmark_own.xml" />
+        <ignore path="src/main/res/drawable/owntv_wordmark_my.xml" />
         <ignore path="src/main/res/drawable/owntv_wordmark_tv.xml" />
     </issue>
 

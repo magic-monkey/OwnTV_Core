@@ -1,9 +1,9 @@
 package tv.own.owntv.core.brand
 
 /**
- * "Pixel": today's TV-set silhouette rebuilt as a dot matrix, on the same
- * 100-unit grid as `owntv_mark_pixel`. Both apps draw it in code so the play triangle can take the
- * accent: each [Dot] is a circle of radius [DOT_RADIUS], plus one power light.
+ * "Pixel": the TV-set silhouette as a dot matrix, on a 100-unit grid. Nothing draws it any more — the
+ * Pixel colour's mark is the MyTV M like every other colour — but the phone app still resolves it, and
+ * its tests pin the grid, so the shape stays here rather than in a drawer.
  */
 object PixelMark {
     enum class Kind { BODY, TRIANGLE, SIDE }
