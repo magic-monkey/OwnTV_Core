@@ -58,10 +58,18 @@ class CinemaRepository(
         return if (published.isEmpty()) saved else saved + published
     }
 
-    /** Reads every saved server again. A scan already running is replaced, not queued behind. */
-    fun refresh() {
+    /**
+     * Reads every saved server again. A scan already running is replaced, not queued behind.
+     *
+     * [force] leaves out the retry window and asks about every card that has no poster. That is what
+     * the screen's own refresh button passes: pressing it is the moment the user says "now", and it
+     * is also how a key or a language changed in Settings reaches the whole wall at once instead of
+     * an hour later. Scans the app starts by itself leave it false — a cache asked again on every
+     * visit is exactly what the window exists to prevent.
+     */
+    fun refresh(force: Boolean = false) {
         scanning?.cancel()
-        scanning = scope.launch { scan() }
+        scanning = scope.launch { scan(force) }
     }
 
     /** Throws away what is known about [id] and asks the sources again. */
@@ -75,7 +83,7 @@ class CinemaRepository(
         }
     }
 
-    private suspend fun scan() {
+    private suspend fun scan(force: Boolean = false) {
         _state.update { it.copy(scanning = true, failure = null) }
         val saved = profiles.profiles.value
         if (saved.isEmpty()) {
@@ -97,7 +105,7 @@ class CinemaRepository(
         val now = System.currentTimeMillis()
         val todo = cards.filter { card ->
             val art = known[card.id]
-            art == null || (!art.hasPoster && now - art.attemptedAt > RETRY_AFTER_MS)
+            art == null || (!art.hasPoster && (force || now - art.attemptedAt > RETRY_AFTER_MS))
         }
         if (todo.isEmpty()) return
         _state.update { it.copy(pending = todo.size) }
@@ -141,7 +149,8 @@ class CinemaRepository(
         /**
          * A card nothing was found for is asked again an hour later, never on every scan. An hour
          * rather than a day because "nothing" also covers a TMDB key that was not in Settings yet —
-         * the wall has to catch up once the key is there, without waiting for tomorrow.
+         * the wall has to catch up once the key is there, without waiting for tomorrow. [refresh]'s
+         * `force` skips it, so a user who asks now never has to wait out the hour.
          */
         const val RETRY_AFTER_MS = 60L * 60 * 1000
         const val MAX_PARALLEL_SCRAPES = 3
