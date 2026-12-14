@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- The 影视 library: films and shows read from the saved WebDAV servers, drawn as a poster wall. -->
+    <!-- Translators: Navigation entry for the film and show library, next to Live TV. -->
+    <string name="common_nav_cinema">Cinema</string>
+    <!-- Translators: Heading of the film and show library screen. -->
+    <string name="cinema_title">Cinema</string>
+    <!-- Translators: Shown when no WebDAV server has been added yet. -->
+    <string name="cinema_empty_title">No WebDAV server yet</string>
+    <!-- Translators: Explains what to do on the empty library screen. -->
+    <string name="cinema_empty_body">Add a WebDAV server and the films and shows on it appear here as a poster wall, with posters fetched for each title.</string>
+    <!-- Translators: Button that opens the WebDAV server editor. -->
+    <string name="cinema_add_server">Add WebDAV server</string>
+    <!-- Translators: Button that reads the servers again. -->
+    <string name="cinema_refresh">Refresh</string>
+    <!-- Translators: Shown while the servers are being read. -->
+    <string name="cinema_scanning">Reading the servers…</string>
+    <!-- Translators: Shown while posters are still being fetched. %1$d is the number of titles left. -->
+    <string name="cinema_scraping">Fetching posters… %1$d left</string>
+    <!-- Translators: Long-press action on a card: ask the sources for its poster again. -->
+    <string name="cinema_rescrape">Fetch poster again</string>
+    <!-- Translators: Heading of the list of a show's episodes. -->
+    <string name="cinema_episodes">Episodes</string>
+    <!-- Translators: Action that starts playing a film or an episode. -->
+    <string name="cinema_play">Play</string>
+    <!-- Translators: Shown when a server could not be read; %1$s names the server and the reason. -->
+    <string name="cinema_failed">Could not read everything: %1$s</string>
+    <!-- Translators: Line under a card telling where its poster came from. -->
+    <string name="cinema_source_tmdb">TMDB</string>
+    <!-- Translators: Line under a card telling where its poster came from. -->
+    <string name="cinema_source_douban">Douban</string>
+    <!-- Translators: Line under a card telling where its poster came from. -->
+    <string name="cinema_source_tvmaze">TVMaze</string>
+    <!-- Translators: Line under a card telling its poster was already beside the file on the server. -->
+    <string name="cinema_source_sidecar">From the server</string>
+    <!-- Translators: Line under a card with no poster: nothing was found for it. -->
+    <string name="cinema_source_none">No poster found</string>
+    <!-- Translators: The line under a card: its year and where the poster came from. %1$s is the year, %2$s the source. -->
+    <string name="cinema_card_line">%1$s · %2$s</string>
+    <!-- Translators: Tab that shows only the films. %1$d is how many there are. -->
+    <string name="cinema_tab_movies">Movies (%1$d)</string>
+    <!-- Translators: Tab that shows only the shows. %1$d is how many there are. -->
+    <string name="cinema_tab_series">TV shows (%1$d)</string>
+    <!-- Translators: Shown on a tab that has no titles of its kind yet. -->
+    <string name="cinema_empty_kind">Nothing here yet</string>
+    <plurals name="cinema_titles">
+        <item quantity="one">%1$d title</item>
+        <item quantity="other">%1$d titles</item>
+    </plurals>
+</resources>

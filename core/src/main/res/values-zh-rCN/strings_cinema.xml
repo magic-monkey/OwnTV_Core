@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="common_nav_cinema">影视</string>
+    <string name="cinema_title">影视</string>
+    <string name="cinema_empty_title">还没有 WebDAV 服务器</string>
+    <string name="cinema_empty_body">添加一个 WebDAV 服务器，它上面的电影和剧集就会以海报墙的形式出现在这里，并自动为每个片名刮削海报。</string>
+    <string name="cinema_add_server">添加 WebDAV 服务器</string>
+    <string name="cinema_refresh">刷新</string>
+    <string name="cinema_scanning">正在读取服务器…</string>
+    <string name="cinema_scraping">正在刮削海报… 剩余 %1$d</string>
+    <string name="cinema_rescrape">重新刮削海报</string>
+    <string name="cinema_episodes">剧集</string>
+    <string name="cinema_play">播放</string>
+    <string name="cinema_failed">部分内容读取失败：%1$s</string>
+    <string name="cinema_source_tmdb">TMDB</string>
+    <string name="cinema_source_douban">豆瓣</string>
+    <string name="cinema_source_tvmaze">TVMaze</string>
+    <string name="cinema_source_sidecar">服务器自带</string>
+    <string name="cinema_source_none">未找到海报</string>
+    <string name="cinema_card_line">%1$s · %2$s</string>
+    <!-- Tab that shows only the films. %1$d is how many there are. -->
+    <string name="cinema_tab_movies">电影（%1$d）</string>
+    <!-- Tab that shows only the shows. %1$d is how many there are. -->
+    <string name="cinema_tab_series">电视剧（%1$d）</string>
+    <!-- Shown on a tab that has no titles of its kind yet. -->
+    <string name="cinema_empty_kind">这里还没有内容</string>
+    <plurals name="cinema_titles">
+        <item quantity="other">%1$d 个片名</item>
+    </plurals>
+</resources>

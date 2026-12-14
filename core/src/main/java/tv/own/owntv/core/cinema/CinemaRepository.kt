@@ -1,0 +1,132 @@
+package tv.own.owntv.core.cinema
+
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Semaphore
+import kotlinx.coroutines.sync.withPermit
+import tv.own.owntv.core.download.DownloadServer
+import tv.own.owntv.core.download.DownloadServerProfile
+import tv.own.owntv.core.download.DownloadServerProfileStore
+
+/**
+ * The 影视 library: what the saved WebDAV servers hold, and the artwork found for it.
+ *
+ * Scanning and scraping are separate on purpose. A scan is cheap and can be repeated whenever the
+ * user asks; scraping talks to the network once per card and is cached by [CinemaStore], so the wall
+ * fills in over the first minutes and is instant from then on. Both run off the caller's thread and
+ * publish into [state], which is the only thing the screen reads.
+ */
+class CinemaRepository(
+    private val library: CinemaLibrary,
+    private val scraper: CinemaScraper,
+    private val store: CinemaStore,
+    private val server: DownloadServer,
+    private val profiles: DownloadServerProfileStore,
+) {
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val _state = MutableStateFlow(CinemaState())
+    val state = _state.asStateFlow()
+
+    /** The saved servers, so the screen can offer to add one when there is none. */
+    val servers = profiles.profiles
+
+    private var scanning: Job? = null
+
+    init {
+        scope.launch { _state.update { it.copy(art = store.all()) } }
+    }
+
+    /** Reads every saved server again. A scan already running is replaced, not queued behind. */
+    fun refresh() {
+        scanning?.cancel()
+        scanning = scope.launch { scan() }
+    }
+
+    /** Throws away what is known about [id] and asks the sources again. */
+    fun rescrape(id: String) {
+        scope.launch {
+            val card = _state.value.cards.firstOrNull { it.id == id } ?: return@launch
+            store.forget(id)
+            _state.update { it.copy(art = it.art - id, pending = it.pending + 1) }
+            scrapeOne(card)
+            _state.update { it.copy(pending = (it.pending - 1).coerceAtLeast(0)) }
+        }
+    }
+
+    private suspend fun scan() {
+        _state.update { it.copy(scanning = true, failure = null) }
+        val saved = profiles.profiles.value
+        if (saved.isEmpty()) {
+            _state.update { it.copy(scanning = false, cards = emptyList()) }
+            return
+        }
+        val cards = mutableListOf<CinemaCard>()
+        var failure: String? = null
+        for (profile in saved) {
+            try {
+                cards += library.scan(profile)
+            } catch (e: Exception) {
+                // One unreachable server must not hide the others; its name goes into the message.
+                failure = "${profile.title}: ${e.message ?: e.javaClass.simpleName}"
+            }
+        }
+        val known = _state.value.art
+        _state.update { it.copy(scanning = false, cards = cards, failure = failure) }
+        val now = System.currentTimeMillis()
+        val todo = cards.filter { card ->
+            val art = known[card.id]
+            art == null || (!art.hasPoster && now - art.attemptedAt > RETRY_AFTER_MS)
+        }
+        if (todo.isEmpty()) return
+        _state.update { it.copy(pending = todo.size) }
+        val gate = Semaphore(MAX_PARALLEL_SCRAPES)
+        todo.map { card ->
+            scope.async {
+                gate.withPermit { scrapeOne(card) }
+                _state.update { it.copy(pending = (it.pending - 1).coerceAtLeast(0)) }
+            }
+        }.awaitAll()
+    }
+
+    private suspend fun scrapeOne(card: CinemaCard) {
+        val now = System.currentTimeMillis()
+        sidecar(card, profiles.byId(card.serverId))?.let { path ->
+            publish(card.id, CinemaArt(posterPath = path, source = SOURCE_SIDECAR, attemptedAt = now))
+            return
+        }
+        // A miss is recorded too, so an unmatchable file is not asked about on every single scan.
+        publish(card.id, scraper.scrape(card)?.copy(attemptedAt = now) ?: CinemaArt(attemptedAt = now))
+    }
+
+    /** The picture already sitting beside the files, read with the server's own sign-in. */
+    private suspend fun sidecar(card: CinemaCard, profile: DownloadServerProfile?): String? {
+        val name = card.sidecar ?: return null
+        val owner = profile ?: return null
+        val bytes = runCatching {
+            server.read(owner, server.fileUrl(owner, card.folder, name), MAX_POSTER_BYTES)
+        }.getOrNull() ?: return null
+        return scraper.saveBytes(name, bytes)
+    }
+
+    private suspend fun publish(id: String, art: CinemaArt) {
+        store.put(id, art)
+        _state.update { it.copy(art = it.art + (id to art)) }
+    }
+
+    private companion object {
+        /** A card nothing was found for is asked again a day later, never on every scan. */
+        const val RETRY_AFTER_MS = 24L * 60 * 60 * 1000
+        const val MAX_PARALLEL_SCRAPES = 3
+        const val MAX_POSTER_BYTES = 8L * 1024 * 1024
+        const val SOURCE_SIDECAR = "sidecar"
+    }
+}
