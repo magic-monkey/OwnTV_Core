@@ -134,7 +134,11 @@ class UpdateManager(
                     else _state.value = State.UpToDate
                 }
             }.onFailure { error ->
-                Log.w(TAG, "update check failed: ${error.message}", error)
+                // The class name and the status are worth carrying: a refused connection, a TLS refusal
+                // and a rate-limited API all report a null message from OkHttp, and those two values
+                // are what tells them apart.
+                val code = (error as? CheckHttpException)?.code
+                Log.w(TAG, "update check failed: ${error.javaClass.simpleName} status=$code: ${error.message}", error)
                 _state.value = State.Failed(failureFor(error, checking = true))
             }
         }

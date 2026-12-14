@@ -276,6 +276,8 @@
     <string name="update_downloading">Downloading update\u2026 <xliff:g id="percent">%1$d</xliff:g>%%</string>
     <!-- Translators: Status text indicating an update is available. -->
     <string name="update_available">Update available</string>
+    <!-- Translators: The one-line bubble that opens beside the sidebar's update beacon, naming the version a newer release carries. Keep it short; "version" is a number such as 1.3. -->
+    <string name="update_beacon_version">New version <xliff:g id="version">%1$s</xliff:g></string>
     <!-- Translators: Status text when the app is already on the latest version. "version" is the current version string. -->
     <string name="update_latest">You\'re on the latest version (v<xliff:g id="version">%1$s</xliff:g>).</string>
     <!-- Translators: Version comparison display. "available" is the new version, "current" is the installed version. -->

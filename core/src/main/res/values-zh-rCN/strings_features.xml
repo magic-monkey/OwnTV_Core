@@ -108,6 +108,7 @@
     <string name="update_whats_new">更新内容</string>
     <string name="update_downloading">正在下载更新… <xliff:g id="percent">%1$d</xliff:g>%%</string>
     <string name="update_available">有可用更新</string>
+    <string name="update_beacon_version">新版本 <xliff:g id="version">%1$s</xliff:g></string>
     <string name="update_latest">您已在使用最新版本（v<xliff:g id="version">%1$s</xliff:g>）。</string>
     <string name="update_available_version">版本 <xliff:g id="available">%1$s</xliff:g> 已发布（当前版本为 v<xliff:g id="current">%2$s</xliff:g>）。</string>
     <string name="update_installer">下载完成后将打开系统安装程序。</string>
