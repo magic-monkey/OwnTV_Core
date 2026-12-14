@@ -72,14 +72,35 @@ class CinemaRepository(
         scanning = scope.launch { scan(force) }
     }
 
-    /** Throws away what is known about [id] and asks the sources again. */
+    /**
+     * Throws away what is known about [id] and asks the sources again.
+     *
+     * What the user typed as a name is not part of the answer, so it is carried across: a refresh is
+     * meant to fix a wrong match, not to undo the rename that fixed it once already.
+     */
     fun rescrape(id: String) {
         scope.launch {
             val card = _state.value.cards.firstOrNull { it.id == id } ?: return@launch
+            val before = knownArt()[id]
             store.forget(id)
             _state.update { it.copy(art = it.art - id, pending = it.pending + 1) }
-            scrapeOne(card)
+            scrapeOne(card, before)
             _state.update { it.copy(pending = (it.pending - 1).coerceAtLeast(0)) }
+        }
+    }
+
+    /**
+     * Sets the name the wall shows for [id]; a blank or null [title] goes back to the source's own.
+     *
+     * Nothing is fetched: this is a label, kept beside the scraped one so a later scrape cannot
+     * overwrite it. A card that has no artwork yet gets a record all the same — the scan then asks
+     * about it like any other, because a name alone is not a poster.
+     */
+    fun rename(id: String, title: String?) {
+        val typed = title?.trim()?.takeIf { it.isNotEmpty() }
+        scope.launch {
+            val before = knownArt()[id] ?: CinemaArt()
+            publish(id, before.copy(customTitle = typed))
         }
     }
 
@@ -118,17 +139,26 @@ class CinemaRepository(
         }.awaitAll()
     }
 
-    private suspend fun scrapeOne(card: CinemaCard) {
+    /**
+     * Asks the sources about one card and records the answer. [previous] is the record as it stood
+     * before, for a caller that has just forgotten it ([rescrape]): a sidecar picture and the user's
+     * own name are facts the sources were never asked for, so they come across either way.
+     */
+    private suspend fun scrapeOne(card: CinemaCard, previous: CinemaArt? = null) {
         val now = System.currentTimeMillis()
         // What is already known, so a source that has nothing to say this time cannot take a poster
         // away: the answer replaces the record, and "no answer" used to replace it with an empty one.
-        val before = knownArt()[card.id]
+        val before = previous ?: knownArt()[card.id]
         sidecar(card, profiles.byId(card.serverId))?.let { path ->
-            publish(card.id, CinemaArt(posterPath = path, source = SOURCE_SIDECAR, attemptedAt = now))
+            publish(card.id, (before ?: CinemaArt()).copy(posterPath = path, source = SOURCE_SIDECAR, attemptedAt = now))
             return
         }
         // A miss is recorded too, so an unmatchable file is not asked about on every single scan.
-        publish(card.id, scraper.scrape(card)?.copy(attemptedAt = now) ?: (before ?: CinemaArt()).copy(attemptedAt = now))
+        publish(
+            card.id,
+            scraper.scrape(card)?.let { it.copy(attemptedAt = now, customTitle = before?.customTitle) }
+                ?: (before ?: CinemaArt()).copy(attemptedAt = now),
+        )
     }
 
     /** The picture already sitting beside the files, read with the server's own sign-in. */

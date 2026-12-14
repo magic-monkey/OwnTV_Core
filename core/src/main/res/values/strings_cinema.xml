@@ -19,6 +19,20 @@
     <string name="cinema_scraping">Fetching posters… %1$d left</string>
     <!-- Translators: Long-press action on a card: ask the sources for its poster again. -->
     <string name="cinema_rescrape">Fetch poster again</string>
+    <!-- Translators: Long-press menu item that opens the rename field. -->
+    <string name="cinema_menu_rename">Rename</string>
+    <!-- Translators: Explains what renaming does on the long-press menu. -->
+    <string name="cinema_menu_rename_desc">Change the name this card shows on the wall</string>
+    <!-- Translators: Long-press menu item that asks the metadata source again for details and poster. -->
+    <string name="cinema_menu_metadata">Refresh metadata</string>
+    <!-- Translators: Explains what refreshing the metadata does on the long-press menu. -->
+    <string name="cinema_menu_metadata_desc">Ask the source again for its details and poster</string>
+    <!-- Translators: Long-press menu item that drops the custom name and uses the scraped one. -->
+    <string name="cinema_menu_restore">Use the scraped name</string>
+    <!-- Translators: Label of the field where a custom name is typed. -->
+    <string name="cinema_rename_label">Display name</string>
+    <!-- Translators: Hint under the rename field: what happens when it is left empty. -->
+    <string name="cinema_rename_hint">Leave it empty to use the name the source found</string>
     <!-- Translators: Heading of the list of a show's episodes. -->
     <string name="cinema_episodes">Episodes</string>
     <!-- Translators: Action that starts playing a film or an episode. -->

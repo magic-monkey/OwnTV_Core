@@ -9,6 +9,13 @@
     <string name="cinema_scanning">正在读取服务器…</string>
     <string name="cinema_scraping">正在刮削海报… 剩余 %1$d</string>
     <string name="cinema_rescrape">重新刮削海报</string>
+    <string name="cinema_menu_rename">修改显示名称</string>
+    <string name="cinema_menu_rename_desc">修改这张卡片在海报墙上显示的名称</string>
+    <string name="cinema_menu_metadata">刷新元数据</string>
+    <string name="cinema_menu_metadata_desc">重新向片源查询这张卡片的详情与海报</string>
+    <string name="cinema_menu_restore">恢复默认名称</string>
+    <string name="cinema_rename_label">显示名称</string>
+    <string name="cinema_rename_hint">留空则使用刮削到的片名</string>
     <string name="cinema_episodes">剧集</string>
     <string name="cinema_play">播放</string>
     <string name="cinema_failed">部分内容读取失败：%1$s</string>

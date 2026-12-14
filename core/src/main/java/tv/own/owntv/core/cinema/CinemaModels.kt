@@ -58,8 +58,17 @@ data class CinemaArt(
     val source: String? = null,
     /** When this card was last asked for, hit or miss — a miss is retried only after an hour. */
     val attemptedAt: Long = 0L,
+    /**
+     * The name the user typed for this card, when it differs from what the source answered — a file
+     * called `S01E01.2160p` still has to read as the film it is. Kept beside [title] rather than over
+     * it, so a later scrape (the source correcting itself, a language change) does not eat the edit.
+     */
+    val customTitle: String? = null,
 ) {
     val hasPoster: Boolean get() = !posterPath.isNullOrBlank()
+
+    /** What the wall draws: the user's own name first, then the source's. */
+    val displayTitle: String? get() = customTitle?.takeIf { it.isNotBlank() } ?: title?.takeIf { it.isNotBlank() }
 }
 
 /** Everything the 影视 screen draws, in one snapshot. */

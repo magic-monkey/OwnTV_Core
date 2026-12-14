@@ -68,6 +68,7 @@ class CinemaStore(private val file: File) {
                         posterPath = entry.optString("p").takeIf { it.isNotBlank() },
                         source = entry.optString("s").takeIf { it.isNotBlank() },
                         attemptedAt = entry.optLong("a"),
+                        customTitle = entry.optString("n").takeIf { it.isNotBlank() },
                     )
                 }
             }
@@ -86,6 +87,7 @@ class CinemaStore(private val file: File) {
                 art.rating?.let { put("r", it) }
                 art.posterPath?.let { put("p", it) }
                 art.source?.let { put("s", it) }
+                art.customTitle?.let { put("n", it) }
                 put("a", art.attemptedAt)
             })
         }

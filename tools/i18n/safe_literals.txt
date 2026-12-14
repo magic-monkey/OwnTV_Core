@@ -408,6 +408,7 @@
 1	technical	core/src/main/java/tv/own/owntv/core/cinema/CinemaScraper.kt	w500
 1	file-path	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	${file.name}.part
 2	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	a
+2	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	n
 2	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	o
 2	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	p
 2	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	r
