@@ -17,6 +17,8 @@
     <string name="cinema_rename_label">显示名称</string>
     <string name="cinema_rename_hint">留空则使用刮削到的片名</string>
     <string name="cinema_episodes">剧集</string>
+    <!-- 已看过的剧集：下次从这里继续。%1$s 形如 23:45 的时间点。 -->
+    <string name="cinema_episode_resume">已看到 %1$s</string>
     <string name="cinema_play">播放</string>
     <string name="cinema_failed">部分内容读取失败：%1$s</string>
     <string name="cinema_source_tmdb">TMDB</string>

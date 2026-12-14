@@ -54,10 +54,24 @@ class LocalFileProgressStore(private val dao: LocalFileProgressDao) {
     fun observe(profileId: Long): Flow<Map<String, LocalFileProgress>> =
         dao.observe(profileId, System.currentTimeMillis() - retention).map { values -> values.associateBy { it.path } }
 
+    /**
+     * The row saved for [location], when it still describes this file: written for the same size and
+     * inside the retention window. A file replaced on the server comes back with a different size,
+     * and the old answer would point into a different cut of it.
+     *
+     * [location] and [sizeBytes] rather than a [LocalFile], because a caller that has only the server's
+     * listing — the 影视 wall — knows the address it will play without building the file around it.
+     */
+    fun progressFor(
+        progress: Map<String, LocalFileProgress>,
+        location: String,
+        sizeBytes: Long?,
+    ): LocalFileProgress? = progress[location]?.takeIf {
+        sizeBytes != null && it.sizeBytes == sizeBytes && it.updatedAt > System.currentTimeMillis() - retention
+    }
+
     fun resumePosition(progress: Map<String, LocalFileProgress>, file: LocalFile): Long? =
-        progress[file.location]?.takeIf {
-            it.sizeBytes == file.sizeBytes && it.updatedAt > System.currentTimeMillis() - retention
-        }?.positionMs
+        progressFor(progress, file.location, file.sizeBytes)?.positionMs
 
     fun enqueue(progress: LocalFileProgress) {
         writes.launch {

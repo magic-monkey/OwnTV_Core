@@ -35,6 +35,8 @@
     <string name="cinema_rename_hint">Leave it empty to use the name the source found</string>
     <!-- Translators: Heading of the list of a show's episodes. -->
     <string name="cinema_episodes">Episodes</string>
+    <!-- Translators: Second line of an episode that was started: where it will carry on from. %1$s is a timestamp like 23:45. -->
+    <string name="cinema_episode_resume">Watched to <xliff:g id="position">%1$s</xliff:g></string>
     <!-- Translators: Action that starts playing a film or an episode. -->
     <string name="cinema_play">Play</string>
     <!-- Translators: Shown when a server could not be read; %1$s names the server and the reason. -->
