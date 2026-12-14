@@ -45,6 +45,19 @@ class CinemaRepository(
         scope.launch { _state.update { it.copy(art = store.all()) } }
     }
 
+    /**
+     * What the store already knows, read where a decision needs it rather than where it is drawn.
+     *
+     * [state] carries the same map, but only from whenever the launch above got to run. A scan that
+     * beat it to the CPU saw an empty "known" and asked about every card again — and a scrape is not
+     * always answered: one TMDB hiccup then wrote a whole wall of empty records over a good cache.
+     */
+    private suspend fun knownArt(): Map<String, CinemaArt> {
+        val saved = store.all()
+        val published = _state.value.art
+        return if (published.isEmpty()) saved else saved + published
+    }
+
     /** Reads every saved server again. A scan already running is replaced, not queued behind. */
     fun refresh() {
         scanning?.cancel()
@@ -79,7 +92,7 @@ class CinemaRepository(
                 failure = "${profile.title}: ${e.message ?: e.javaClass.simpleName}"
             }
         }
-        val known = _state.value.art
+        val known = knownArt()
         _state.update { it.copy(scanning = false, cards = cards, failure = failure) }
         val now = System.currentTimeMillis()
         val todo = cards.filter { card ->
@@ -99,12 +112,15 @@ class CinemaRepository(
 
     private suspend fun scrapeOne(card: CinemaCard) {
         val now = System.currentTimeMillis()
+        // What is already known, so a source that has nothing to say this time cannot take a poster
+        // away: the answer replaces the record, and "no answer" used to replace it with an empty one.
+        val before = knownArt()[card.id]
         sidecar(card, profiles.byId(card.serverId))?.let { path ->
             publish(card.id, CinemaArt(posterPath = path, source = SOURCE_SIDECAR, attemptedAt = now))
             return
         }
         // A miss is recorded too, so an unmatchable file is not asked about on every single scan.
-        publish(card.id, scraper.scrape(card)?.copy(attemptedAt = now) ?: CinemaArt(attemptedAt = now))
+        publish(card.id, scraper.scrape(card)?.copy(attemptedAt = now) ?: (before ?: CinemaArt()).copy(attemptedAt = now))
     }
 
     /** The picture already sitting beside the files, read with the server's own sign-in. */
