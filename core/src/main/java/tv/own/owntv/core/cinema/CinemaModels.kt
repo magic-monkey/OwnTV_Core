@@ -54,9 +54,9 @@ data class CinemaArt(
     val rating: String? = null,
     /** A poster already copied onto this device, so the wall never depends on a hotlink. */
     val posterPath: String? = null,
-    /** Which source answered ("tmdb", "douban", "tvmaze", "sidecar"), for the UI's line and for logs. */
+    /** Which source answered ("tmdb", "sidecar"), for the UI's line and for logs. */
     val source: String? = null,
-    /** When this card was last asked for, hit or miss — a miss is retried only after a day. */
+    /** When this card was last asked for, hit or miss — a miss is retried only after an hour. */
     val attemptedAt: Long = 0L,
 ) {
     val hasPoster: Boolean get() = !posterPath.isNullOrBlank()

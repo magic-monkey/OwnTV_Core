@@ -52,19 +52,24 @@ class CinemaStore(private val file: File) {
         val map = mutableMapOf<String, CinemaArt>()
         runCatching {
             val root = JSONObject(file.readText())
-            val keys = root.keys()
-            while (keys.hasNext()) {
-                val id = keys.next()
-                val entry = root.optJSONObject(id) ?: continue
-                map[id] = CinemaArt(
-                    title = entry.optString("t").takeIf { it.isNotBlank() },
-                    year = entry.optInt("y", 0).takeIf { it > 0 },
-                    overview = entry.optString("o").takeIf { it.isNotBlank() },
-                    rating = entry.optString("r").takeIf { it.isNotBlank() },
-                    posterPath = entry.optString("p").takeIf { it.isNotBlank() },
-                    source = entry.optString("s").takeIf { it.isNotBlank() },
-                    attemptedAt = entry.optLong("a"),
-                )
+            // A file written by an older layout is dropped, not read: its sidecar posters were keyed
+            // by file name, so a whole wall of cards points at one picture and no single entry can
+            // be recognised as wrong. Starting empty asks every card again, once.
+            if (root.optInt(SCHEMA_KEY, 0) == SCHEMA) {
+                val keys = root.keys()
+                while (keys.hasNext()) {
+                    val id = keys.next()
+                    val entry = root.optJSONObject(id) ?: continue
+                    map[id] = CinemaArt(
+                        title = entry.optString("t").takeIf { it.isNotBlank() },
+                        year = entry.optInt("y", 0).takeIf { it > 0 },
+                        overview = entry.optString("o").takeIf { it.isNotBlank() },
+                        rating = entry.optString("r").takeIf { it.isNotBlank() },
+                        posterPath = entry.optString("p").takeIf { it.isNotBlank() },
+                        source = entry.optString("s").takeIf { it.isNotBlank() },
+                        attemptedAt = entry.optLong("a"),
+                    )
+                }
             }
         }
         return map.also { loaded = it }
@@ -72,6 +77,7 @@ class CinemaStore(private val file: File) {
 
     private fun persist(map: Map<String, CinemaArt>) {
         val root = JSONObject()
+        root.put(SCHEMA_KEY, SCHEMA)
         map.forEach { (id, art) ->
             root.put(id, JSONObject().apply {
                 art.title?.let { put("t", it) }
@@ -92,5 +98,12 @@ class CinemaStore(private val file: File) {
                 partial.delete()
             }
         }
+    }
+
+    private companion object {
+        private const val SCHEMA_KEY = "schema"
+
+        /** Bumped whenever a saved entry can no longer be trusted; older files are dropped whole. */
+        private const val SCHEMA = 2
     }
 }

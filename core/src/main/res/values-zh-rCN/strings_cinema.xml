@@ -13,8 +13,6 @@
     <string name="cinema_play">播放</string>
     <string name="cinema_failed">部分内容读取失败：%1$s</string>
     <string name="cinema_source_tmdb">TMDB</string>
-    <string name="cinema_source_douban">豆瓣</string>
-    <string name="cinema_source_tvmaze">TVMaze</string>
     <string name="cinema_source_sidecar">服务器自带</string>
     <string name="cinema_source_none">未找到海报</string>
     <string name="cinema_card_line">%1$s · %2$s</string>

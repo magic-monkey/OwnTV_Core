@@ -27,10 +27,6 @@
     <string name="cinema_failed">Could not read everything: %1$s</string>
     <!-- Translators: Line under a card telling where its poster came from. -->
     <string name="cinema_source_tmdb">TMDB</string>
-    <!-- Translators: Line under a card telling where its poster came from. -->
-    <string name="cinema_source_douban">Douban</string>
-    <!-- Translators: Line under a card telling where its poster came from. -->
-    <string name="cinema_source_tvmaze">TVMaze</string>
     <!-- Translators: Line under a card telling its poster was already beside the file on the server. -->
     <string name="cinema_source_sidecar">From the server</string>
     <!-- Translators: Line under a card with no poster: nothing was found for it. -->

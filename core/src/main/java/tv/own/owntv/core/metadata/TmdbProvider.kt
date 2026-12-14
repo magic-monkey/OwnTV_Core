@@ -42,7 +42,7 @@ class TmdbProvider(
         val lang = cfg.resolvedLanguage
         return when (cfg.tier) {
             MetadataConfig.Tier.SELF_HOST -> Endpoint(cfg.customServerUrl.trimEnd('/'), apiKey = null, language = lang)
-            MetadataConfig.Tier.OWN_KEY -> Endpoint(TMDB_DIRECT_BASE, apiKey = cfg.tmdbApiKey.trim(), language = lang)
+            MetadataConfig.Tier.OWN_KEY -> ownKeyEndpoint(cfg.tmdbApiKey.trim(), lang)
             // Identity headers are sent on THIS TIER ONLY. A self-hoster's Worker has no such rule and a
             // user calling TMDB with their own key must never carry the maintainer's shared secret.
             MetadataConfig.Tier.DEFAULT_WORKER -> Endpoint(
@@ -54,6 +54,19 @@ class TmdbProvider(
             )
         }
     }
+
+    /**
+     * TMDB hands out two kinds of credential and they are not interchangeable: a v3 API key travels
+     * as an `api_key` query parameter, while a v4 read access token is a JWT that wants an
+     * `Authorization: Bearer` header — sent as `api_key=` it comes back `status_code 7`. Both are
+     * pasted into the same Settings field, so the shape of what was pasted decides which one is used.
+     */
+    private fun ownKeyEndpoint(key: String, language: String): Endpoint =
+        if (key.startsWith("eyJ")) {
+            Endpoint(TMDB_DIRECT_BASE, apiKey = null, language = language, headers = mapOf("Authorization" to "Bearer $key"))
+        } else {
+            Endpoint(TMDB_DIRECT_BASE, apiKey = key, language = language)
+        }
 
     /**
      * Identity for the maintainer's Worker: the shared edge-rule secret plus an opaque per-install id.

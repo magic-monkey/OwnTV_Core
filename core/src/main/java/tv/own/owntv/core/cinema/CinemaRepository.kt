@@ -111,10 +111,9 @@ class CinemaRepository(
     private suspend fun sidecar(card: CinemaCard, profile: DownloadServerProfile?): String? {
         val name = card.sidecar ?: return null
         val owner = profile ?: return null
-        val bytes = runCatching {
-            server.read(owner, server.fileUrl(owner, card.folder, name), MAX_POSTER_BYTES)
-        }.getOrNull() ?: return null
-        return scraper.saveBytes(name, bytes)
+        val url = server.fileUrl(owner, card.folder, name)
+        val bytes = runCatching { server.read(owner, url, MAX_POSTER_BYTES) }.getOrNull() ?: return null
+        return scraper.saveBytes(url, name, bytes)
     }
 
     private suspend fun publish(id: String, art: CinemaArt) {
@@ -123,8 +122,12 @@ class CinemaRepository(
     }
 
     private companion object {
-        /** A card nothing was found for is asked again a day later, never on every scan. */
-        const val RETRY_AFTER_MS = 24L * 60 * 60 * 1000
+        /**
+         * A card nothing was found for is asked again an hour later, never on every scan. An hour
+         * rather than a day because "nothing" also covers a TMDB key that was not in Settings yet —
+         * the wall has to catch up once the key is there, without waiting for tomorrow.
+         */
+        const val RETRY_AFTER_MS = 60L * 60 * 1000
         const val MAX_PARALLEL_SCRAPES = 3
         const val MAX_POSTER_BYTES = 8L * 1024 * 1024
         const val SOURCE_SIDECAR = "sidecar"
