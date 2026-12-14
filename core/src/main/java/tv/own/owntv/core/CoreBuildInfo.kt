@@ -29,6 +29,17 @@ object CoreBuildInfo {
     var edgeKey: String = ""
 
     /**
+     * A TMDB credential the host build carries for its own use, so a build that has no [edgeKey] can
+     * still reach TMDB: without the edge key the default metadata Worker is out of reach, and the open
+     * legacy address it used to fall back to answers 403, which left such a build with no posters
+     * and no metadata at all. Blank is supported and keeps that old fallback untouched.
+     *
+     * Either shape TMDB hands out is accepted — a v3 API key or a v4 read access token;
+     * [tv.own.owntv.core.metadata.TmdbProvider] decides which from the string's own shape.
+     */
+    var tmdbKey: String = ""
+
+    /**
      * The host app's maintainer-only build switch. Core uses it for one Logcat trace and nothing
      * else; every piece of dev-tool *UI* lives in the app, where `BuildConfig.DEV_TOOLS` is still a
      * compile-time constant and R8 still removes the branch.

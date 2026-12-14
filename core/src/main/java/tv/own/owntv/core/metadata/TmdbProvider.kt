@@ -45,13 +45,22 @@ class TmdbProvider(
             MetadataConfig.Tier.OWN_KEY -> ownKeyEndpoint(cfg.tmdbApiKey.trim(), lang)
             // Identity headers are sent on THIS TIER ONLY. A self-hoster's Worker has no such rule and a
             // user calling TMDB with their own key must never carry the maintainer's shared secret.
-            MetadataConfig.Tier.DEFAULT_WORKER -> Endpoint(
-                baseUrl = defaultWorkerBase(),
-                apiKey = null,
-                language = lang,
-                headers = defaultWorkerHeaders(),
-                metered = true,
-            )
+            //
+            // A build without the edge key cannot use the protected Worker, and the open legacy address
+            // it used to fall back to now answers 403 — every call failed, which on the fork's build
+            // meant no posters at all. When the host carried a TMDB credential of its own, that build
+            // talks to TMDB directly instead; a build with neither keeps the old fallback.
+            MetadataConfig.Tier.DEFAULT_WORKER -> if (CoreBuildInfo.edgeKey.isBlank() && CoreBuildInfo.tmdbKey.isNotBlank()) {
+                ownKeyEndpoint(CoreBuildInfo.tmdbKey.trim(), lang)
+            } else {
+                Endpoint(
+                    baseUrl = defaultWorkerBase(),
+                    apiKey = null,
+                    language = lang,
+                    headers = defaultWorkerHeaders(),
+                    metered = true,
+                )
+            }
         }
     }
 
