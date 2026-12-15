@@ -13,6 +13,12 @@
     <string name="cinema_menu_rename_desc">修改这张卡片在海报墙上显示的名称</string>
     <string name="cinema_menu_metadata">刷新元数据</string>
     <string name="cinema_menu_metadata_desc">重新向片源查询这张卡片的详情与海报</string>
+    <string name="cinema_menu_match">匹配其他影片</string>
+    <string name="cinema_menu_match_desc">搜索可能对应的影片或剧集，由你选择正确的元数据</string>
+    <string name="cinema_match_title">选择匹配的影片</string>
+    <string name="cinema_match_searching">正在搜索匹配的影片…</string>
+    <string name="cinema_match_empty">没有找到匹配的影片</string>
+    <string name="cinema_match_failed">搜索失败，请检查网络后重试</string>
     <string name="cinema_menu_restore">恢复默认名称</string>
     <string name="cinema_rename_label">显示名称</string>
     <string name="cinema_rename_hint">留空则使用刮削到的片名</string>
@@ -34,4 +40,12 @@
     <plurals name="cinema_titles">
         <item quantity="other">%1$d 个片名</item>
     </plurals>
+    <string name="cinema_detail_continue">从 %1$s 继续播放</string>
+    <string name="cinema_detail_edit">编辑元数据</string>
+    <string name="cinema_detail_no_overview">还没有刮削到简介</string>
+    <string name="cinema_detail_cast">演职员</string>
+    <string name="cinema_detail_on_server">在 %1$s 上</string>
+    <string name="cinema_detail_rating">★ %1$s</string>
+    <string name="cinema_detail_runtime_hm">%1$d 小时 %2$d 分钟</string>
+    <string name="cinema_detail_runtime_m">%1$d 分钟</string>
 </resources>

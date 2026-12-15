@@ -15,6 +15,7 @@ import kotlinx.coroutines.sync.withPermit
 import tv.own.owntv.core.download.DownloadServer
 import tv.own.owntv.core.download.DownloadServerProfile
 import tv.own.owntv.core.download.DownloadServerProfileStore
+import tv.own.owntv.core.metadata.MetadataSearchResult
 
 /**
  * The 影视 library: what the saved WebDAV servers hold, and the artwork found for it.
@@ -40,9 +41,17 @@ class CinemaRepository(
     val servers = profiles.profiles
 
     private var scanning: Job? = null
+    private val detailsInFlight = java.util.concurrent.ConcurrentHashMap.newKeySet<String>()
+    private val detailsPending = java.util.concurrent.ConcurrentHashMap.newKeySet<String>()
 
     init {
-        scope.launch { _state.update { it.copy(art = store.all()) } }
+        scope.launch {
+            // Last time's wall and artwork are the first thing the screen sees: the scan that
+            // follows is a background check for what changed, not what the page waits for.
+            val art = store.all()
+            val cards = store.cards()
+            _state.update { it.copy(cards = cards, art = art, loaded = true) }
+        }
     }
 
     /**
@@ -83,10 +92,63 @@ class CinemaRepository(
             val card = _state.value.cards.firstOrNull { it.id == id } ?: return@launch
             val before = knownArt()[id]
             store.forget(id)
-            _state.update { it.copy(art = it.art - id, pending = it.pending + 1) }
+            _state.update { it.copy(art = it.art - id, pending = it.pending + 1, matches = it.matches - id) }
             scrapeOne(card, before)
             _state.update { it.copy(pending = (it.pending - 1).coerceAtLeast(0)) }
+            // The detail page the refresh came from should show the refreshed facts, not wait for
+            // a later visit; a card with no match is left alone.
+            loadDetails(id)
         }
+    }
+
+    /**
+     * Searches TMDB for every plausible match of [id] — its wall title, the raw folder and file
+     * names, a bilingual name split into its scripts, with and without the year — and puts the list
+     * in [CinemaState.matches] for the title page's "match another title" popup.
+     */
+    fun searchMatches(id: String) {
+        val card = _state.value.cards.firstOrNull { it.id == id } ?: return
+        if (_state.value.matches[id]?.loading == true) return
+        _state.update { it.copy(matches = it.matches + (id to CinemaMatches(loading = true))) }
+        scope.launch {
+            val hits = scraper.candidates(card)
+            _state.update { current ->
+                // The popup was closed while the searches ran: do not keep its answer alive.
+                if (current.matches[id] == null) current
+                else current.copy(
+                    matches = current.matches + (id to CinemaMatches(items = hits.orEmpty(), failed = hits == null)),
+                )
+            }
+        }
+    }
+
+    /** Applies the TMDB record the user picked in the match list: title now, poster and details right after. */
+    fun pickMatch(id: String, hit: MetadataSearchResult) {
+        scope.launch {
+            val before = knownArt()[id]
+            val now = System.currentTimeMillis()
+            val art = scraper.fromMatch(hit).copy(
+                attemptedAt = now,
+                customTitle = before?.customTitle,
+            )
+            publish(id, art)
+            _state.update { it.copy(matches = it.matches - id) }
+            loadDetails(id)
+            val poster = scraper.posterFor(hit)
+            if (poster != null) {
+                val current = knownArt()[id]
+                // Only attach the poster to the record that was picked: a later pick or refresh
+                // owns the card by now and must not be painted with this title's poster.
+                if (current != null && current.tmdbId == hit.tmdbId && current.attemptedAt == now) {
+                    publish(id, current.copy(posterPath = poster))
+                }
+            }
+        }
+    }
+
+    /** Drops one card's match list (the popup was closed). */
+    fun clearMatches(id: String) {
+        _state.update { it.copy(matches = it.matches - id) }
     }
 
     /**
@@ -122,7 +184,12 @@ class CinemaRepository(
             }
         }
         val known = knownArt()
-        _state.update { it.copy(scanning = false, cards = cards, failure = failure) }
+        // A server that could not be reached leaves the wall it had on screen instead of blanking
+        // it: a share that is off this evening must not throw away what was browsed this morning.
+        val cached = _state.value.cards
+        val shown = if (cards.isEmpty() && failure != null) cached else cards
+        _state.update { it.copy(scanning = false, cards = shown, failure = failure) }
+        if (cards.isNotEmpty() || failure == null) store.putCards(cards)
         val now = System.currentTimeMillis()
         val todo = cards.filter { card ->
             val art = known[card.id]
@@ -159,6 +226,47 @@ class CinemaRepository(
             scraper.scrape(card)?.let { it.copy(attemptedAt = now, customTitle = before?.customTitle) }
                 ?: (before ?: CinemaArt()).copy(attemptedAt = now),
         )
+    }
+
+    /**
+     * Fetches the full TMDB details for [id] once, the first time its title page is opened: backdrop,
+     * genres, running time, cast. Not part of the wall's scan — hundreds of cards would cost hundreds
+     * of requests for pages nobody opened.
+     */
+    fun loadDetails(id: String) {
+        scope.launch {
+            val card = _state.value.cards.firstOrNull { it.id == id } ?: return@launch
+            val art = knownArt()[id] ?: return@launch
+            // tmdbId may still be missing on records scraped before it was kept: the scraper
+            // matches the title again itself before asking for the details.
+            if (art.detailsAt > 0L) return@launch
+            if (!detailsInFlight.add(id)) {
+                // A fetch for an earlier record is still running; that one drops its answer when
+                // it sees the card changed, so this one asks again once it has finished.
+                detailsPending.add(id)
+                return@launch
+            }
+            try {
+                val enriched = scraper.details(card, art) ?: return@launch
+                val current = knownArt()[id]
+                // The user matched or refreshed the card while the request ran: never write the
+                // old title's facts over the new record.
+                if (current == null || current.tmdbId != art.tmdbId || current.attemptedAt != art.attemptedAt) return@launch
+                // The poster may have arrived, or the name been typed, while the details were on
+                // their way: carry both across instead of restoring the copy this call started from.
+                publish(
+                    id,
+                    enriched.copy(
+                        posterPath = current.posterPath ?: enriched.posterPath,
+                        customTitle = current.customTitle,
+                        detailsAt = System.currentTimeMillis(),
+                    ),
+                )
+            } finally {
+                detailsInFlight.remove(id)
+                if (detailsPending.remove(id)) loadDetails(id)
+            }
+        }
     }
 
     /** The picture already sitting beside the files, read with the server's own sign-in. */

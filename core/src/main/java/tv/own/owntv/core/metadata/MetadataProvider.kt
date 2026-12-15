@@ -183,6 +183,8 @@ data class MovieDetails(
     val logoPath: String?,
     /** TMDB `original_language` (ISO 639-1, e.g. "ko"): what "Original language" audio plays. */
     val originalLanguage: String? = null,
+    /** Running time in minutes: a film's `runtime`, or a show's usual `episode_run_time`; null if TMDB has none. */
+    val runtime: Int? = null,
 )
 
 /** Per-episode TMDB details (`/tv/{id}/season/{n}/episode/{m}`). Its own still, plot, air date, rating. */

@@ -153,7 +153,7 @@ class CinemaLibrary(private val server: DownloadServer) {
         )
     }
 
-    private companion object {
+    internal companion object {
         /** How deep a share is walked. Deeper than any sane media layout; a guard against a looping server. */
         const val MAX_DEPTH = 5
         const val MAX_FOLDERS = 600

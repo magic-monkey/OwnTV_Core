@@ -5,7 +5,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import org.json.JSONArray
 import org.json.JSONObject
+import tv.own.owntv.core.metadata.MetadataCast
 
 /**
  * The scraped artwork, kept between launches so the wall is there the moment the app opens and a
@@ -19,6 +21,98 @@ class CinemaStore(private val file: File) {
 
     private val lock = Mutex()
     private var loaded: MutableMap<String, CinemaArt>? = null
+    // The wall itself, so opening 影视 draws last time's posters at once instead of an empty page
+    // while the servers are walked again for new films and episodes. Kept beside the artwork, in
+    // its own file, because the artwork file is rewritten whenever one poster is fetched.
+    private val cardsFile = File(file.parentFile, "cinema_cards.json")
+    private val cardsLock = Mutex()
+    private var loadedCards: List<CinemaCard>? = null
+
+    /** The wall as it was last scanned; empty the first time, never null. */
+    suspend fun cards(): List<CinemaCard> = withContext(Dispatchers.IO) {
+        cardsLock.withLock {
+            loadedCards?.let { return@withLock it }
+            val list = runCatching {
+                val arr = JSONArray(cardsFile.readText())
+                (0 until arr.length()).mapNotNull { idx -> arr.optJSONObject(idx)?.let(::parseCard) }
+            }.getOrDefault(emptyList())
+            list.also { loadedCards = it }
+        }
+    }
+
+    suspend fun putCards(cards: List<CinemaCard>) = withContext(Dispatchers.IO) {
+        cardsLock.withLock {
+            loadedCards = cards
+            persistCards(cards)
+        }
+    }
+
+    private fun parseCard(o: JSONObject): CinemaCard? {
+        val id = o.optString("i").takeIf { it.isNotBlank() } ?: return null
+        val serverId = o.optString("s").takeIf { it.isNotBlank() } ?: return null
+        val folder = o.optJSONArray("f")?.let(::strings).orEmpty()
+        val filesArr = o.optJSONArray("fs") ?: return null
+        val files = (0 until filesArr.length()).mapNotNull { idx ->
+            val f = filesArr.optJSONObject(idx) ?: return@mapNotNull null
+            val name = f.optString("n").takeIf { it.isNotBlank() } ?: return@mapNotNull null
+            CinemaFile(
+                name = name,
+                folder = f.optJSONArray("f")?.let(::strings) ?: folder,
+                sizeBytes = f.optLong("b", -1L).takeIf { it >= 0L },
+                modifiedAt = f.optLong("m", 0L).takeIf { it > 0L },
+            )
+        }
+        if (files.isEmpty()) return null
+        return CinemaCard(
+            id = id,
+            serverId = serverId,
+            serverTitle = o.optString("st"),
+            kind = if (o.optString("k") == KIND_SERIES) CinemaKind.SERIES else CinemaKind.MOVIE,
+            title = o.optString("t"),
+            year = o.optInt("y", 0).takeIf { it > 0 },
+            folder = folder,
+            files = files,
+            sidecar = o.optString("p").takeIf { it.isNotBlank() },
+        )
+    }
+
+    private fun strings(arr: JSONArray): List<String> =
+        (0 until arr.length()).mapNotNull { idx -> arr.optString(idx).takeIf { it.isNotBlank() } }
+
+    private fun persistCards(cards: List<CinemaCard>) {
+        val arr = JSONArray()
+        cards.forEach { card ->
+            arr.put(JSONObject().apply {
+                put("i", card.id)
+                put("s", card.serverId)
+                put("st", card.serverTitle)
+                put("k", if (card.kind == CinemaKind.SERIES) KIND_SERIES else KIND_MOVIE)
+                put("t", card.title)
+                card.year?.let { put("y", it) }
+                put("f", JSONArray(card.folder))
+                card.sidecar?.let { put("p", it) }
+                put("fs", JSONArray().apply {
+                    card.files.forEach { file ->
+                        put(JSONObject().apply {
+                            put("n", file.name)
+                            put("f", JSONArray(file.folder))
+                            file.sizeBytes?.let { put("b", it) }
+                            file.modifiedAt?.let { put("m", it) }
+                        })
+                    }
+                })
+            })
+        }
+        runCatching {
+            cardsFile.parentFile?.mkdirs()
+            val partial = File(cardsFile.parentFile, "${cardsFile.name}.part")
+            partial.writeText(arr.toString())
+            if (!partial.renameTo(cardsFile)) {
+                partial.copyTo(cardsFile, overwrite = true)
+                partial.delete()
+            }
+        }
+    }
 
     /**
      * Everything saved so far, read once per process.
@@ -69,6 +163,14 @@ class CinemaStore(private val file: File) {
                         source = entry.optString("s").takeIf { it.isNotBlank() },
                         attemptedAt = entry.optLong("a"),
                         customTitle = entry.optString("n").takeIf { it.isNotBlank() },
+                        tmdbId = entry.optInt("i", 0).takeIf { it > 0 },
+                        backdropPath = entry.optString("b").takeIf { it.isNotBlank() },
+                        genres = entry.optJSONArray("g")?.let { arr ->
+                            (0 until arr.length()).mapNotNull { idx -> arr.optString(idx).takeIf { s -> s.isNotBlank() } }
+                        }.orEmpty(),
+                        runtimeMinutes = entry.optInt("rt", 0).takeIf { it > 0 },
+                        cast = MetadataCast.parse(entry.optJSONArray("c")?.toString()),
+                        detailsAt = entry.optLong("d"),
                     )
                 }
             }
@@ -88,6 +190,12 @@ class CinemaStore(private val file: File) {
                 art.posterPath?.let { put("p", it) }
                 art.source?.let { put("s", it) }
                 art.customTitle?.let { put("n", it) }
+                art.tmdbId?.let { put("i", it) }
+                art.backdropPath?.let { put("b", it) }
+                if (art.genres.isNotEmpty()) put("g", JSONArray(art.genres))
+                art.runtimeMinutes?.let { put("rt", it) }
+                if (art.cast.isNotEmpty()) put("c", JSONArray(MetadataCast.serialize(art.cast)))
+                if (art.detailsAt > 0L) put("d", art.detailsAt)
                 put("a", art.attemptedAt)
             })
         }
@@ -107,5 +215,9 @@ class CinemaStore(private val file: File) {
 
         /** Bumped whenever a saved entry can no longer be trusted; older files are dropped whole. */
         private const val SCHEMA = 2
+
+        /** [CinemaKind] as the wall cache writes it. */
+        private const val KIND_SERIES = "series"
+        private const val KIND_MOVIE = "movie"
     }
 }

@@ -1,5 +1,8 @@
 package tv.own.owntv.core.cinema
 
+import tv.own.owntv.core.metadata.CastMember
+import tv.own.owntv.core.metadata.MetadataSearchResult
+
 /**
  * One playable file on a WebDAV server, as the poster wall needs to know it.
  *
@@ -64,6 +67,17 @@ data class CinemaArt(
      * it, so a later scrape (the source correcting itself, a language change) does not eat the edit.
      */
     val customTitle: String? = null,
+    /** TMDB id the search matched, so the title page can ask for its full details later. */
+    val tmdbId: Int? = null,
+    /** A backdrop already copied onto this device, like [posterPath]; fetched when the title page is opened. */
+    val backdropPath: String? = null,
+    val genres: List<String> = emptyList(),
+    /** Running time in minutes, from TMDB details; null until the title page fetched them. */
+    val runtimeMinutes: Int? = null,
+    /** Top-billed cast with photo paths, from TMDB credits; filled by the same details fetch. */
+    val cast: List<CastMember> = emptyList(),
+    /** When the full details were fetched; 0 means never, so the next open asks again. */
+    val detailsAt: Long = 0L,
 ) {
     val hasPoster: Boolean get() = !posterPath.isNullOrBlank()
 
@@ -71,8 +85,21 @@ data class CinemaArt(
     val displayTitle: String? get() = customTitle?.takeIf { it.isNotBlank() } ?: title?.takeIf { it.isNotBlank() }
 }
 
+/**
+ * One card's "match another title" list: the TMDB hits the card's own names and year could mean,
+ * best first. [loading] while the searches run; [failed] when every request failed to get an
+ * answer (a real "no matches" is [items] empty with [failed] false).
+ */
+data class CinemaMatches(
+    val loading: Boolean = false,
+    val items: List<MetadataSearchResult> = emptyList(),
+    val failed: Boolean = false,
+)
+
 /** Everything the 影视 screen draws, in one snapshot. */
 data class CinemaState(
+    /** The saved wall has been read: until then the screen waits rather than claiming "no servers". */
+    val loaded: Boolean = false,
     val scanning: Boolean = false,
     val cards: List<CinemaCard> = emptyList(),
     val art: Map<String, CinemaArt> = emptyMap(),
@@ -80,6 +107,8 @@ data class CinemaState(
     val pending: Int = 0,
     /** The last failure worth showing, already reduced to a message; null when the last run was clean. */
     val failure: String? = null,
+    /** The "match another title" searches that are open or just answered, by card id. */
+    val matches: Map<String, CinemaMatches> = emptyMap(),
 ) {
     val servers: Set<String> get() = cards.map { it.serverId }.toSet()
 }

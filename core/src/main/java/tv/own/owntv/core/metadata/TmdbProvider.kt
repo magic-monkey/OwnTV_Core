@@ -276,6 +276,9 @@ class TmdbProvider(
             trailerKey = parseTrailerKey(o, preferredLang),
             logoPath = parseLogoPath(o, preferredLang),
             originalLanguage = o.optString("original_language").takeIf { it.isNotBlank() && it != "null" },
+            runtime = o.optJSONArray("episode_run_time")?.let { arr ->
+                (0 until arr.length()).firstNotNullOfOrNull { i -> arr.optInt(i, 0).takeIf { it > 0 } }
+            },
         )
     }
 
@@ -303,6 +306,7 @@ class TmdbProvider(
             trailerKey = parseTrailerKey(o, preferredLang),
             logoPath = parseLogoPath(o, preferredLang),
             originalLanguage = o.optString("original_language").takeIf { it.isNotBlank() && it != "null" },
+            runtime = o.optInt("runtime", 0).takeIf { it > 0 },
         )
     }
 

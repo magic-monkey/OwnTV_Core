@@ -27,6 +27,18 @@
     <string name="cinema_menu_metadata">Refresh metadata</string>
     <!-- Translators: Explains what refreshing the metadata does on the long-press menu. -->
     <string name="cinema_menu_metadata_desc">Ask the source again for its details and poster</string>
+    <!-- Translators: Menu item on the "Edit metadata" popup that opens the list of search matches to pick from. -->
+    <string name="cinema_menu_match">Match another title</string>
+    <!-- Translators: Explains what matching another title does: searches the source and lets the user pick the right record. -->
+    <string name="cinema_menu_match_desc">Search titles that might be this film or show and pick the right one</string>
+    <!-- Translators: Heading of the popup listing the search matches for a card. -->
+    <string name="cinema_match_title">Choose a matching title</string>
+    <!-- Translators: Shown while the search for matching titles is running. -->
+    <string name="cinema_match_searching">Searching for matching titles…</string>
+    <!-- Translators: Shown when the search returned no titles. -->
+    <string name="cinema_match_empty">No matching titles found</string>
+    <!-- Translators: Shown when the search failed to get an answer. -->
+    <string name="cinema_match_failed">Could not search for titles. Check the connection and try again.</string>
     <!-- Translators: Long-press menu item that drops the custom name and uses the scraped one. -->
     <string name="cinema_menu_restore">Use the scraped name</string>
     <!-- Translators: Label of the field where a custom name is typed. -->
@@ -59,4 +71,20 @@
         <item quantity="one">%1$d title</item>
         <item quantity="other">%1$d titles</item>
     </plurals>
+    <!-- Translators: The title page's main button when the film was left part-way; %1$s is a position like 12:34. -->
+    <string name="cinema_detail_continue">Resume from %1$s</string>
+    <!-- Translators: Opens the card's own submenu: rename it, re-scrape it, drop the hand-typed name. -->
+    <string name="cinema_detail_edit">Edit metadata</string>
+    <!-- Translators: Placeholder on a title page when the scraper returned no synopsis. -->
+    <string name="cinema_detail_no_overview">No synopsis scraped yet.</string>
+    <!-- Translators: Heading above the row of actors on a title page. -->
+    <string name="cinema_detail_cast">Cast</string>
+    <!-- Translators: Footnote naming the server a title lives on. %1$s is the server's name. -->
+    <string name="cinema_detail_on_server">On %1$s</string>
+    <!-- Translators: Rating shown next to the year on a title page; %1$s is a score like 7.5. -->
+    <string name="cinema_detail_rating">★ %1$s</string>
+    <!-- Translators: Running time on a title page, hours and minutes. %1$d is hours, %2$d minutes. -->
+    <string name="cinema_detail_runtime_hm">%1$dh %2$dm</string>
+    <!-- Translators: Running time under an hour, in minutes. %1$d is the number of minutes. -->
+    <string name="cinema_detail_runtime_m">%1$d min</string>
 </resources>
