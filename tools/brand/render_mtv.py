@@ -218,13 +218,10 @@ SPLASH_SCALE = 0.64
 
 # Ink box centre for the splash transform (same source geometry as mark(); stroke-aware).
 def _ink_center():
-    h = M_STROKE / 2
-    gap_r = BADGE_R + BADGE_GAP
-    xs = [min(x for x, _ in M_POINTS) - h, max(x for x, _ in M_POINTS) + h,
-          BADGE[0] - gap_r, BADGE[0] + gap_r]
-    ys = [min(y for _, y in M_POINTS) - h, max(y for _, y in M_POINTS) + h,
-          BADGE[1] - gap_r, BADGE[1] + gap_r]
-    return (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+    # The M itself is centred on the tile; the play badge is a corner accent, so including it
+    # here would push the letter up and left of the tile centre.
+    return ((min(x for x, _ in M_POINTS) + max(x for x, _ in M_POINTS)) / 2,
+            (min(y for _, y in M_POINTS) + max(y for _, y in M_POINTS)) / 2)
 
 
 def _splash_geom():
