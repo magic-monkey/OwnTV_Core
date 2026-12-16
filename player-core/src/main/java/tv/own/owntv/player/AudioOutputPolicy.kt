@@ -113,7 +113,16 @@ class OwnTVRenderersFactory(
      * (6/BAD_INDEX)` on a Raspberry Pi 4 (`c2.v4l2.avc.decoder`). The Realtek TV decoders already wait.
      */
     private val onSurfaceOnly: Boolean = false,
+    /**
+     * Use the bundled FFmpeg audio decoder for this playback even when the "FFmpeg audio decoder"
+     * setting is off. Set on the image-subtitle handoff and the mpv fallback, where that decoder is
+     * the only way to play a film whose audio the device cannot decode at all.
+     */
+    private val forceFfmpegAudio: Boolean = false,
 ) : DefaultRenderersFactory(context) {
+
+    /** Whether this factory adds the FFmpeg audio renderer (setting on, or forced for this playback). */
+    private val ffmpegAudioOn: Boolean get() = FfmpegAudio.available || (forceFfmpegAudio && FfmpegAudio.installed)
 
     override fun buildVideoRenderers(
         context: Context,
@@ -162,7 +171,12 @@ class OwnTVRenderersFactory(
         enableAudioOutputPlaybackParams: Boolean,
     ): AudioSink? {
         var sink = buildBaseAudioSink(context, enableFloatOutput, enableAudioOutputPlaybackParams) ?: return null
-        if (!passthrough && !forceStereo) sink = DecodedOnlyAudioSink(sink)
+        if (!passthrough && !forceStereo) {
+            sink = DecodedOnlyAudioSink(
+                sink,
+                if (forceFfmpegAudio && !FfmpegAudio.available) FfmpegAudio::supportsForced else FfmpegAudio::supports,
+            )
+        }
         return if (audioDelay != null) DelayedClockAudioSink(sink, audioDelay) else sink
     }
 
@@ -180,7 +194,9 @@ class OwnTVRenderersFactory(
             context, extensionRendererMode, mediaCodecSelector, enableDecoderFallback,
             audioSink, eventHandler, eventListener, out,
         )
-        if (FfmpegAudio.available) out.add(FfmpegAudioRenderer(eventHandler, eventListener, audioSink))
+        if (ffmpegAudioOn) out.add(
+            FfmpegAudioRenderer(eventHandler, eventListener, audioSink, forceFfmpegAudio && !FfmpegAudio.available),
+        )
     }
 
     private fun buildBaseAudioSink(
@@ -218,7 +234,10 @@ class OwnTVRenderersFactory(
  * sound from the receiver beats silence (and on the live engine, "no decoder" is what hands a channel to mpv).
  */
 @UnstableApi
-class DecodedOnlyAudioSink(sink: AudioSink) : ForwardingAudioSink(sink) {
+class DecodedOnlyAudioSink(
+    sink: AudioSink,
+    private val ffmpeg: (String) -> Boolean = FfmpegAudio::supports,
+) : ForwardingAudioSink(sink) {
     override fun supportsFormat(format: Format): Boolean =
         if (mustDecode(format)) false else super.supportsFormat(format)
 
@@ -227,7 +246,7 @@ class DecodedOnlyAudioSink(sink: AudioSink) : ForwardingAudioSink(sink) {
 
     private fun mustDecode(format: Format): Boolean {
         val mime = format.sampleMimeType ?: return false
-        return mustDecode(mime, deviceDecoder = FfmpegAudio::deviceDecodes, ffmpeg = FfmpegAudio::supports)
+        return mustDecode(mime, deviceDecoder = FfmpegAudio::deviceDecodes, ffmpeg = ffmpeg)
     }
 
     companion object {

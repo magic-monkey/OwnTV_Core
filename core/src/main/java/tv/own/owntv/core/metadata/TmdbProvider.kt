@@ -397,6 +397,7 @@ class TmdbProvider(
                 overview = o.optString("overview").takeIf { it.isNotBlank() },
                 posterPath = o.optString("poster_path").takeIf { it.isNotBlank() && it != "null" },
                 popularity = o.optDouble("popularity", 0.0),
+                rating = o.optDouble("vote_average", 0.0).takeIf { it > 0.0 },
             )
         }
         // TMDB already sorts by relevance; keep its order but drop obvious empties.

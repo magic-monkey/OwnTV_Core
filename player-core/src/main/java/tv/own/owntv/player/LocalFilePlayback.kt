@@ -18,7 +18,7 @@ import tv.own.owntv.core.storage.MediaTarget
  * copies a same-name subtitle to this device just before its film is opened, and a track's lyrics and
  * cover when the audio screen shows them.
  */
-fun OwnTVPlayer.playLocalFiles(
+suspend fun OwnTVPlayer.playLocalFiles(
     context: Context,
     listing: FileListing,
     visible: List<LocalFile>,
@@ -33,6 +33,13 @@ fun OwnTVPlayer.playLocalFiles(
     }
     val start = media.indexOfFirst { it.location == selected.location }
     if (start < 0) return
+    // A BDMV rip's MPEG-TS streams carry no language tags; its clip info does. Read it once for
+    // the item being opened, bounded so a slow disc listing never holds up playback.
+    val discLanguages = if (selected.kind == LocalFileKind.VIDEO) {
+        kotlinx.coroutines.withTimeoutOrNull(2_500) {
+            BdmvTrackLanguages.load(selected.location, httpHeaders)
+        }
+    } else null
     val items = media.map { file ->
         val subs = listing.subtitlesFor(file)
         val lyrics = listing.audioLyricsFor(file)
@@ -48,6 +55,7 @@ fun OwnTVPlayer.playLocalFiles(
             fetchSidecar = fetchRemote?.takeIf { file.remote }?.let { fetch ->
                 { location -> listOfNotNull(lyrics, cover).firstOrNull { it.location == location }?.let { fetch(it) }?.absolutePath }
             },
+            subtitleLanguageHints = if (file.location == selected.location) discLanguages?.subtitles.orEmpty() else emptyList(),
             localSubtitles = subs.filterNot { MediaTarget.isDocument(it.location) || it.remote }.map { it.externalSub(it.location) },
         )
         val documents = subs.filter { MediaTarget.isDocument(it.location) }

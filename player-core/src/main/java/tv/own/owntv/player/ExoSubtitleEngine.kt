@@ -356,7 +356,7 @@ class ExoSubtitleEngine(
      * per item; true when it fired. Part of the FFmpeg audio path: with that setting off it never fires.
      */
     private fun reportUndecodableAudio(tracks: Tracks): Boolean {
-        if (undecodableAudioReported || !FfmpegAudio.switchedOn) return false
+        if (undecodableAudioReported || !(FfmpegAudio.switchedOn || forceFfmpegAudio)) return false
         val audio = tracks.groups.filter { it.type == C.TRACK_TYPE_AUDIO }
         if (audio.isEmpty() || ExoAudioGate.anyPlayableAudio(tracks, exceedingCounts = true)) return false
         undecodableAudioReported = true
@@ -385,11 +385,16 @@ class ExoSubtitleEngine(
         /** This item is a catch-up / live-rewind archive: mid-GOP, so a blank picture on the hardware
          *  decoder is rescued in software instead of erroring — see [noVideoWatchdog]. */
         isArchive: Boolean = false,
+        /** Use the bundled FFmpeg audio decoder even with its setting off: this item reached ExoPlayer
+         *  as the only engine that can show it (image subtitle, or mpv failed), and the device cannot
+         *  decode its audio. The device's own decoders and passthrough still win where they apply. */
+        forceFfmpegAudio: Boolean = false,
     ) {
         // "Hardware decoding = Off" used to reach mpv only, so a user who turned it off to work around a
         // broken vendor decoder still got that decoder the moment playback landed on ExoPlayer. The
         // selector puts software first and keeps hardware as a backstop, so this can only add a route.
         softwarePreferred = preferSoftware || !hwDecodingEnabled
+        this.forceFfmpegAudio = forceFfmpegAudio
         isArchiveItem = isArchive
         this.surface = surface
         fallbackMode = fallback
@@ -432,13 +437,14 @@ class ExoSubtitleEngine(
         val wantStereo = !AudioOutputPolicy.allowsMultichannel(surroundMode)
         val wantNetwork = NetworkBuild(filmBufferSecs, filmTimeoutSecs, filmTargetBytes())
         val wantPassthrough = passthroughAllowed
-        if (player != null && (builtForSoftware != softwarePreferred || builtForStereo != wantStereo || builtForNetwork != wantNetwork || builtForPassthrough != wantPassthrough)) {
+        val wantFfmpeg = forceFfmpegAudio
+        if (player != null && (builtForSoftware != softwarePreferred || builtForStereo != wantStereo || builtForNetwork != wantNetwork || builtForPassthrough != wantPassthrough || builtForFfmpeg != wantFfmpeg)) {
             android.util.Log.i(TAG, "rebuilding ExoPlayer for ${if (softwarePreferred) "software" else "hardware"} decode, ${if (wantStereo) "stereo" else "device"} audio")
             player?.release()
             boost.release() // bound to the outgoing player's audio session
             player = null
         }
-        val p = player ?: build().also { player = it; builtForSoftware = softwarePreferred; builtForStereo = wantStereo; builtForNetwork = wantNetwork; builtForPassthrough = wantPassthrough }
+        val p = player ?: build().also { player = it; builtForSoftware = softwarePreferred; builtForStereo = wantStereo; builtForNetwork = wantNetwork; builtForPassthrough = wantPassthrough; builtForFfmpeg = wantFfmpeg }
         // Both are plain setters, so a cached player picks up a setting changed since it was built —
         // no rebuild needed for either (unlike the renderer factory and the audio sink above).
         p.setVideoChangeFrameRateStrategy(
@@ -595,6 +601,9 @@ class ExoSubtitleEngine(
     /** Mirrors Settings → Picture → Prefer SDR, pushed in by [OwnTVPlayer]. */
     @Volatile var preferSdr = false
     private var builtForSoftware = false
+    /** Whether the cached player was built with the FFmpeg audio decoder forced on (see [start]). */
+    private var builtForFfmpeg = false
+    private var forceFfmpegAudio = false
 
     /** The per-source User-Agent and the per-channel headers of the item mpv handed over, pushed in by
      *  [OwnTVPlayer]. Without them a stream that only opens with a custom UA/Referer on mpv would
@@ -724,7 +733,7 @@ class ExoSubtitleEngine(
                 .setPreferredTextLanguage(prefSubLang.takeIf { it.isNotBlank() })
                 // Re-pick passthrough vs decode when the audio output changes mid-film (soundbar wakes).
                 // Part of the FFmpeg audio path: with that setting off, the audio decoder stays as first picked.
-                .setAllowInvalidateSelectionsOnRendererCapabilitiesChange(FfmpegAudio.switchedOn)
+                .setAllowInvalidateSelectionsOnRendererCapabilitiesChange(FfmpegAudio.switchedOn || forceFfmpegAudio)
                 .build()
         }
         // Software decoding is a rescue, not the default. A catch-up archive starts mid-GOP and SOME
@@ -740,6 +749,7 @@ class ExoSubtitleEngine(
             softwareFirst = softwarePreferred,
             audioDelay = audioDelay,
             passthrough = passthroughAllowed,
+            forceFfmpegAudio = forceFfmpegAudio,
         )
         // Blu-ray `.m2ts` (the PGS case this engine exists for) carries DTS on HDMV stream types
         // the stock TS reader skips; and a longer timestamp search finds the duration of files whose first
@@ -923,6 +933,9 @@ class ExoSubtitleEngine(
     @Volatile var prefAudioLang: String = ""
 
     @Volatile var prefSubLang: String = ""
+    /** Fallback ISO languages for embedded subtitle tracks in stream order when the container has
+     *  no language tags of its own (BDMV clip info) — see [BdmvTrackLanguages]. */
+    @Volatile var subtitleLanguageHints: List<String> = emptyList()
 
     /** The Settings limit for this item (lines, null = none), pushed in by [OwnTVPlayer] before
      *  [start]; and a Quality-menu pick, which [start] forgets for a different file. */
@@ -1067,13 +1080,15 @@ class ExoSubtitleEngine(
                 // Side-loaded external subs keep their raw configured label, which already carries their
                 // source in its prefix (see SubtitleTrackLabel). The raw value remains an engine identity
                 // for selection and engine-toggle carry-over, never a translated sentence.
+                val hintLang = subtitleLanguageHints.getOrNull(id)
+                    ?.takeIf { format.language.isNullOrBlank() && format.label.isNullOrBlank() }
                 out.add(
                     TrackOption(
                         label = format.label.orEmpty(),
                         mpvId = id,
                         selected = group.isTrackSelected(i),
                         image = image,
-                        lang = format.language,
+                        lang = format.language?.takeIf { it.isNotBlank() } ?: hintLang,
                         typeIndex = id,
                         labelKind = TrackLabelKind.SUBTITLE,
                     ),

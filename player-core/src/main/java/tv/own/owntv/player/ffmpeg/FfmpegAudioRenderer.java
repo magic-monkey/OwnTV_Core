@@ -126,11 +126,26 @@ public final class FfmpegAudioRenderer extends DecoderAudioRenderer<FfmpegAudioD
    * @param eventListener A listener of events. May be null if delivery of events is not required.
    * @param audioSink The sink to which audio will be output.
    */
+  private final boolean forced;
+
+  /**
+   * @param forced the bundled decoder was switched on for this playback even though the user's
+   *     "FFmpeg audio decoder" setting is off (image-subtitle handoff / mpv fallback).
+   */
+  public FfmpegAudioRenderer(
+      @Nullable Handler eventHandler,
+      @Nullable AudioRendererEventListener eventListener,
+      AudioSink audioSink,
+      boolean forced) {
+    super(eventHandler, eventListener, audioSink);
+    this.forced = forced;
+  }
+
   public FfmpegAudioRenderer(
       @Nullable Handler eventHandler,
       @Nullable AudioRendererEventListener eventListener,
       AudioSink audioSink) {
-    super(eventHandler, eventListener, audioSink);
+    this(eventHandler, eventListener, audioSink, false);
   }
 
   @Override
@@ -143,7 +158,9 @@ public final class FfmpegAudioRenderer extends DecoderAudioRenderer<FfmpegAudioD
     String mimeType = checkNotNull(format.sampleMimeType);
     if (!FfmpegLibrary.isAvailable() || !MimeTypes.isAudio(mimeType)) {
       return C.FORMAT_UNSUPPORTED_TYPE;
-    } else if (!FfmpegAudio.INSTANCE.takes(mimeType)
+    } else if (!(forced
+            ? FfmpegAudio.INSTANCE.takesForced(mimeType)
+            : FfmpegAudio.INSTANCE.takes(mimeType))
         || (!sinkSupportsFormat(format, C.ENCODING_PCM_16BIT)
             && !sinkSupportsFormat(format, C.ENCODING_PCM_FLOAT))) {
       return C.FORMAT_UNSUPPORTED_SUBTYPE;

@@ -26,16 +26,37 @@ object TrackLanguages {
     /** [CODES] sorted by their name in [display], for a picker. */
     fun sortedFor(display: Locale): List<String> = CODES.sortedBy { displayName(it, display).lowercase(display) }
 
+    /**
+     * ISO 639-2/B ("bibliographic") codes as 639-2/T, so the three-letter codes Matroska tracks
+     * actually carry (`chi`, `ger`, `fre`) resolve to a language instead of a raw token.
+     */
+    private val BIBLIOGRAPHIC_TO_TERMINOLOGY = mapOf(
+        "alb" to "sqi", "arm" to "hye", "baq" to "eus", "bur" to "mya", "chi" to "zho", "cze" to "ces",
+        "dut" to "nld", "fre" to "fra", "geo" to "kat", "ger" to "deu", "gre" to "ell", "ice" to "isl",
+        "mac" to "mkd", "mao" to "mri", "may" to "msa", "per" to "fas", "rum" to "ron", "slo" to "slk",
+        "tib" to "bod", "wel" to "cym",
+    )
+
+    /** A track language code in a form [Locale] understands (lower case, 639-2/T, `-` separators). */
+    fun normalize(code: String): String {
+        val raw = code.trim().replace('_', '-').lowercase(Locale.ROOT)
+        val base = raw.substringBefore('-')
+        return (BIBLIOGRAPHIC_TO_TERMINOLOGY[base] ?: base) + raw.removePrefix(base)
+    }
+
     /** The language's name in [display] ("Deutsch", "German" …); the code itself if the platform has none. */
-    fun displayName(code: String, display: Locale): String =
-        Locale.forLanguageTag(twoLetter(code) ?: code).getDisplayLanguage(display)
-            .takeIf { it.isNotBlank() && !it.equals(code, ignoreCase = true) }
+    fun displayName(code: String, display: Locale): String {
+        val normalized = normalize(code)
+        return Locale.forLanguageTag(twoLetter(normalized) ?: normalized).getDisplayLanguage(display)
+            .takeIf { it.isNotBlank() && !it.equals(code, ignoreCase = true) && !it.equals(normalized, ignoreCase = true) }
             ?.replaceFirstChar { it.titlecase(display) }
             ?: code
+    }
 
     /** The ISO 639-1 form of a 639-2/T code ("deu" → "de"); null when the language has none. */
     fun twoLetter(code: String): String? {
-        val t = code.trim().lowercase(Locale.ROOT)
+        val t = normalize(code)
+        if (t.contains('-')) return null
         return Locale.getISOLanguages().firstOrNull {
             runCatching { Locale.forLanguageTag(it).isO3Language }.getOrNull() == t
         }

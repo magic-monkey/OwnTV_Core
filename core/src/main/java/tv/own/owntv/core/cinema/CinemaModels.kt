@@ -69,15 +69,21 @@ data class CinemaArt(
     val customTitle: String? = null,
     /** TMDB id the search matched, so the title page can ask for its full details later. */
     val tmdbId: Int? = null,
-    /** A backdrop already copied onto this device, like [posterPath]; fetched when the title page is opened. */
+    /** A backdrop already copied onto this device, like [posterPath]; the original size, for the title page. */
     val backdropPath: String? = null,
+    /** The poster at its original size, for the title page when TMDB has no backdrop; wall keeps [posterPath]. */
+    val posterLargePath: String? = null,
     val genres: List<String> = emptyList(),
     /** Running time in minutes, from TMDB details; null until the title page fetched them. */
     val runtimeMinutes: Int? = null,
     /** Top-billed cast with photo paths, from TMDB credits; filled by the same details fetch. */
     val cast: List<CastMember> = emptyList(),
-    /** When the full details were fetched; 0 means never, so the next open asks again. */
+    /** When the full details were last fetched; 0 means never, so background enrichment picks it up. */
     val detailsAt: Long = 0L,
+    /** When the details were last attempted, hit or miss; a failure waits out a retry window. */
+    val detailsAttemptedAt: Long = 0L,
+    /** Layout of the detail record; records written by an older build enrich again. */
+    val detailsVersion: Int = 0,
 ) {
     val hasPoster: Boolean get() = !posterPath.isNullOrBlank()
 

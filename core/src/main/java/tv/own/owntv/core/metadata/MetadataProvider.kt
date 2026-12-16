@@ -32,6 +32,8 @@ data class MetadataSearchResult(
     val posterPath: String?,
     /** TMDB popularity — used as a tiebreak when several titles match. */
     val popularity: Double,
+    /** TMDB `vote_average` from the search hit, so a poster can show its rating before details load. */
+    val rating: Double? = null,
 )
 
 /**

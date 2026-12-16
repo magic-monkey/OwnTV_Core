@@ -165,12 +165,15 @@ class CinemaStore(private val file: File) {
                         customTitle = entry.optString("n").takeIf { it.isNotBlank() },
                         tmdbId = entry.optInt("i", 0).takeIf { it > 0 },
                         backdropPath = entry.optString("b").takeIf { it.isNotBlank() },
+                        posterLargePath = entry.optString("lp").takeIf { it.isNotBlank() },
                         genres = entry.optJSONArray("g")?.let { arr ->
                             (0 until arr.length()).mapNotNull { idx -> arr.optString(idx).takeIf { s -> s.isNotBlank() } }
                         }.orEmpty(),
                         runtimeMinutes = entry.optInt("rt", 0).takeIf { it > 0 },
                         cast = MetadataCast.parse(entry.optJSONArray("c")?.toString()),
                         detailsAt = entry.optLong("d"),
+                        detailsAttemptedAt = entry.optLong("da"),
+                        detailsVersion = entry.optInt("dv", 0),
                     )
                 }
             }
@@ -192,10 +195,13 @@ class CinemaStore(private val file: File) {
                 art.customTitle?.let { put("n", it) }
                 art.tmdbId?.let { put("i", it) }
                 art.backdropPath?.let { put("b", it) }
+                art.posterLargePath?.let { put("lp", it) }
                 if (art.genres.isNotEmpty()) put("g", JSONArray(art.genres))
                 art.runtimeMinutes?.let { put("rt", it) }
                 if (art.cast.isNotEmpty()) put("c", JSONArray(MetadataCast.serialize(art.cast)))
                 if (art.detailsAt > 0L) put("d", art.detailsAt)
+                if (art.detailsAttemptedAt > 0L) put("da", art.detailsAttemptedAt)
+                if (art.detailsVersion > 0) put("dv", art.detailsVersion)
                 put("a", art.attemptedAt)
             })
         }

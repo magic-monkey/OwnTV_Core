@@ -285,6 +285,7 @@
     <string name="player_audio_track_number">Audio <xliff:g id="number">%1$d</xliff:g></string>
     <!-- Translators: Fallback label for a subtitle track when it has no name or language. "number" is the track index. -->
     <string name="player_subtitle_track_number">Subtitle <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="player_track_numbered"><xliff:g id="label">%1$s</xliff:g> <xliff:g id="index">%2$d</xliff:g></string>
     <!-- Translators: Visible middle-dot separator between inline metadata segments in the player HUD, stream info overlay, launcher metadata, and subtitle track labels. -->
     <string name="player_metadata_separator">" · "</string>
     <!-- Translators: Title of the technical stream info overlay shown in the player. -->

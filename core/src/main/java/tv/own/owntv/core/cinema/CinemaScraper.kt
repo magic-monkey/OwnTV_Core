@@ -10,7 +10,6 @@ import kotlinx.coroutines.withContext
 import tv.own.owntv.core.metadata.MetadataImages
 import tv.own.owntv.core.metadata.MetadataProvider
 import tv.own.owntv.core.metadata.MetadataSearchResult
-import tv.own.owntv.core.metadata.TitleMatchScorer
 import tv.own.owntv.core.metadata.TitleNormalizer
 import tv.own.owntv.core.network.HttpClient
 
@@ -63,6 +62,7 @@ class CinemaScraper(
         title = hit.title,
         year = hit.year,
         overview = hit.overview,
+        rating = hit.rating?.let { formatRating(it) },
         source = SOURCE_TMDB,
         tmdbId = hit.tmdbId,
     )
@@ -220,11 +220,15 @@ class CinemaScraper(
 
     /**
      * The full TMDB record for a card that already matched ([CinemaArt.tmdbId]): backdrop, genres,
-     * running time, cast, rating. One request, made when the title page is opened rather than during
-     * the wall's scan, so a library of hundreds costs one call per film actually looked at.
+     * running time, cast, rating. One request, made by the repository's background enrichment so a
+     * library of hundreds fills in without the user opening every title page.
+     *
+     * The backdrop and the large poster are both fetched at TMDB's original size: the backdrop is
+     * the first screen of the title page, and the large poster is what stands in when a title has
+     * no backdrop — the w500 poster on the wall would be blown up 2–3× there.
      *
      * Null when there is nothing to ask about or no answer — the caller keeps the artwork it had and
-     * tries again the next time the page opens.
+     * tries again after the retry window.
      */
     suspend fun details(card: CinemaCard, art: CinemaArt): CinemaArt? {
         // Records scraped before [CinemaArt.tmdbId] was kept have nothing to ask details about yet:
@@ -236,16 +240,21 @@ class CinemaScraper(
         val backdrop = details.backdropPath
             ?.let { MetadataImages.backdrop(it, BACKDROP_SIZE) }
             ?.let { save(it) }
+        val posterLarge = details.posterPath
+            ?.let { MetadataImages.poster(it, POSTER_LARGE_SIZE) }
+            ?.let { save(it) }
         return art.copy(
             title = details.title.takeIf { it.isNotBlank() && it != "?" } ?: art.title,
             year = details.year ?: art.year,
             overview = details.overview?.takeIf { it.isNotBlank() } ?: art.overview,
             rating = details.rating?.let { formatRating(it) } ?: art.rating,
             backdropPath = backdrop ?: art.backdropPath,
+            posterLargePath = posterLarge ?: art.posterLargePath,
             genres = details.genres,
             runtimeMinutes = details.runtime,
             cast = details.cast,
             tmdbId = id,
+            detailsVersion = DETAILS_VERSION,
         )
     }
 
@@ -257,7 +266,7 @@ class CinemaScraper(
         val series = card.kind == CinemaKind.SERIES
         val results = (if (series) metadata.searchTv(query, year) else metadata.searchMovie(query, year)) ?: return null
         val best = results
-            .map { it to TitleMatchScorer.score(query, year, it.title, it.originalTitle, it.year) }
+            .map { it to CinemaMatchScorer.score(query, year, it.title, it.originalTitle, it.year) }
             .maxByOrNull { it.second } ?: return null
         return best.first.tmdbId.takeIf { best.second >= MIN_SCORE }
     }
@@ -320,7 +329,7 @@ class CinemaScraper(
     private fun digest(value: String): String =
         MessageDigest.getInstance("SHA-256").digest(value.toByteArray()).take(16).joinToString("") { "%02x".format(it) }
 
-    private companion object {
+    internal companion object {
         /** Below this the best hit is a guess, and a wrong poster is worse than none. */
         const val MIN_SCORE = 0.6
         /** How many matches the "match another title" list shows — enough to choose from, one screen. */
@@ -328,7 +337,11 @@ class CinemaScraper(
         const val MAX_POSTER_BYTES = 8L * 1024 * 1024
 
         const val SOURCE_TMDB = "tmdb"
-        const val BACKDROP_SIZE = "w1280"
+        /** Original size: the title page fills a 1080p/4K screen with these, so w1280 was still soft. */
+        const val BACKDROP_SIZE = "original"
+        const val POSTER_LARGE_SIZE = "original"
+        /** Bump when the detail record gains fields older builds did not fetch (2: large artwork). */
+        const val DETAILS_VERSION = 2
 
         val WHITESPACE = Regex("""\s+""")
 

@@ -140,6 +140,7 @@
     <string name="player_reason_audio">音频输出错误——设备无法播放此音频格式</string>
     <string name="player_audio_track_number">音轨 <xliff:g id="number">%1$d</xliff:g></string>
     <string name="player_subtitle_track_number">字幕 <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="player_track_numbered"><xliff:g id="label">%1$s</xliff:g> <xliff:g id="index">%2$d</xliff:g></string>
     <string name="player_metadata_separator">" · "</string>
     <string name="player_stream_info">流媒体信息</string>
     <string name="player_stream_engine">引擎</string>

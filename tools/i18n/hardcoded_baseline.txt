@@ -12,6 +12,10 @@
 1	core/src/main/java/tv/own/owntv/core/catalog/ProviderCatalogMetadata.kt	2.0 Audio
 1	core/src/main/java/tv/own/owntv/core/catalog/ProviderCatalogMetadata.kt	5.1 Audio
 1	core/src/main/java/tv/own/owntv/core/catalog/ProviderCatalogMetadata.kt	7.1 Audio
+2	core/src/main/java/tv/own/owntv/core/cinema/CinemaScraper.kt	original
+2	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	da
+2	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	dv
+2	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	lp
 1	core/src/main/java/tv/own/owntv/core/companion/CompanionController.kt	Failed to save uploaded playlist
 1	core/src/main/java/tv/own/owntv/core/companion/CompanionController.kt	Saved uploaded playlist (${file.length()} bytes) → ${file.name}
 1	core/src/main/java/tv/own/owntv/core/companion/CompanionController.kt	companion-playlists
@@ -148,6 +152,7 @@
 1	core/src/main/java/tv/own/owntv/core/metadata/TmdbProvider.kt	profile_path
 1	core/src/main/java/tv/own/owntv/core/metadata/TmdbProvider.kt	search type=$type
 1	core/src/main/java/tv/own/owntv/core/metadata/TmdbProvider.kt	tv details id=$tmdbId
+1	core/src/main/java/tv/own/owntv/core/metadata/TmdbProvider.kt	vote_average
 3	core/src/main/java/tv/own/owntv/core/network/DnsConfig.kt	\0
 1	core/src/main/java/tv/own/owntv/core/network/DnsConfig.kt	${dohUrl.trimEnd('/')}?name=$hostname&type=$type
 1	core/src/main/java/tv/own/owntv/core/network/DnsConfig.kt	A
@@ -236,6 +241,7 @@
 1	player-core/src/main/java/tv/own/owntv/player/OwnTVPlayer.kt	file-format
 2	player-core/src/main/java/tv/own/owntv/player/OwnTVPlayer.kt	force
 1	player-core/src/main/java/tv/own/owntv/player/OwnTVPlayer.kt	playback failed — retrying once as ${HttpClient.FALLBACK_USER_AGENT}
+1	player-core/src/main/java/tv/own/owntv/player/OwnTVPlayer.kt	sub
 2	player-core/src/main/java/tv/own/owntv/player/OwnTVPlayer.kt	sub-align-x
 2	player-core/src/main/java/tv/own/owntv/player/OwnTVPlayer.kt	sub-ass-override
 2	player-core/src/main/java/tv/own/owntv/player/OwnTVPlayer.kt	sub-back-color

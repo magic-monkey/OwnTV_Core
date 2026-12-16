@@ -30,6 +30,9 @@ object FfmpegAudio {
     /** FFmpeg audio is on and its library loaded. */
     val available: Boolean get() = switchedOn && libraryLoaded
 
+    /** The bundled library loaded on this device, whether or not the setting is on. */
+    val installed: Boolean get() = libraryLoaded
+
     /** Loads the library on first use and logs the outcome once, so a broken engine contract shows. */
     private val libraryLoaded: Boolean by lazy {
         val ok = FfmpegLibrary.isAvailable()
@@ -39,9 +42,19 @@ object FfmpegAudio {
 
     private val supported = java.util.concurrent.ConcurrentHashMap<String, Boolean>()
 
-    /** FFmpeg can decode this audio MIME type here. */
-    fun supports(mime: String): Boolean =
-        available && supported.getOrPut(mime) { FfmpegLibrary.supportsFormat(mime) }
+    private fun decodes(mime: String): Boolean = supported.getOrPut(mime) { FfmpegLibrary.supportsFormat(mime) }
+
+    /** FFmpeg can decode this audio MIME type here (setting on). */
+    fun supports(mime: String): Boolean = available && decodes(mime)
+
+    /**
+     * FFmpeg can decode this audio MIME type even with the setting off. Used only where the bundled
+     * decoder is the last way to play a film's audio at all: handing playback to ExoPlayer for an image
+     * subtitle, or falling back to ExoPlayer after mpv failed — refusing there leaves the user with no
+     * picture or no subtitle rather than a decoded film. The device's own decoders still win
+     * ([takesForced]).
+     */
+    fun supportsForced(mime: String): Boolean = installed && decodes(mime)
 
     private val deviceDecodable = java.util.concurrent.ConcurrentHashMap<String, Boolean>()
 
@@ -52,6 +65,9 @@ object FfmpegAudio {
 
     /** Whether [FfmpegAudioRenderer][tv.own.owntv.player.ffmpeg.FfmpegAudioRenderer] offers to decode [mime]. */
     fun takes(mime: String): Boolean = takes(mime, ::deviceDecodes, ::supports)
+
+    /** Same, for a renderer built in forced mode (setting off, bundled decoder as the last resort). */
+    fun takesForced(mime: String): Boolean = takes(mime, ::deviceDecodes, ::supportsForced)
 
     /**
      * FFmpeg decodes only what the device has no decoder for. Media3 gives a track to the renderer that

@@ -123,6 +123,9 @@ data class MediaMeta(
     val audioCoverFile: String? = null,
     /** A server file's [audioLyricsFile] or [audioCoverFile] copied to this device, as a path; null for a device file. */
     val fetchSidecar: (suspend (String) -> String?)? = null,
+    /** ISO 639 tags for the item's embedded subtitle tracks in stream order when the container
+     *  carries none itself (a Blu-ray rip's clip info) — see [BdmvTrackLanguages]. */
+    val subtitleLanguageHints: List<String> = emptyList(),
     val localSubtitles: List<OwnTVPlayer.ExternalSub> = emptyList(),
     val jellyfinTrack: JellyfinMusicItem? = null,
 ) {
@@ -663,7 +666,7 @@ class OwnTVPlayer(
             android.os.Build.PRODUCT.contains("simulator")
     }
 
-    private var mpv: MpvCore? = null
+    @Volatile private var mpv: MpvCore? = null
     private var initialized = false
 
     /** Builds each mpv core, the first and every one after a hard reset. A unit test replaces it. */
@@ -831,6 +834,8 @@ class OwnTVPlayer(
     // Per-channel HTTP headers for the item being played (M3U `#EXTVLCOPT`/`#EXTHTTP`/`#KODIPROP`).
     // A `User-Agent` in here overrides the per-source one — it is the more specific setting.
     private var currentHeaders: Map<String, String> = emptyMap()
+    /** Per-load fallback subtitle languages (stream order) from the container's own metadata. */
+    @Volatile private var subtitleLanguageHints: List<String> = emptyList()
     /** This item's DRM licence details, decoded once per load. Non-null means ExoPlayer is the
      *  only engine that can play it: libmpv has no CDM, so it cannot fetch a key from a licence
      *  server, and the ladder must never offer mpv. */
@@ -1214,6 +1219,9 @@ class OwnTVPlayer(
     private fun mpvAsync(block: MpvCore.() -> Unit) {
         val m = mpv ?: return
         mpvExecutor.execute {
+            // A hard reset destroys `m` on its own thread while queued tasks wait here; a libmpv call
+            // on the destroyed instance segfaults the mpv-cmd thread. Skip once `m` is no longer current.
+            if (mpv !== m) return@execute
             runCatching { m.block() }.onFailure { android.util.Log.w(TAG, "mpv call failed: $it") }
         }
     }
@@ -1816,7 +1824,10 @@ class OwnTVPlayer(
     private suspend fun <T> readOnMpv(block: (MpvCore) -> T): T? {
         val m = mpv ?: return null
         val out = kotlinx.coroutines.CompletableDeferred<T?>()
-        mpvExecutor.execute { out.complete(runCatching { block(m) }.getOrNull()) }
+        mpvExecutor.execute {
+            if (mpv !== m) { out.complete(null); return@execute }
+            out.complete(runCatching { block(m) }.getOrNull())
+        }
         return kotlinx.coroutines.withTimeoutOrNull(MPV_READ_TIMEOUT_MS) { out.await() }
     }
 
@@ -1845,6 +1856,7 @@ class OwnTVPlayer(
         // runCatching also covers a rejected execute() after release() shut the executor down.
         runCatching {
             mpvExecutor.execute {
+                if (mpv !== m) return@execute
                 val chips = ArrayList<String>(5).apply { addAll(base) }
                 runCatching {
                     (knownFps ?: m.getPropertyString("container-fps")?.toFloatOrNull())
@@ -1905,6 +1917,12 @@ class OwnTVPlayer(
     @Volatile private var surfaceH = 0
     private var exoEngine: ExoSubtitleEngine? = null
     @Volatile private var exoActive = false
+    /**
+     * This item's ExoPlayer playback was started because mpv could not show it (image subtitle or
+     * fallback) and its audio needs the bundled FFmpeg decoder while the "FFmpeg audio decoder" setting
+     * is off. Read by [startExo] / the rebuilds it triggers; cleared when a new item loads.
+     */
+    private var exoForceFfmpeg = false
     private var mpvFailureBeforeFallback: PlaybackFailure? = null
     // One-shot: the next loadUrl must recreate the SurfaceView even for ≤1080p content — set by the
     // manual engine toggle, where the outgoing engine's MediaCodec session leaves the surface dirty.
@@ -2056,24 +2074,59 @@ class OwnTVPlayer(
         override fun onEnded() { scope.launch { onExoEnded() } }
     }
 
-    /** ExoPlayer can play this VOD's active audio? The hand-off to ExoPlayer (image subtitle, fallback)
-     *  is refused when it cannot, so it doesn't fail and bounce back to mpv. Video is the same MediaCodec
-     *  under both, so only audio gates it — see [ExoAudioGate.verdict]. Unknown codec → try. */
+    /**
+     * ExoPlayer can play this VOD's active audio? The hand-off to ExoPlayer (image subtitle, fallback)
+     * is refused when it cannot, so it doesn't fail and bounce back to mpv. Video is the same MediaCodec
+     * under both, so only audio gates it — see [ExoAudioGate.verdict]. Unknown codec → try.
+     *
+     * The bundled FFmpeg audio decoder counts even when its setting is off ([FfmpegAudio.supportsForced]):
+     * on these paths ExoPlayer is the only way to show the film or its subtitle, so decoding its sound
+     * there beats refusing the hand-off outright. [audioNeedsForcedFfmpeg] then switches that decoder on
+     * for the ExoPlayer instance that plays it.
+     */
     private fun audioCodecSafeForExo(): Boolean {
-        val sel = _audioTrackList.value.firstOrNull { it.selected } ?: _audioTrackList.value.firstOrNull()
-        val codec = sel?.codec?.lowercase() ?: return true
-        // A receiver that takes DTS/TrueHD is a way to play it too — when the settings let it bitstream.
-        val passthrough = multichannelAllowed() && playbackSettings.value?.let {
-            AudioDynamics.passthroughAllowed(it.audioPassthrough, it.nightMode, it.volumeLevelling)
-        } != false
+        val codec = activeAudioCodecForExo() ?: return true
         val verdict = ExoAudioGate.verdict(
             codec,
             deviceDecoder = ::deviceHasAudioDecoder,
-            ffmpeg = FfmpegAudio::supports,
-            passthrough = { passthrough && outputTakesPassthrough(it) },
+            ffmpeg = FfmpegAudio::supportsForced,
+            passthrough = ::passthroughTakes,
         )
         android.util.Log.i(TAG, "Exo codec gate: audio codec='$codec' → $verdict")
         return verdict.safe
+    }
+
+    /** The active audio codec as mpv reported it, or null when no track is known yet. */
+    private fun activeAudioCodecForExo(): String? {
+        val sel = _audioTrackList.value.firstOrNull { it.selected } ?: _audioTrackList.value.firstOrNull()
+        return sel?.codec?.lowercase()
+    }
+
+    /**
+     * Does the active audio need the bundled FFmpeg decoder switched on for this ExoPlayer playback?
+     * Only when the setting is off, the device has no decoder for it and the receiver can't bitstream it
+     * — see [audioCodecSafeForExo].
+     */
+    private fun audioNeedsForcedFfmpeg(): Boolean {
+        if (FfmpegAudio.switchedOn) return false
+        val codec = activeAudioCodecForExo() ?: return false
+        val deviceOnly = ExoAudioGate.verdict(
+            codec,
+            deviceDecoder = ::deviceHasAudioDecoder,
+            ffmpeg = { false },
+            passthrough = ::passthroughTakes,
+        )
+        if (deviceOnly.safe) return false
+        val mime = ExoAudioGate.mimeFor(codec) ?: return false
+        return FfmpegAudio.supportsForced(mime)
+    }
+
+    /** The current output (HDMI/ARC receiver) accepts bitstreamed audio at all? */
+    private fun passthroughTakes(mime: String): Boolean {
+        val passthrough = multichannelAllowed() && playbackSettings.value?.let {
+            AudioDynamics.passthroughAllowed(it.audioPassthrough, it.nightMode, it.volumeLevelling)
+        } != false
+        return passthrough && outputTakesPassthrough(mime)
     }
 
     /** The current audio output (HDMI/ARC receiver) can bitstream [mime] undecoded. */
@@ -2347,6 +2400,7 @@ class OwnTVPlayer(
             // had been switched off while it carried on rendering.
             return
         }
+        exoForceFfmpeg = audioNeedsForcedFfmpeg()
         val pos = _position.value
         pendingImageSub = sub
         _subTrackList.value = _subTrackList.value.map { it.copy(selected = it.mpvId == sub.mpvId) }
@@ -2420,6 +2474,7 @@ class OwnTVPlayer(
         engine.httpHeaders = currentHeaders
         engine.drmConfig = currentDrm
         engine.manifestType = currentManifestType
+        engine.subtitleLanguageHints = subtitleLanguageHints
         val restartGen = loadGeneration
         engine.onAudioFallback = { stereoLatched ->
             if (stereoLatched) toast(toastRenderer.render(PlaybackFailure.Surround))
@@ -2465,6 +2520,7 @@ class OwnTVPlayer(
             // decoder the same way it failed mpv's.
             preferSoftware = item.forceSoftwareThisLoad,
             isArchive = item.archiveThisItem,
+            forceFfmpegAudio = exoForceFfmpeg,
         )
         // Re-apply the carried subtitle's remembered timing on the incoming engine.
         if (extSelect != null) onActiveSubtitleChanged?.invoke("path:${extSelect.path}")
@@ -2535,6 +2591,7 @@ class OwnTVPlayer(
             android.util.Log.w(TAG, "VOD failed on mpv but audio codec unsafe for ExoPlayer — no fallback")
             return transcodeInsteadOfExo(mpvError)
         }
+        exoForceFfmpeg = audioNeedsForcedFfmpeg()
         item.triedExoVodFallback = true
         item.exoVodFallback = true
         mpvFailureBeforeFallback = mpvError
@@ -2674,6 +2731,7 @@ class OwnTVPlayer(
             val selSub = _subTrackList.value.firstOrNull { it.selected }
             item.pendingExoExternalSelect = selSub?.let { s -> sessionExternalSubs.firstOrNull { it.title == s.label } }
             val carrySub = if (item.pendingExoExternalSelect == null) selSub else null
+            exoForceFfmpeg = audioNeedsForcedFfmpeg()
             item.exoPrimaryThisItem = true
             item.exoVodFallback = true
             mpvFailureBeforeFallback = null
@@ -3618,7 +3676,10 @@ class OwnTVPlayer(
             expectingPlayback = true,
             pendingSeekMs = startPositionMs,
         )
-        if (resetRetries) deactivateExo() // a brand-new item always plays on mpv (drops any Exo handoff)
+        if (resetRetries) {
+            deactivateExo() // a brand-new item always plays on mpv (drops any Exo handoff)
+            exoForceFfmpeg = false
+        }
         currentTitle = meta.title
         currentSubtitle = meta.subtitle
         currentYear = meta.year
@@ -3628,6 +3689,7 @@ class OwnTVPlayer(
         currentRewindStartMs = meta.rewindStartMs
         // reactive — refreshes the HUD title / "now watching" card on every load
         _currentMeta.value = titleLogo?.takeIf { it.first == meta.artKey }?.let { meta.copy(titleLogoUrl = it.second) } ?: meta
+        subtitleLanguageHints = meta.subtitleLanguageHints
         // Apple FairPlay: no Android device can decrypt it, and neither engine is worth a try. Stop the
         // previous item and say why, as [abandonLive] does.
         if (currentDrm?.scheme == tv.own.owntv.core.drm.DrmConfig.Scheme.FAIRPLAY) {
@@ -5000,6 +5062,7 @@ class OwnTVPlayer(
         val done = CountDownLatch(1)
         val queued = runCatching {
             mpvExecutor.execute {
+                if (mpv !== m) { done.countDown(); return@execute }
                 runCatching {
                     m.setPropertyString("vo", "null")
                     m.setOptionString("force-window", "no")
@@ -5318,6 +5381,7 @@ class OwnTVPlayer(
         val m = mpv ?: return emptyList()
         val count = m.getPropertyInt("track-list/count") ?: 0
         val out = ArrayList<TrackOption>()
+        val subHints = if (type == "sub") subtitleLanguageHints else emptyList()
         var typeIndex = 0
         for (i in 0 until count) {
             if (m.getPropertyString("track-list/$i/type") != type) continue
@@ -5329,6 +5393,10 @@ class OwnTVPlayer(
             // Image-based subtitle (PGS/VOBSUB/DVB): mpv's direct path can't draw it — on VOD, selecting
             // it hands playback to ExoPlayer. typeIndex lines the pick up with ExoPlayer's track order.
             val image = type == "sub" && codec?.lowercase() in BITMAP_SUB_CODECS
+            // A container without title/lang tags (a BDMV rip's TS): fall back to the disc's own
+            // clip-info language, keyed by stream order among subtitle tracks.
+            val resolvedLang = lang?.takeIf { it.isNotBlank() }
+                ?: subHints.getOrNull(typeIndex)?.takeIf { title.isNullOrBlank() }
             out.add(
                 TrackOption(
                     label = title.orEmpty(),
@@ -5336,7 +5404,7 @@ class OwnTVPlayer(
                     selected = selected,
                     image = image,
                     codec = codec,
-                    lang = lang,
+                    lang = resolvedLang,
                     typeIndex = typeIndex,
                     labelKind = if (type == "sub") TrackLabelKind.SUBTITLE else TrackLabelKind.AUDIO,
                 ),
