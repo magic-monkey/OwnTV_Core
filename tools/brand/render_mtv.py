@@ -1,15 +1,16 @@
 """Renders the MyTV brand mark (chosen concept E: M monogram + play badge).
 
-Replaces the OwnTV flip-card artwork in the launcher-facing resources only:
+Replaces the OwnTV flip-card artwork in the launcher-facing and splash resources:
 
     mipmap-<density>/owntv_icon_<theme>_foreground.png   adaptive-icon foreground, 108 dp
     drawable-xhdpi/owntv_banner_<theme>.png               TV launcher banner, 320x180
     drawable/owntv_icon_monochrome.xml                    Android 13 themed-icon layer
+    drawable/owntv_splash_<theme>.xml                     Android 12+ splash animation
+    drawable/owntv_splash_static_<theme>.xml              still splash icon
+    drawable-<density>/owntv_splash_name_<theme>.png       splash wordmark
 
-The file names are kept (owntv_icon_*, owntv_banner_*) because Manifest.xml, the adaptive-icon XMLs
-and both apps reference them by name; only the artwork inside changes. Everything else the old
-script generated (in-app vectors, splash, dot-matrix pixel theme) is untouched.
-
+The file names are kept (owntv_icon_*, owntv_banner_*, owntv_splash_*) because Manifest.xml,
+the adaptive-icon XMLs and both apps reference them by name; only the artwork inside changes.
 Design space is the same 108-unit adaptive-icon canvas the old mark used, so the safe-zone maths
 carries over. The badge is cut out of the M by an annulus in the *background* colour: that keeps the
 badge legible on every palette without needing a per-theme "badge outline" colour.
@@ -205,6 +206,113 @@ def write(path, text):
         fh.write(HEADER + text)
 
 
+# ---- splash icon ---------------------------------------------------------------------------------
+# A flat theme-coloured disc carrying the same M + play badge as the launcher icon, on the dark
+# window background (in-app BrandMark draws the same disc). The disc is 60 of the 108 canvas, inside
+# the 66-unit Android 12 splash safe zone; the mark is 42 wide so it reads at TV distance without
+# touching the rim. The animated drawable pops the tile and its badge in under half a second.
+SPLASH_DISC_R = 30.0
+SPLASH_SCALE = 0.64
+
+# Ink box centre for the splash transform (same source geometry as mark(); stroke-aware).
+def _ink_center():
+    h = M_STROKE / 2
+    gap_r = BADGE_R + BADGE_GAP
+    xs = [min(x for x, _ in M_POINTS) - h, max(x for x, _ in M_POINTS) + h,
+          BADGE[0] - gap_r, BADGE[0] + gap_r]
+    ys = [min(y for _, y in M_POINTS) - h, max(y for _, y in M_POINTS) + h,
+          BADGE[1] - gap_r, BADGE[1] + gap_r]
+    return (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+
+
+def _splash_geom():
+    cx, cy = _ink_center()
+    s = SPLASH_SCALE
+    tf = lambda p: ((p[0] - cx) * s + 54.0, (p[1] - cy) * s + 54.0)
+    m = [tf(p) for p in M_POINTS]
+    bx, by = tf(BADGE)
+    tri = [tf(p) for p in play_points(*BADGE, PLAY_H)]
+    return m, (bx, by), tri
+
+
+def _circle(cx, cy, r):
+    return f'M{cx - r:.3f},{cy:.3f}a{r:.3f},{r:.3f} 0 1 0 {2 * r:.3f},0a{r:.3f},{r:.3f} 0 1 0 {-2 * r:.3f},0Z'
+
+
+def _splash_body(p, animated):
+    m, (bx, by), tri = _splash_geom()
+    s = SPLASH_SCALE
+    sw = M_STROKE * s
+    r_gap = (BADGE_R + BADGE_GAP) * s
+    r_badge = BADGE_R * s
+    m_path = 'M' + ' L'.join(f'{x:.3f},{y:.3f}' for x, y in m)
+    tri_path = 'M' + ' L'.join(f'{x:.3f},{y:.3f}' for x, y in tri) + ' Z'
+    base = (
+        f'            <path android:name="disc" android:pathData="{_circle(54, 54, SPLASH_DISC_R)}" android:fillColor="{p["bg"]}"/>\n'
+        '            <path android:name="m"\n'
+        f'                android:pathData="{m_path}"\n'
+        f'                android:strokeColor="{p["ink"]}"\n'
+        f'                android:strokeWidth="{sw:.3f}"\n'
+        '                android:strokeLineCap="round" android:strokeLineJoin="round"\n'
+        '                android:fillColor="@android:color/transparent"/>\n'
+        '            <group android:name="badge"\n'
+        f'                android:pivotX="{bx:.3f}" android:pivotY="{by:.3f}"'
+        + (' android:scaleX="0.4" android:scaleY="0.4"' if animated else '') + '>\n'
+        f'                <path android:name="gap" android:pathData="{_circle(bx, by, r_gap)}" android:fillColor="{p["bg"]}"/>\n'
+        f'                <path android:name="play" android:pathData="{_circle(bx, by, r_badge)}" android:fillColor="{p["acc"]}"/>\n'
+        f'                <path android:name="tri" android:pathData="{tri_path}" android:fillColor="{p["tri"]}"/>\n'
+        '            </group>\n'
+    )
+    if not animated:
+        return (
+            '<vector xmlns:android="http://schemas.android.com/apk/res/android"\n'
+            '    android:width="108dp" android:height="108dp"\n'
+            '    android:viewportWidth="108" android:viewportHeight="108">\n'
+            f'{base}'
+            '</vector>\n'
+        )
+    inner = ('<group android:name="ob"\n'
+             '        android:pivotX="54" android:pivotY="54"\n'
+             '        android:scaleX="0.86" android:scaleY="0.86">\n'
+             f'{base}'
+             '        </group>\n')
+    return (
+        '<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"\n'
+        '    xmlns:aapt="http://schemas.android.com/aapt">\n'
+        '    <aapt:attr name="android:drawable">\n'
+        '    <vector android:width="108dp" android:height="108dp"\n'
+        '        android:viewportWidth="108" android:viewportHeight="108">\n'
+        f'        {inner}'
+        '    </vector>\n'
+        '    </aapt:attr>\n'
+        '    <target android:name="ob">\n'
+        '        <aapt:attr name="android:animation">\n'
+        '            <set>\n'
+        '                <objectAnimator android:propertyName="scaleX" android:valueFrom="0.86" android:valueTo="1.03" android:valueType="floatType" android:duration="200" android:interpolator="@android:interpolator/decelerate_quad"/>\n'
+        '                <objectAnimator android:propertyName="scaleY" android:valueFrom="0.86" android:valueTo="1.03" android:valueType="floatType" android:duration="200" android:interpolator="@android:interpolator/decelerate_quad"/>\n'
+        '                <objectAnimator android:propertyName="scaleX" android:valueFrom="1.03" android:valueTo="1" android:valueType="floatType" android:duration="100" android:startOffset="200"/>\n'
+        '                <objectAnimator android:propertyName="scaleY" android:valueFrom="1.03" android:valueTo="1" android:valueType="floatType" android:duration="100" android:startOffset="200"/>\n'
+        '            </set>\n'
+        '        </aapt:attr>\n'
+        '    </target>\n'
+        '    <target android:name="badge">\n'
+        '        <aapt:attr name="android:animation">\n'
+        '            <set>\n'
+        '                <objectAnimator android:propertyName="scaleX" android:valueFrom="0.4" android:valueTo="1.08" android:valueType="floatType" android:duration="220" android:startOffset="120" android:interpolator="@android:interpolator/decelerate_quad"/>\n'
+        '                <objectAnimator android:propertyName="scaleY" android:valueFrom="0.4" android:valueTo="1.08" android:valueType="floatType" android:duration="220" android:startOffset="120" android:interpolator="@android:interpolator/decelerate_quad"/>\n'
+        '                <objectAnimator android:propertyName="scaleX" android:valueFrom="1.08" android:valueTo="1" android:valueType="floatType" android:duration="100" android:startOffset="340"/>\n'
+        '                <objectAnimator android:propertyName="scaleY" android:valueFrom="1.08" android:valueTo="1" android:valueType="floatType" android:duration="100" android:startOffset="340"/>\n'
+        '            </set>\n'
+        '        </aapt:attr>\n'
+        '    </target>\n'
+        '</animated-vector>\n'
+    )
+
+
+def splash_vector(p, animated):
+    return _splash_body(p, animated)
+
+
 def splash_name(acc, w, h, font_path):
     """Android 12+ splash branding image: "MyTV" alone, "My" white and "TV" in the theme accent.
 
@@ -255,6 +363,10 @@ def main():
             mark(p, round(CANVAS * k)).save(os.path.join(d, f'owntv_icon_{key}_foreground.png'))
         banner(p, 320, 180, a.font).convert('RGB').save(
             os.path.join(res, 'drawable-xhdpi', f'owntv_banner_{key}.png'))
+        write(os.path.join(res, 'drawable', f'owntv_splash_static_{key}.xml'),
+              splash_vector(p, animated=False))
+        write(os.path.join(res, 'drawable', f'owntv_splash_{key}.xml'),
+              splash_vector(p, animated=True))
         print('theme', key, 'ok')
 
     # Splash branding image: the accent is the wordmark's, not the badge's (eggshell's TV is the pale
