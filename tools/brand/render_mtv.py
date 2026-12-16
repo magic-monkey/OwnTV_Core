@@ -207,11 +207,13 @@ def write(path, text):
 
 
 # ---- splash icon ---------------------------------------------------------------------------------
-# A flat theme-coloured disc carrying the same M + play badge as the launcher icon, on the dark
-# window background (in-app BrandMark draws the same disc). The disc is 60 of the 108 canvas, inside
-# the 66-unit Android 12 splash safe zone; the mark is 42 wide so it reads at TV distance without
+# A flat theme-coloured rounded-square tile carrying the same M + play badge as the launcher icon,
+# on the dark window background: the tile outline matches the launcher's rounded-square adaptive
+# icon instead of a circle. The tile is 56 of the 108 canvas with 15-unit corners, inside the
+# 66-unit Android 12 splash safe zone; the mark is 42 wide so it reads at TV distance without
 # touching the rim. The animated drawable pops the tile and its badge in under half a second.
-SPLASH_DISC_R = 30.0
+SPLASH_TILE_HALF = 28.0
+SPLASH_TILE_RADIUS = 15.0
 SPLASH_SCALE = 0.64
 
 # Ink box centre for the splash transform (same source geometry as mark(); stroke-aware).
@@ -239,6 +241,17 @@ def _circle(cx, cy, r):
     return f'M{cx - r:.3f},{cy:.3f}a{r:.3f},{r:.3f} 0 1 0 {2 * r:.3f},0a{r:.3f},{r:.3f} 0 1 0 {-2 * r:.3f},0Z'
 
 
+def _round_rect(cx, cy, half, r):
+    x0, y0, x1, y1 = cx - half, cy - half, cx + half, cy + half
+    return (
+        f'M{x0 + r:.3f},{y0:.3f}H{x1 - r:.3f}'
+        f'A{r:.3f},{r:.3f} 0 0 1 {x1:.3f},{y0 + r:.3f}'
+        f'V{y1 - r:.3f}A{r:.3f},{r:.3f} 0 0 1 {x1 - r:.3f},{y1:.3f}'
+        f'H{x0 + r:.3f}A{r:.3f},{r:.3f} 0 0 1 {x0:.3f},{y1 - r:.3f}'
+        f'V{y0 + r:.3f}A{r:.3f},{r:.3f} 0 0 1 {x0 + r:.3f},{y0:.3f}Z'
+    )
+
+
 def _splash_body(p, animated):
     m, (bx, by), tri = _splash_geom()
     s = SPLASH_SCALE
@@ -248,7 +261,7 @@ def _splash_body(p, animated):
     m_path = 'M' + ' L'.join(f'{x:.3f},{y:.3f}' for x, y in m)
     tri_path = 'M' + ' L'.join(f'{x:.3f},{y:.3f}' for x, y in tri) + ' Z'
     base = (
-        f'            <path android:name="disc" android:pathData="{_circle(54, 54, SPLASH_DISC_R)}" android:fillColor="{p["bg"]}"/>\n'
+        f'            <path android:name="tile" android:pathData="{_round_rect(54, 54, SPLASH_TILE_HALF, SPLASH_TILE_RADIUS)}" android:fillColor="{p["bg"]}"/>\n'
         '            <path android:name="m"\n'
         f'                android:pathData="{m_path}"\n'
         f'                android:strokeColor="{p["ink"]}"\n'

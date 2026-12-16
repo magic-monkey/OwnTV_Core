@@ -8,7 +8,7 @@
         <group android:name="ob"
         android:pivotX="54" android:pivotY="54"
         android:scaleX="0.86" android:scaleY="0.86">
-            <path android:name="disc" android:pathData="M24.000,54.000a30.000,30.000 0 1 0 60.000,0a30.000,30.000 0 1 0 -60.000,0Z" android:fillColor="#242930"/>
+            <path android:name="tile" android:pathData="M41.000,26.000H67.000A15.000,15.000 0 0 1 82.000,41.000V67.000A15.000,15.000 0 0 1 67.000,82.000H41.000A15.000,15.000 0 0 1 26.000,67.000V41.000A15.000,15.000 0 0 1 41.000,26.000Z" android:fillColor="#242930"/>
             <path android:name="m"
                 android:pathData="M36.704,66.784 L36.704,38.624 L52.064,55.264 L67.424,38.624 L67.424,66.784"
                 android:strokeColor="#DEE4E1"
