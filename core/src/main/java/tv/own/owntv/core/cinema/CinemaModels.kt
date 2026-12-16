@@ -84,12 +84,31 @@ data class CinemaArt(
     val detailsAttemptedAt: Long = 0L,
     /** Layout of the detail record; records written by an older build enrich again. */
     val detailsVersion: Int = 0,
+    /** TMDB collection this film belongs to; films with the same id share one collection card on the wall. */
+    val collectionId: Int? = null,
+    /** Localized collection name, used as the title of its wall card. */
+    val collectionName: String? = null,
+    val collectionOverview: String? = null,
+    /** Local copies of the collection's own poster and backdrop. */
+    val collectionPosterPath: String? = null,
+    val collectionBackdropPath: String? = null,
+    /** A show's season summaries with their local posters, for the season wall of a show. */
+    val seasons: List<CinemaSeasonArt> = emptyList(),
 ) {
     val hasPoster: Boolean get() = !posterPath.isNullOrBlank()
 
     /** What the wall draws: the user's own name first, then the source's. */
     val displayTitle: String? get() = customTitle?.takeIf { it.isNotBlank() } ?: title?.takeIf { it.isNotBlank() }
 }
+
+/** One season of a show as TMDB describes it, with its poster copied onto this device. */
+data class CinemaSeasonArt(
+    val seasonNumber: Int,
+    val name: String? = null,
+    val posterPath: String? = null,
+    val episodeCount: Int? = null,
+    val year: Int? = null,
+)
 
 /**
  * One card's "match another title" list: the TMDB hits the card's own names and year could mean,

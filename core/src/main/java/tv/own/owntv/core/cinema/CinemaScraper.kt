@@ -243,6 +243,36 @@ class CinemaScraper(
         val posterLarge = details.posterPath
             ?.let { MetadataImages.poster(it, POSTER_LARGE_SIZE) }
             ?.let { save(it) }
+        // A film's collection and a show's seasons come from the same details response. Their
+        // artwork is copied locally like every other poster, so the collection/seasons wall never
+        // depends on a CDN either; the same URL is only downloaded once.
+        val collection = details.collection
+        val collectionPoster = collection?.posterPath
+            ?.let { MetadataImages.poster(it, "w500") }
+            ?.let { save(it) }
+        val collectionBackdrop = collection?.backdropPath
+            ?.let { MetadataImages.backdrop(it, "w1280") }
+            ?.let { save(it) }
+        // Only seasons this show actually has locally need their posters copied: ask for all
+        // when nothing could be read from the folders, otherwise skip seasons not on the server.
+        val localSeasons = if (card.kind == CinemaKind.SERIES) {
+            CinemaSeasons.seasons(card, null).mapNotNull { it.seasonNumber }.toSet()
+        } else {
+            emptySet()
+        }
+        val seasons = details.seasons
+            .filter { localSeasons.isEmpty() || it.seasonNumber in localSeasons }
+            .map { season ->
+                CinemaSeasonArt(
+                    seasonNumber = season.seasonNumber,
+                    name = season.name,
+                    posterPath = season.posterPath
+                        ?.let { MetadataImages.poster(it, "w500") }
+                        ?.let { save(it) },
+                    episodeCount = season.episodeCount,
+                    year = season.year,
+                )
+            }
         return art.copy(
             title = details.title.takeIf { it.isNotBlank() && it != "?" } ?: art.title,
             year = details.year ?: art.year,
@@ -255,6 +285,12 @@ class CinemaScraper(
             cast = details.cast,
             tmdbId = id,
             detailsVersion = DETAILS_VERSION,
+            collectionId = collection?.id,
+            collectionName = collection?.name,
+            collectionOverview = collection?.overview,
+            collectionPosterPath = collectionPoster,
+            collectionBackdropPath = collectionBackdrop,
+            seasons = seasons,
         )
     }
 
@@ -340,8 +376,8 @@ class CinemaScraper(
         /** Original size: the title page fills a 1080p/4K screen with these, so w1280 was still soft. */
         const val BACKDROP_SIZE = "original"
         const val POSTER_LARGE_SIZE = "original"
-        /** Bump when the detail record gains fields older builds did not fetch (2: large artwork). */
-        const val DETAILS_VERSION = 2
+        /** Bump when the detail record gains fields older builds did not fetch (3: collection + season artwork). */
+        const val DETAILS_VERSION = 3
 
         val WHITESPACE = Regex("""\s+""")
 

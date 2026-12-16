@@ -87,4 +87,12 @@
     <string name="cinema_detail_runtime_hm">%1$dh %2$dm</string>
     <!-- Translators: Running time under an hour, in minutes. %1$d is the number of minutes. -->
     <string name="cinema_detail_runtime_m">%1$d min</string>
+    <!-- Translators: How many films a series card on the poster wall holds. %1$d is the number of films. -->
+    <string name="cinema_collection_count">%1$d films</string>
+    <!-- Translators: How many seasons a show holds on its season poster wall. %1$d is the number of seasons. -->
+    <string name="cinema_seasons_count">%1$d seasons</string>
+    <!-- Translators: Name of a season when neither TMDB nor the folder gave a name. %1$d is the season number. -->
+    <string name="cinema_season_number">Season %1$d</string>
+    <!-- Translators: How many episodes a season holds on its poster. %1$d is the number of episodes. -->
+    <string name="cinema_season_episodes">%1$d episodes</string>
 </resources>

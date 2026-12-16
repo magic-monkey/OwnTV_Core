@@ -48,4 +48,8 @@
     <string name="cinema_detail_rating">★ %1$s</string>
     <string name="cinema_detail_runtime_hm">%1$d 小时 %2$d 分钟</string>
     <string name="cinema_detail_runtime_m">%1$d 分钟</string>
+    <string name="cinema_collection_count">%1$d 部</string>
+    <string name="cinema_seasons_count">%1$d 季</string>
+    <string name="cinema_season_number">第 %1$d 季</string>
+    <string name="cinema_season_episodes">%1$d 集</string>
 </resources>

@@ -279,6 +279,38 @@ class TmdbProvider(
             runtime = o.optJSONArray("episode_run_time")?.let { arr ->
                 (0 until arr.length()).firstNotNullOfOrNull { i -> arr.optInt(i, 0).takeIf { it > 0 } }
             },
+            seasons = parseSeasons(o),
+        )
+    }
+
+    /** Every season TMDB lists for a show (`seasons` array); malformed entries are skipped. */
+    private fun parseSeasons(o: JSONObject): List<MetadataSeason> {
+        val arr = o.optJSONArray("seasons") ?: return emptyList()
+        return (0 until arr.length()).mapNotNull { i ->
+            val s = arr.optJSONObject(i) ?: return@mapNotNull null
+            val n = s.optInt("season_number", -1)
+            if (n < 0) return@mapNotNull null
+            MetadataSeason(
+                seasonNumber = n,
+                name = s.optString("name").takeIf { it.isNotBlank() && it != "null" },
+                posterPath = s.optString("poster_path").takeIf { it.isNotBlank() && it != "null" },
+                episodeCount = s.optInt("episode_count", 0).takeIf { it > 0 },
+                year = s.optString("air_date").take(4).toIntOrNull(),
+            )
+        }
+    }
+
+    /** The film series (`belongs_to_collection`) a movie belongs to, if any. */
+    private fun parseCollection(o: JSONObject): MetadataCollection? {
+        val c = o.optJSONObject("belongs_to_collection") ?: return null
+        val id = c.optInt("id", 0)
+        if (id <= 0) return null
+        return MetadataCollection(
+            id = id,
+            name = c.optString("name").takeIf { it.isNotBlank() && it != "null" },
+            overview = c.optString("overview").takeIf { it.isNotBlank() && it != "null" },
+            posterPath = c.optString("poster_path").takeIf { it.isNotBlank() && it != "null" },
+            backdropPath = c.optString("backdrop_path").takeIf { it.isNotBlank() && it != "null" },
         )
     }
 
@@ -307,6 +339,7 @@ class TmdbProvider(
             logoPath = parseLogoPath(o, preferredLang),
             originalLanguage = o.optString("original_language").takeIf { it.isNotBlank() && it != "null" },
             runtime = o.optInt("runtime", 0).takeIf { it > 0 },
+            collection = parseCollection(o),
         )
     }
 

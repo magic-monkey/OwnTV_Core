@@ -187,6 +187,28 @@ data class MovieDetails(
     val originalLanguage: String? = null,
     /** Running time in minutes: a film's `runtime`, or a show's usual `episode_run_time`; null if TMDB has none. */
     val runtime: Int? = null,
+    /** The TMDB collection a film belongs to (`belongs_to_collection`); null for standalone films and shows. */
+    val collection: MetadataCollection? = null,
+    /** A show's season summaries (`seasons`); empty for films and responses that omit them. */
+    val seasons: List<MetadataSeason> = emptyList(),
+)
+
+/** A TMDB collection: the film series a movie belongs to (e.g. the "Transformers" films). */
+data class MetadataCollection(
+    val id: Int,
+    val name: String?,
+    val overview: String?,
+    val posterPath: String?,
+    val backdropPath: String?,
+)
+
+/** One entry of a show's `seasons` list: number, localized name, season poster and episode count. */
+data class MetadataSeason(
+    val seasonNumber: Int,
+    val name: String?,
+    val posterPath: String?,
+    val episodeCount: Int?,
+    val year: Int?,
 )
 
 /** Per-episode TMDB details (`/tv/{id}/season/{n}/episode/{m}`). Its own still, plot, air date, rating. */

@@ -302,6 +302,12 @@ class CinemaRepository(
                     detailsAt = carried?.detailsAt ?: 0L,
                     detailsAttemptedAt = carried?.detailsAttemptedAt ?: 0L,
                     detailsVersion = carried?.detailsVersion ?: 0,
+                    collectionId = carried?.collectionId,
+                    collectionName = carried?.collectionName,
+                    collectionOverview = carried?.collectionOverview,
+                    collectionPosterPath = carried?.collectionPosterPath,
+                    collectionBackdropPath = carried?.collectionBackdropPath,
+                    seasons = carried?.seasons.orEmpty(),
                 ),
             )
             return

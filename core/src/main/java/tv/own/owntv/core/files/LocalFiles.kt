@@ -73,9 +73,7 @@ class FileListing internal constructor(private val entries: List<LocalFile>) {
 
 /** Lists either a filesystem folder or a document folder inside a previously granted tree. */
 object LocalFiles {
-    private val video = setOf("3gp", "avi", "flv", "m2ts", "m4v", "mkv", "mov", "mp4", "mpeg", "mpg", "mts", "ogv", "ts", "vob", "webm", "wmv")
     private val audio = setOf("aac", "ac3", "aiff", "alac", "amr", "ape", "dts", "eac3", "flac", "m4a", "mka", "mp2", "mp3", "oga", "ogg", "opus", "wav", "wma", "wv")
-    private val subtitles = setOf("srt", "ass", "ssa", "sub", "vtt")
 
     suspend fun list(folder: File): FileListing = withContext(Dispatchers.IO) {
         val children = folder.listFiles() ?: throw IOException()
@@ -132,9 +130,9 @@ object LocalFiles {
         if (name.startsWith('.') || name.isBlank()) return null
         if (directory) return LocalFileKind.FOLDER
         return when (name.substringAfterLast('.', "").lowercase()) {
-            in video -> LocalFileKind.VIDEO
+            in MediaFormats.VIDEO -> LocalFileKind.VIDEO
             in audio -> LocalFileKind.AUDIO
-            in subtitles -> LocalFileKind.SUBTITLE
+            in MediaFormats.SUBTITLE -> LocalFileKind.SUBTITLE
             "lrc" -> LocalFileKind.AUDIO_SIDECAR
             "jpg" -> if (name.equals("cover.jpg", true) || name.equals("folder.jpg", true)) LocalFileKind.AUDIO_SIDECAR else null
             else -> null

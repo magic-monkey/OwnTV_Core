@@ -404,7 +404,9 @@ val dataModule = module {
     single { tv.own.owntv.core.files.RemoteFiles(get(), get()) }
     // 影视 (Cinema): the saved WebDAV servers read into poster-wall cards, plus the poster scraper and
     // its cache. downloadServer + profiles — a sidecar picture is read with that server's own sign-in.
-    single { tv.own.owntv.core.cinema.CinemaLibrary(get()) }
+    single {
+        tv.own.owntv.core.cinema.CinemaLibrary(get<tv.own.owntv.core.download.DownloadServer>())
+    }
     single {
         tv.own.owntv.core.cinema.CinemaScraper(
             get(), get(), java.io.File(androidContext().filesDir, "cinema_posters"),

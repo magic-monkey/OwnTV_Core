@@ -174,11 +174,33 @@ class CinemaStore(private val file: File) {
                         detailsAt = entry.optLong("d"),
                         detailsAttemptedAt = entry.optLong("da"),
                         detailsVersion = entry.optInt("dv", 0),
+                        collectionId = entry.optInt("cid", 0).takeIf { it > 0 },
+                        collectionName = entry.optString("cn").takeIf { it.isNotBlank() && it != "null" },
+                        collectionOverview = entry.optString("co").takeIf { it.isNotBlank() && it != "null" },
+                        collectionPosterPath = entry.optString("cpp").takeIf { it.isNotBlank() && it != "null" },
+                        collectionBackdropPath = entry.optString("cbp").takeIf { it.isNotBlank() && it != "null" },
+                        seasons = parseSeasons(entry.optJSONArray("ss")),
                     )
                 }
             }
         }
         return map.also { loaded = it }
+    }
+
+    private fun parseSeasons(arr: JSONArray?): List<CinemaSeasonArt> {
+        if (arr == null) return emptyList()
+        return (0 until arr.length()).mapNotNull { idx ->
+            val o = arr.optJSONObject(idx) ?: return@mapNotNull null
+            val number = o.optInt("n", -1)
+            if (number < 0) return@mapNotNull null
+            CinemaSeasonArt(
+                seasonNumber = number,
+                name = o.optString("nm").takeIf { it.isNotBlank() && it != "null" },
+                posterPath = o.optString("p").takeIf { it.isNotBlank() && it != "null" },
+                episodeCount = o.optInt("e", 0).takeIf { it > 0 },
+                year = o.optInt("y", 0).takeIf { it > 0 },
+            )
+        }
     }
 
     private fun persist(map: Map<String, CinemaArt>) {
@@ -202,6 +224,22 @@ class CinemaStore(private val file: File) {
                 if (art.detailsAt > 0L) put("d", art.detailsAt)
                 if (art.detailsAttemptedAt > 0L) put("da", art.detailsAttemptedAt)
                 if (art.detailsVersion > 0) put("dv", art.detailsVersion)
+                art.collectionId?.let { put("cid", it) }
+                art.collectionName?.let { put("cn", it) }
+                art.collectionOverview?.let { put("co", it) }
+                art.collectionPosterPath?.let { put("cpp", it) }
+                art.collectionBackdropPath?.let { put("cbp", it) }
+                if (art.seasons.isNotEmpty()) put("ss", JSONArray().apply {
+                    art.seasons.forEach { season ->
+                        put(JSONObject().apply {
+                            put("n", season.seasonNumber)
+                            season.name?.let { put("nm", it) }
+                            season.posterPath?.let { put("p", it) }
+                            season.episodeCount?.let { put("e", it) }
+                            season.year?.let { put("y", it) }
+                        })
+                    }
+                })
                 put("a", art.attemptedAt)
             })
         }
