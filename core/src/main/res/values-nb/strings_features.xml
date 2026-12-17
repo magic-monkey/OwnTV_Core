@@ -131,8 +131,8 @@
     <string name="update_not_enough_space">Ikke nok ledig lagring til oppdateringen. Frigjør omtrent <xliff:g id="size">%1$s</xliff:g>, og prøv igjen.</string>
     <string name="update_damaged_download">Oppdateringen ble ikke lastet ned fullstendig. Sjekk tilkoblingen, og prøv igjen.</string>
     <string name="update_install_rejected">Systemets installasjonsprogram avviste oppdateringen: <xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g> er klar (du har v<xliff:g id="current">%2$s</xliff:g>).</string>
-    <string name="recovery_title">MyTV kunne ikke åpne databasen sin</string>
+    <string name="update_ready">MaorTV v<xliff:g id="available">%1$s</xliff:g> er klar (du har v<xliff:g id="current">%2$s</xliff:g>).</string>
+    <string name="recovery_title">MaorTV kunne ikke åpne databasen sin</string>
     <string name="recovery_data_safe_full">Profilene, spillelistene, favorittene og historikken din er IKKE slettet – dette er en mislykket databaseoppgradering, og dataene finnes fortsatt på denne enheten.\n\nRapporter dette, slik at feilen kan rettes, og ta med meldingen nedenfor.</string>
     <string name="recovery_retry">Prøv igjen</string>
     <string name="recovery_backup_hint">Hvis du har en sikkerhetskopifil, kan du tilbakestille appen og gjenopprette den etterpå. Tilbakestilling sletter alt som er lagret på denne enheten.</string>
@@ -190,7 +190,7 @@
     <string name="home_trending_unavailable">Denne versjonen er ikke lenger tilgjengelig</string>
     <string name="recording_notification_title">Tar opp</string>
     <string name="auto_start_notification_channel">Start automatisk ved oppvåkning</string>
-    <string name="auto_start_notification_text">MyTV åpnes når TV-en våkner</string>
+    <string name="auto_start_notification_text">MaorTV åpnes når TV-en våkner</string>
     <string name="recording_failed_no_space">Stoppet: ingen plass igjen</string>
     <string name="recording_failed_no_connection">Ingen ledig tilkobling fra leverandøren</string>
     <string name="recording_failed_clash">Et annet opptak brukte tilkoblingen</string>
@@ -231,13 +231,13 @@
     <string name="settings_recording_pre_roll_description">Begynn så lenge før det oppgitte starttidspunktet, slik at en guide som går litt foran likevel får med begynnelsen.</string>
     <string name="settings_recording_post_roll">Fortsett etter slutten</string>
     <string name="settings_recording_post_roll_description">Fortsett så lenge etter det oppgitte sluttidspunktet, slik at et program som drar ut ikke blir kuttet.</string>
-    <string name="settings_recording_timers_inexact">Denne enheten lar ikke MyTV sette nøyaktige alarmer, så et opptak kan starte noen minutter for sent. Opptak starter tidligere for å veie opp for det.</string>
+    <string name="settings_recording_timers_inexact">Denne enheten lar ikke MaorTV sette nøyaktige alarmer, så et opptak kan starte noen minutter for sent. Opptak starter tidligere for å veie opp for det.</string>
     <plurals name="recording_minutes">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> minutt</item>
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> minutter</item>
     </plurals>
     <string name="recording_failed_encrypted">Denne kanalen er kryptert og kan ikke tas opp</string>
-    <string name="recording_failed_drm">Denne kanalen er DRM-beskyttet, så den kan ses, men ikke tas opp. Beskyttelsen kommer fra leverandøren din, ikke fra MyTV.</string>
+    <string name="recording_failed_drm">Denne kanalen er DRM-beskyttet, så den kan ses, men ikke tas opp. Beskyttelsen kommer fra leverandøren din, ikke fra MaorTV.</string>
     <string name="recording_failed_metered">Ikke tatt opp på mobildata</string>
     <string name="recording_card_empty_title">Ingenting tatt opp ennå</string>
     <string name="recording_card_body">Velg et program i TV-guiden og velg Ta opp, eller hold inne en kanal og planlegg et tidspunkt. Det havner her, også mens du ser på noe annet.</string>
@@ -497,7 +497,7 @@
     <string name="sports_live_refresh_description">Bare mens en sportsskjerm eller et resultat vises</string>
     <string name="sports_about">Om sportsdata</string>
     <string name="sports_about_summary">Resultater: ESPN · kanaler: spillelisten og guiden din</string>
-    <string name="sports_alerts_when_closed">Varsler når MyTV er lukket</string>
+    <string name="sports_alerts_when_closed">Varsler når MaorTV er lukket</string>
     <string name="sports_alerts_when_closed_description">Ber om varslingstillatelse én gang</string>
     <string name="sports_alert_me_about">Varsle meg om</string>
     <string name="sports_kind_goals">Mål og wickets</string>
@@ -508,7 +508,7 @@
     <string name="sports_live_card">Direkte resultatkort</string>
     <string name="sports_live_card_offer">Tilby et direkte resultatkort</string>
     <string name="sports_live_card_description">Oppdateres hvert 30. sek. til slutt; du starter det fra en kamp</string>
-    <string name="sports_alerts_footnote">Når MyTV er lukket, kommer varsler vanligvis innen ett minutt. Har telefonen ligget stille med skjermen av lenge, kan Android holde dem tilbake i opptil rundt 15 minutter. Det direkte resultatkortet holdes ikke tilbake.</string>
+    <string name="sports_alerts_footnote">Når MaorTV er lukket, kommer varsler vanligvis innen ett minutt. Har telefonen ligget stille med skjermen av lenge, kan Android holde dem tilbake i opptil rundt 15 minutter. Det direkte resultatkortet holdes ikke tilbake.</string>
     <string name="sports_search_teams">Søk etter lag, spillere, ligaer</string>
     <string name="sports_suggested">Forslag basert på det du ser</string>
     <plurals name="sports_watched_matches">
@@ -517,7 +517,7 @@
     </plurals>
     <string name="sports_league_label">Liga</string>
     <string name="sports_no_playlist_title">Legg til en spilleliste for å se kamper</string>
-    <string name="sports_no_playlist_body">Resultater, tabeller og varsler virker uten. Med en spilleliste finner MyTV alle kanaler som viser kampen.</string>
+    <string name="sports_no_playlist_body">Resultater, tabeller og varsler virker uten. Med en spilleliste finner MaorTV alle kanaler som viser kampen.</string>
     <string name="sports_add_playlist">Legg til spilleliste</string>
     <string name="sports_home_row">Direkte sport</string>
     <string name="sports_home_row_description">Fulgte kamper, mens én er direkte eller snart starter</string>
@@ -527,7 +527,7 @@
     <string name="sports_sport_buttons">Sportsknapper</string>
     <string name="sports_sport_buttons_mine">Mine sporter</string>
     <string name="sports_sport_buttons_all">Alle sporter</string>
-    <string name="sports_sport_buttons_description">Mine sporter: bare det du har valgt. Alle sporter: alle ligaer MyTV kjenner, og det tar lengre tid å laste inn.</string>
+    <string name="sports_sport_buttons_description">Mine sporter: bare det du har valgt. Alle sporter: alle ligaer MaorTV kjenner, og det tar lengre tid å laste inn.</string>
     <string name="sports_auto_rebuild">Automatisk gjenoppbygging</string>
     <string name="sports_auto_rebuild_description">Hvor ofte resultater, kampdetaljer og tabeller hentes på nytt av seg selv</string>
     <plurals name="sports_auto_rebuild_hours">

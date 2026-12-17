@@ -126,8 +126,8 @@
     <string name="update_not_enough_space">存储空间不足，无法更新。请释放约 <xliff:g id="size">%1$s</xliff:g> 后重试。</string>
     <string name="update_damaged_download">更新未完整下载。请检查网络连接后重试。</string>
     <string name="update_install_rejected">系统安装程序拒绝了此更新：<xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g> 已准备就绪（当前版本为 v<xliff:g id="current">%2$s</xliff:g>）。</string>
-    <string name="recovery_title">MyTV 无法打开其数据库</string>
+    <string name="update_ready">MaorTV v<xliff:g id="available">%1$s</xliff:g> 已准备就绪（当前版本为 v<xliff:g id="current">%2$s</xliff:g>）。</string>
+    <string name="recovery_title">MaorTV 无法打开其数据库</string>
     <string name="recovery_data_safe_full">您的用户档案、播放列表、收藏夹和观看记录并未被删除——这是数据库升级失败，数据仍保存在此设备上。\n\n请报告此问题，以便修复，并附上下方的消息。</string>
     <string name="recovery_retry">重试</string>
     <string name="recovery_backup_hint">如果您有备份文件，可以重置应用，然后再从备份恢复。重置会删除存储在此设备上的所有内容。</string>
@@ -181,7 +181,7 @@
     <string name="home_trending_unavailable">此版本已不可用</string>
     <string name="recording_notification_title">正在录制</string>
     <string name="auto_start_notification_channel">唤醒时自动启动</string>
-    <string name="auto_start_notification_text">电视唤醒时将打开 MyTV</string>
+    <string name="auto_start_notification_text">电视唤醒时将打开 MaorTV</string>
     <string name="recording_failed_no_space">已停止：存储空间不足</string>
     <string name="recording_failed_no_connection">运营商没有空闲连接</string>
     <string name="recording_failed_clash">另一项录制正在占用连接</string>
@@ -222,12 +222,12 @@
     <string name="settings_recording_pre_roll_description">在指定开始时间之前这么久开始，这样即使指南略微提前也不会错过开头。</string>
     <string name="settings_recording_post_roll">结束后继续</string>
     <string name="settings_recording_post_roll_description">在指定结束时间之后继续这么久，这样超时的节目不会被截断。</string>
-    <string name="settings_recording_timers_inexact">本设备不允许 MyTV 设置精确闹钟，因此录制可能会晚几分钟开始。录制会提前启动以作弥补。</string>
+    <string name="settings_recording_timers_inexact">本设备不允许 MaorTV 设置精确闹钟，因此录制可能会晚几分钟开始。录制会提前启动以作弥补。</string>
     <plurals name="recording_minutes">
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 分钟</item>
     </plurals>
     <string name="recording_failed_encrypted">该频道已加密，无法录制</string>
-    <string name="recording_failed_drm">此频道受 DRM 保护，可以观看但无法录制。该保护来自您的服务商，而非 MyTV。</string>
+    <string name="recording_failed_drm">此频道受 DRM 保护，可以观看但无法录制。该保护来自您的服务商，而非 MaorTV。</string>
     <string name="recording_failed_metered">未通过移动数据录制</string>
     <string name="recording_card_empty_title">还没有录制内容</string>
     <string name="recording_card_body">在电视指南中选择节目并选择录制，或长按频道并预约时间。即使你在看其他内容，录制也会出现在这里。</string>
@@ -477,7 +477,7 @@
     <string name="sports_live_refresh_description">仅在显示体育页面或比分时</string>
     <string name="sports_about">关于体育数据</string>
     <string name="sports_about_summary">比分：ESPN · 频道：你的播放列表和节目单</string>
-    <string name="sports_alerts_when_closed">MyTV 关闭时也提醒</string>
+    <string name="sports_alerts_when_closed">MaorTV 关闭时也提醒</string>
     <string name="sports_alerts_when_closed_description">只会请求一次通知权限</string>
     <string name="sports_alert_me_about">提醒我</string>
     <string name="sports_kind_goals">进球和出局</string>
@@ -488,7 +488,7 @@
     <string name="sports_live_card">实时比分卡片</string>
     <string name="sports_live_card_offer">提供实时比分卡片</string>
     <string name="sports_live_card_description">每 30 秒更新至终场；从比赛页开启</string>
-    <string name="sports_alerts_footnote">MyTV 关闭时，提醒通常在一分钟内送达。如果手机长时间静置且屏幕关闭，Android 可能会延迟最多约 15 分钟。实时比分卡片不受影响。</string>
+    <string name="sports_alerts_footnote">MaorTV 关闭时，提醒通常在一分钟内送达。如果手机长时间静置且屏幕关闭，Android 可能会延迟最多约 15 分钟。实时比分卡片不受影响。</string>
     <string name="sports_search_teams">搜索球队、球员、联赛</string>
     <string name="sports_suggested">根据你的观看推荐</string>
     <plurals name="sports_watched_matches">
@@ -496,7 +496,7 @@
     </plurals>
     <string name="sports_league_label">联赛</string>
     <string name="sports_no_playlist_title">添加播放列表即可观看比赛</string>
-    <string name="sports_no_playlist_body">没有播放列表也能查看比分、积分榜和提醒。添加后，MyTV 会找出播出这场比赛的所有频道。</string>
+    <string name="sports_no_playlist_body">没有播放列表也能查看比分、积分榜和提醒。添加后，MaorTV 会找出播出这场比赛的所有频道。</string>
     <string name="sports_add_playlist">添加播放列表</string>
     <string name="sports_home_row">体育直播</string>
     <string name="sports_home_row_description">关注的比赛，在有比赛直播或即将开始时显示</string>
@@ -506,7 +506,7 @@
     <string name="sports_sport_buttons">运动按钮</string>
     <string name="sports_sport_buttons_mine">我的运动</string>
     <string name="sports_sport_buttons_all">全部运动</string>
-    <string name="sports_sport_buttons_description">我的运动：仅你选择的内容。全部运动：MyTV 已知的所有联赛，加载时间更长。</string>
+    <string name="sports_sport_buttons_description">我的运动：仅你选择的内容。全部运动：MaorTV 已知的所有联赛，加载时间更长。</string>
     <string name="sports_auto_rebuild">自动重建</string>
     <string name="sports_auto_rebuild_description">比分、比赛详情和积分榜自动重新获取的频率</string>
     <plurals name="sports_auto_rebuild_hours">

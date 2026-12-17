@@ -1,4 +1,4 @@
-"""Renders the MyTV brand mark (chosen concept E: M monogram + play badge).
+"""Renders the MaorTV brand mark (chosen concept E: M monogram + play badge).
 
 Replaces the OwnTV flip-card artwork in the launcher-facing and splash resources:
 
@@ -140,7 +140,7 @@ def mark(p, px, badge=True, bg_for_gap=None):
 
 
 def banner(p, w, h, font_path):
-    """320x180 TV banner: the mark, then the MyTV wordmark ("My" ink, "TV" accent)."""
+    """320x180 TV banner: the mark, then the MaorTV wordmark ("My" ink, "TV" accent)."""
     s = w / 320
     img = Image.new('RGBA', (w, h), rgb(p['bg']))
     mk = mark(p, 108 * 4).resize((round(96 * s), round(96 * s)), Image.LANCZOS)
@@ -324,7 +324,7 @@ def splash_vector(p, animated):
 
 
 def splash_name(acc, w, h, font_path):
-    """Android 12+ splash branding image: "MyTV" alone, "My" white and "TV" in the theme accent.
+    """Android 12+ splash branding image: "MaorTV" alone, "My" white and "TV" in the theme accent.
 
     Same artboard as the old wordmark image (200x80 dp, ink 0.325 of the height, centred), so the
     splash layout does not shift.

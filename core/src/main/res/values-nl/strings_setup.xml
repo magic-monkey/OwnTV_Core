@@ -29,15 +29,15 @@
     <string name="setup_get_started">Aan de slag</string>
     <string name="setup_display_size_title">Maak het comfortabel leesbaar</string>
     <string name="setup_before_you_start">Voordat je begint</string>
-    <string name="setup_disclaimer">MyTV is uitsluitend een mediaspeler. De app bevat geen zenders, afspeellijsten of content. Je bent zelf verantwoordelijk voor het toevoegen van je eigen legaal toegankelijke Xtream-, M3U-, Stalker- of Jellyfin-bronnen.</string>
+    <string name="setup_disclaimer">MaorTV is uitsluitend een mediaspeler. De app bevat geen zenders, afspeellijsten of content. Je bent zelf verantwoordelijk voor het toevoegen van je eigen legaal toegankelijke Xtream-, M3U-, Stalker- of Jellyfin-bronnen.</string>
     <string name="setup_i_understand">Ik begrijp het</string>
-    <string name="setup_set_up_owntv">MyTV configureren</string>
+    <string name="setup_set_up_owntv">MaorTV configureren</string>
     <string name="setup_setup_choice_description">Begin opnieuw of herstel je profielen, afspeellijsten en favorieten vanuit een back-upbestand of een ander apparaat.</string>
     <string name="setup_new_profile">Nieuw profiel</string>
     <string name="setup_create_profile_add_sources">Maak een profiel en voeg bronnen toe</string>
     <string name="setup_import_profiles_playlists">Profielen en afspeellijsten uit een bestand importeren</string>
     <string name="setup_sync_device">Vanaf een ander apparaat</string>
-    <string name="setup_sync_device_description">Kopieer alles van je andere MyTV-apparaat via wifi</string>
+    <string name="setup_sync_device_description">Kopieer alles van je andere MaorTV-apparaat via wifi</string>
     <string name="setup_add_playlist">Een afspeellijst toevoegen</string>
     <string name="setup_add_playlist_description">Voeg een bron voor dit profiel toe of configureer er later een.</string>
     <string name="setup_existing">Bestaand</string>
@@ -94,7 +94,7 @@
     <string name="setup_edit_source">Bron bewerken</string>
     <string name="setup_edit_from_phone">Bewerken vanaf een ander apparaat</string>
     <string name="setup_edit_source_description">Werk de gegevens van deze bron bij of wijzig de instelling voor automatisch vernieuwen.</string>
-    <string name="setup_byo_source_description">MyTV is een speler — voeg je eigen Xtream-, M3U-, Stalker- of Jellyfin-bron toe.</string>
+    <string name="setup_byo_source_description">MaorTV is een speler — voeg je eigen Xtream-, M3U-, Stalker- of Jellyfin-bron toe.</string>
     <string name="setup_xtream">Xtream</string>
     <string name="setup_m3u">M3U / M3U8</string>
     <string name="setup_stalker_mac">Stalker (MAC)</string>
@@ -153,7 +153,7 @@
     <string name="setup_mag254">MAG254</string>
     <string name="setup_mag270">MAG270</string>
     <string name="setup_mag420">MAG420</string>
-    <string name="companion_pin_page_title">MyTV — PIN invoeren</string>
+    <string name="companion_pin_page_title">MaorTV — PIN invoeren</string>
     <string name="companion_pin_heading">Voer de PIN in</string>
     <string name="companion_pin_description">Typ de 6-cijferige PIN die op je tv wordt weergegeven om door te gaan.</string>
     <string name="companion_pin_placeholder">••••••</string>
@@ -168,18 +168,18 @@
     <string name="companion_open_subtitles_description">Meld je aan bij OpenSubtitles voor je tv. Voeg hieronder alleen je eigen API-gegevens toe als je die hebt.</string>
     <string name="companion_service_config_sent">De verbindingsgegevens staan nu klaar op je tv. Controleer en bewaar ze daar.</string>
     <string name="companion_service_config_again">Andere verbindingsgegevens verzenden</string>
-    <string name="companion_add_page_title">MyTV — Bron toevoegen</string>
+    <string name="companion_add_page_title">MaorTV — Bron toevoegen</string>
     <string name="companion_add_heading">Een bron toevoegen</string>
     <string name="companion_add_description">Vul één bron in en druk op Verzenden. Deze verschijnt op de tv — pak de afstandsbediening en druk daar op Importeren starten wanneer je klaar bent.</string>
     <string name="companion_default_playlist">Standaardafspeellijst</string>
     <string name="companion_send_to_tv">Naar tv verzenden</string>
     <string name="companion_sync_xtream_hint">Wat synchroniseren — Nu wordt als eerste geïmporteerd, Later wordt op de achtergrond gesynchroniseerd en Uit wordt nooit opgehaald.</string>
     <string name="companion_sync_stalker_hint">Wat synchroniseren — Live staat standaard op Nu; Films/Series staan standaard op Later (Stalker VOD is traag).</string>
-    <string name="companion_saved_page_title">MyTV — Verzonden</string>
+    <string name="companion_saved_page_title">MaorTV — Verzonden</string>
     <string name="companion_saved_heading">Naar je tv verzonden ✓</string>
     <string name="companion_saved_source_body"><xliff:g id="name">%1$s</xliff:g> staat nu op het scherm Bron toevoegen van de tv. Controleer daar de gegevens en druk met de afstandsbediening op Importeren starten.</string>
     <string name="companion_saved_send_another">Nog een bron verzenden</string>
-    <string name="companion_edit_page_title">MyTV — Bron bewerken</string>
+    <string name="companion_edit_page_title">MaorTV — Bron bewerken</string>
     <string name="companion_edit_heading"><xliff:g id="name">%1$s</xliff:g> bewerken</string>
     <string name="companion_edit_description">Wijzig wat nodig is en druk op Naar tv verzenden. Een leeg veld houdt zijn huidige waarde. De wijzigingen verschijnen op de tv — druk daar met de afstandsbediening op Opslaan.</string>
     <string name="companion_keep_current">Leeg laten om de huidige waarde te houden</string>
@@ -189,9 +189,9 @@
     <string name="companion_saved_backup_link">Een ander bestand verzenden</string>
     <string name="companion_saved_image_body">Je afbeelding is nu de tv-achtergrond.</string>
     <string name="companion_saved_image_link">Een andere afbeelding verzenden</string>
-    <string name="companion_backup_page_title">MyTV — Back-up herstellen</string>
+    <string name="companion_backup_page_title">MaorTV — Back-up herstellen</string>
     <string name="companion_backup_heading">Een back-up herstellen</string>
-    <string name="companion_backup_description">Kies een MyTV-back-upbestand (.own of een ouder .json-bestand) en druk op Verzenden. Het wordt naar de tv overgebracht — pak de afstandsbediening en kies daar wat je wilt herstellen.</string>
+    <string name="companion_backup_description">Kies een MaorTV-back-upbestand (.own of een ouder .json-bestand) en druk op Verzenden. Het wordt naar de tv overgebracht — pak de afstandsbediening en kies daar wat je wilt herstellen.</string>
     <string name="companion_backup_file">Back-upbestand</string>
     <string name="companion_choose_backup">Kies eerst een back-upbestand.</string>
     <string name="companion_playlist_file">Of upload een afspeellijstbestand</string>
@@ -200,15 +200,15 @@
     <string name="companion_upload_failed">Uploaden mislukt (HTTP <xliff:g id="status">%1$d</xliff:g>). Controleer de PIN en probeer het opnieuw.</string>
     <string name="companion_could_not_reach">Kan de tv niet bereiken. Blijf verbonden met hetzelfde Wi-Fi-netwerk en probeer het opnieuw.</string>
     <string name="companion_could_not_read">Kan dat bestand niet lezen.</string>
-    <string name="companion_image_page_title">MyTV — Achtergrondafbeelding</string>
+    <string name="companion_image_page_title">MaorTV — Achtergrondafbeelding</string>
     <string name="companion_image_heading">Een achtergrondafbeelding verzenden</string>
     <string name="companion_image_description">Kies een foto (JPG, PNG of WebP) en druk op Verzenden. Deze wordt de achtergrondafbeelding achter de tv-interface.</string>
     <string name="companion_image_file">Afbeeldingsbestand</string>
     <string name="companion_choose_image">Kies eerst een afbeelding.</string>
     <string name="companion_image_too_large">Die afbeelding is te groot (max. 25 MB).</string>
-    <string name="companion_download_page_title">MyTV — Back-up downloaden</string>
+    <string name="companion_download_page_title">MaorTV — Back-up downloaden</string>
     <string name="companion_download_heading">Je back-up downloaden</string>
-    <string name="companion_download_description">Je tv heeft een MyTV-back-upbestand voorbereid. Tik op de knop om het op dit apparaat op te slaan (owntv-backup.own). Bewaar het op een veilige plek — je kunt je gegevens er later mee herstellen.</string>
+    <string name="companion_download_description">Je tv heeft een MaorTV-back-upbestand voorbereid. Tik op de knop om het op dit apparaat op te slaan (owntv-backup.own). Bewaar het op een veilige plek — je kunt je gegevens er later mee herstellen.</string>
     <string name="companion_download_backup">Back-up downloaden</string>
     <string name="companion_error_bad_request">Ongeldig verzoek</string>
     <string name="companion_error_body_too_large">De aanvraaginhoud is te groot.</string>
@@ -252,13 +252,13 @@
     <string name="setup_stalker_device_id2_optional">Apparaat-ID2 (optioneel)</string>
     <string name="setup_stalker_signature_optional">Handtekening (optioneel)</string>
     <string name="companion_error_pair_failed">Kon niet koppelen met dit apparaat.</string>
-    <string name="local_sync_browser_title">MyTV lokaal synchroniseren</string>
-    <string name="local_sync_browser_body">Dit adres is bedoeld voor de MyTV-app op je andere apparaat. Open daar Lokaal synchroniseren en kies dit apparaat uit de lijst.</string>
+    <string name="local_sync_browser_title">MaorTV lokaal synchroniseren</string>
+    <string name="local_sync_browser_body">Dit adres is bedoeld voor de MaorTV-app op je andere apparaat. Open daar Lokaal synchroniseren en kies dit apparaat uit de lijst.</string>
     <string name="setup_step_display">Weergave</string>
     <string name="setup_step_playlist">Playlist</string>
     <string name="setup_step_ready">Klaar</string>
     <string name="setup_key_previous_step">Vorige stap</string>
-    <string name="setup_welcome_title">Welkom bij MyTV</string>
+    <string name="setup_welcome_title">Welkom bij MaorTV</string>
     <string name="setup_welcome_sub">Je eigen IPTV-speler. Kies een taal om te beginnen — je kunt die later wijzigen in Instellingen.</string>
     <plurals name="setup_languages_all">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> taal</item>
@@ -268,8 +268,8 @@
     <string name="setup_display_sub_mobile">Hoe groot de interface en de tekst op deze telefoon zijn. De rij hieronder verandert mee.</string>
     <string name="setup_line_zoom">Alles op het scherm</string>
     <string name="setup_line_font">Alleen tekst</string>
-    <string name="setup_line_app_icon">Hoe MyTV op het startscherm van de tv verschijnt</string>
-    <string name="setup_line_app_icon_mobile">Hoe MyTV op je startscherm verschijnt</string>
+    <string name="setup_line_app_icon">Hoe MaorTV op het startscherm van de tv verschijnt</string>
+    <string name="setup_line_app_icon_mobile">Hoe MaorTV op je startscherm verschijnt</string>
     <string name="setup_restore_card_line">Uit een bestand, of op afstand vanaf een ander apparaat</string>
     <string name="setup_device_appear">Apparaten met Sync-modus aan verschijnen hier</string>
     <string name="setup_device_address_hint">of typ het adres van het andere apparaat</string>

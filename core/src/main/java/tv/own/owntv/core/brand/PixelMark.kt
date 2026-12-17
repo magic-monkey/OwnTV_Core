@@ -2,7 +2,7 @@ package tv.own.owntv.core.brand
 
 /**
  * "Pixel": the TV-set silhouette as a dot matrix, on a 100-unit grid. Nothing draws it any more — the
- * Pixel colour's mark is the MyTV M like every other colour — but the phone app still resolves it, and
+ * Pixel colour's mark is the MaorTV M like every other colour — but the phone app still resolves it, and
  * its tests pin the grid, so the shape stays here rather than in a drawer.
  */
 object PixelMark {

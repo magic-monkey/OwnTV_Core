@@ -201,8 +201,8 @@
     <string name="update_not_enough_space">Недостатньо вільного місця для оновлення. Звільніть приблизно <xliff:g id="size">%1$s</xliff:g> і спробуйте ще раз.</string>
     <string name="update_damaged_download">Оновлення завантажилося не повністю. Перевірте підключення й спробуйте ще раз.</string>
     <string name="update_install_rejected">Системний інсталятор відхилив оновлення: <xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g> готовий (у вас v<xliff:g id="current">%2$s</xliff:g>).</string>
-    <string name="recovery_title">MyTV не зміг відкрити свою базу даних</string>
+    <string name="update_ready">MaorTV v<xliff:g id="available">%1$s</xliff:g> готовий (у вас v<xliff:g id="current">%2$s</xliff:g>).</string>
+    <string name="recovery_title">MaorTV не зміг відкрити свою базу даних</string>
     <string name="recovery_data_safe_full">Ваші профілі, плейлисти, обране та історію НЕ видалено — це збій оновлення бази даних, а дані й досі на цьому пристрої.\n\nПовідомте про це, щоб це можна було виправити, і додайте повідомлення нижче.</string>
     <string name="recovery_retry">Повторити спробу</string>
     <string name="recovery_backup_hint">Якщо у вас є файл резервної копії, можна скинути застосунок і потім відновити його. Скидання видаляє все, що зберігається на цьому пристрої.</string>
@@ -210,7 +210,7 @@
     <string name="recovery_reset">Скинути дані застосунку (крайній захід)</string>
     <string name="recording_notification_title">Запис</string>
     <string name="auto_start_notification_channel">Автозапуск після пробудження</string>
-    <string name="auto_start_notification_text">MyTV відкривається, коли телевізор прокидається</string>
+    <string name="auto_start_notification_text">MaorTV відкривається, коли телевізор прокидається</string>
     <string name="recording_failed_no_space">Зупинено: немає місця</string>
     <string name="recording_failed_no_connection">Немає вільного підключення від вашого провайдера</string>
     <string name="recording_failed_clash">Підключення використовував інший запис</string>
@@ -251,7 +251,7 @@
     <string name="settings_recording_pre_roll_description">Розпочинати запис на цей час раніше за вказаний початок, щоб не втратити початок, якщо програма передач трохи випереджає.</string>
     <string name="settings_recording_post_roll">Продовжувати після завершення</string>
     <string name="settings_recording_post_roll_description">Продовжувати запис ще стільки ж після вказаного завершення, щоб не обрізати передачу, яка затяглася.</string>
-    <string name="settings_recording_timers_inexact">Цей пристрій не дозволяє MyTV встановлювати точні будильники, тому запис може початися на кілька хвилин пізніше. Щоб це компенсувати, записи починаються раніше.</string>
+    <string name="settings_recording_timers_inexact">Цей пристрій не дозволяє MaorTV встановлювати точні будильники, тому запис може початися на кілька хвилин пізніше. Щоб це компенсувати, записи починаються раніше.</string>
     <plurals name="recording_minutes">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> хвилина</item>
         <item quantity="few"><xliff:g id="count">%1$d</xliff:g> хвилини</item>
@@ -259,7 +259,7 @@
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> хвилин</item>
     </plurals>
     <string name="recording_failed_encrypted">Цей канал зашифрований, і його не можна записати</string>
-    <string name="recording_failed_drm">Цей канал захищений DRM, тому його можна дивитися, але не записувати. Захист забезпечує ваш провайдер, а не MyTV.</string>
+    <string name="recording_failed_drm">Цей канал захищений DRM, тому його можна дивитися, але не записувати. Захист забезпечує ваш провайдер, а не MaorTV.</string>
     <string name="recording_failed_metered">Не записано через мобільний інтернет</string>
     <string name="recording_card_empty_title">Поки що нічого не записано</string>
     <string name="recording_card_body">Виберіть передачу в «Програмі передач» і натисніть «Записати» або утримуйте канал і заплануйте час. Запис з’явиться тут, навіть коли ви дивитеся щось інше.</string>
@@ -539,7 +539,7 @@
     <string name="sports_live_refresh_description">Лише поки показано спортивний екран або рахунок</string>
     <string name="sports_about">Про спортивні дані</string>
     <string name="sports_about_summary">Рахунки: ESPN · канали: ваш плейлист і програма передач</string>
-    <string name="sports_alerts_when_closed">Сповіщення, коли MyTV закрито</string>
+    <string name="sports_alerts_when_closed">Сповіщення, коли MaorTV закрито</string>
     <string name="sports_alerts_when_closed_description">Одноразово запитує дозвіл на сповіщення</string>
     <string name="sports_alert_me_about">Сповіщати про</string>
     <string name="sports_kind_goals">Голи та віккети</string>
@@ -550,7 +550,7 @@
     <string name="sports_live_card">Картка рахунку наживо</string>
     <string name="sports_live_card_offer">Пропонувати картку рахунку наживо</string>
     <string name="sports_live_card_description">Оновлюється кожні 30 с до кінця матчу; ви запускаєте її з матчу</string>
-    <string name="sports_alerts_footnote">Коли MyTV закрито, сповіщення зазвичай надходять протягом хвилини. Якщо телефон довго лежав нерухомо з вимкненим екраном, Android може затримувати їх до 15 хвилин. Картку рахунку наживо не затримує.</string>
+    <string name="sports_alerts_footnote">Коли MaorTV закрито, сповіщення зазвичай надходять протягом хвилини. Якщо телефон довго лежав нерухомо з вимкненим екраном, Android може затримувати їх до 15 хвилин. Картку рахунку наживо не затримує.</string>
     <string name="sports_search_teams">Шукати команди, гравців, ліги</string>
     <string name="sports_suggested">Пропозиції на основі того, що ви дивитеся</string>
     <plurals name="sports_watched_matches">
@@ -561,7 +561,7 @@
     </plurals>
     <string name="sports_league_label">Ліга</string>
     <string name="sports_no_playlist_title">Додайте плейлист, щоб дивитися матчі</string>
-    <string name="sports_no_playlist_body">Рахунки, таблиці та сповіщення працюють і без нього. З плейлистом MyTV знаходить кожен канал, що показує цей матч.</string>
+    <string name="sports_no_playlist_body">Рахунки, таблиці та сповіщення працюють і без нього. З плейлистом MaorTV знаходить кожен канал, що показує цей матч.</string>
     <string name="sports_add_playlist">Додати плейлист</string>
     <string name="sports_home_row">Спорт наживо</string>
     <string name="sports_home_row_description">Відстежувані матчі, поки один іде або ось-ось почнеться</string>
@@ -571,7 +571,7 @@
     <string name="sports_sport_buttons">Кнопки спорту</string>
     <string name="sports_sport_buttons_mine">Мій спорт</string>
     <string name="sports_sport_buttons_all">Увесь спорт</string>
-    <string name="sports_sport_buttons_description">Мій спорт: лише вибране вами. Увесь спорт: кожна ліга, яку знає MyTV, що завантажується довше.</string>
+    <string name="sports_sport_buttons_description">Мій спорт: лише вибране вами. Увесь спорт: кожна ліга, яку знає MaorTV, що завантажується довше.</string>
     <string name="sports_auto_rebuild">Автоматична перебудова</string>
     <string name="sports_auto_rebuild_description">Як часто рахунки, подробиці матчів і таблиці отримуються знову самі</string>
     <plurals name="sports_auto_rebuild_hours">

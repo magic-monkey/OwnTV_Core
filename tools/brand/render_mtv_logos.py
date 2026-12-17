@@ -1,17 +1,17 @@
-"""Renders the MyTV README lockups: the M mark on its disc, then the "My" + "TV" wordmark.
+"""Renders the MaorTV README lockups: the new M tile, then the "Maor" + "TV" wordmark.
 
 The app's own brand scripts draw the launcher art (render_mtv.py) and the in-app vectors
 (make_inapp_brand.py); this one owns what the READMEs show, in extras/brand/app-logos:
 
-    mytv_logo_<theme>.png        for dark backgrounds: "My" in cream, "TV" in the accent
-    mytv_logo_<theme>_light.png  for light backgrounds: "My" near-black, "TV" in the theme's UI colour
+    maortv_logo_<theme>.png        for dark backgrounds: "Maor" in cream, "TV" in brand pink
+    maortv_logo_<theme>_light.png  for light backgrounds: "Maor" near-black, "TV" in deep brand pink
 
 The mark sits on its theme-coloured disc, exactly as the app draws it inside the UI: several themes'
 ink is dark (eggshell's teal, sunflower's brown), which only reads on the pale disc it was designed
 against. Geometry is imported from render_mtv.py, so the README mark can never drift from the icon.
 
-    python tools/brand/render_mtv_logos.py --out ../mytv/extras \
-        --font ../mytv/app/src/main/res/font/plus_jakarta_sans_variable.ttf
+    python tools/brand/render_mtv_logos.py --out <app>/extras \
+        --font <app>/app/src/main/res/font/poppins_bold.ttf
 """
 import argparse
 import os
@@ -27,8 +27,10 @@ GAP_RATIO = 0.26       # gap between mark and wordmark, in mark widths
 WORD_RATIO = 0.60      # the wordmark's cap height as a share of the mark box
 TRACKING_EM = -0.025
 
-DARK_OWN = '#FFF6EE'   # "My" on a dark page
-LIGHT_OWN = '#16181D'  # "My" on a light page
+DARK_OWN = '#FFF6EE'   # "Maor" on a dark page
+LIGHT_OWN = '#16181D'  # "Maor" on a light page
+DARK_TV = '#FFB0C0'    # the pink end of the MaorTV brand gradient
+LIGHT_TV_COLOR = '#C94F6A'
 
 # "TV" on a light page: the theme's UI colour, dark enough to read on white. These are the old brand
 # palette's ui values, kept because they were chosen against a light background.
@@ -43,13 +45,10 @@ def rgb(h, a=255):
     return R.rgb(h, a)
 
 
-def disc_mark(p, px):
-    """The M + play badge on its theme-coloured disc, px square, transparent corners."""
-    w = px * SS
-    img = Image.new('RGBA', (w, w), (0, 0, 0, 0))
-    ImageDraw.Draw(img).ellipse((0, 0, w - 1, w - 1), fill=rgb(p['bg']))
-    img.alpha_composite(R.mark(p, px, badge=True, bg_for_gap=p['bg']))
-    return img.resize((px, px), Image.LANCZOS)
+def mark_tile(px):
+    """The new MaorTV M-only dark tile, transparent rounded corners, at px square."""
+    src = Image.open(os.path.join(os.path.dirname(__file__), 'maortv_mark_master.png')).convert('RGBA')
+    return src.resize((px, px), Image.LANCZOS)
 
 
 def wordmark(font_path, cap_px, own, tv):
@@ -61,7 +60,7 @@ def wordmark(font_path, cap_px, own, tv):
     except Exception:
         pass
     tr = TRACKING_EM * fpx
-    parts = (('My', own), ('TV', tv))
+    parts = (('Maor', own), ('TV', tv))
     width = sum(f.getlength(t) for t, _ in parts) + tr * (sum(len(t) for t, _ in parts) - 1)
     asc, desc = f.getmetrics()
     img = Image.new('RGBA', (int(width) + 8, asc + desc + 8), (0, 0, 0, 0))
@@ -79,7 +78,7 @@ def wordmark(font_path, cap_px, own, tv):
 
 
 def lockup(p, font_path, own, tv):
-    mark = disc_mark(p, MARK_PX)
+    mark = mark_tile(MARK_PX)
     word, cap_top, cap_bottom = wordmark(font_path, round(MARK_PX * WORD_RATIO), own, tv)
     gap = round(MARK_PX * GAP_RATIO)
     w = PAD * 2 + MARK_PX + gap + word.width
@@ -102,11 +101,9 @@ def main():
     os.makedirs(d, exist_ok=True)
 
     for key in [t.strip() for t in a.themes.split(',') if t.strip()]:
-        p = R.PAL[key]
-        dark_tv = R.SPLASH_ACC.get(key, p['acc'])
-        lockup(p, a.font, DARK_OWN, dark_tv).save(os.path.join(d, f'mytv_logo_{key}.png'))
-        lockup(p, a.font, LIGHT_OWN, LIGHT_TV.get(key, p['acc'])).save(
-            os.path.join(d, f'mytv_logo_{key}_light.png'))
+        lockup(R.PAL[key], a.font, DARK_OWN, DARK_TV).save(os.path.join(d, f'maortv_logo_{key}.png'))
+        lockup(R.PAL[key], a.font, LIGHT_OWN, LIGHT_TV_COLOR).save(
+            os.path.join(d, f'maortv_logo_{key}_light.png'))
         print('logo', key, 'ok')
 
 

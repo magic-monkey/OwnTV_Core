@@ -61,12 +61,12 @@
     <string name="setup_display_size_title">Make it comfortable to read</string>
     <!-- Translators: Heading on the first-run disclaimer screen shown before the user can proceed. -->
     <string name="setup_before_you_start">Before you start</string>
-    <!-- Translators: Body text on the first-run disclaimer screen. "MyTV", "Xtream", "M3U" are brand/protocol names that must not be translated. -->
-    <string name="setup_disclaimer">MyTV is a media player only. It includes no channels, playlists, or content. You are responsible for adding your own legally accessible Xtream, M3U, Stalker, or Jellyfin sources.</string>
+    <!-- Translators: Body text on the first-run disclaimer screen. "MaorTV", "Xtream", "M3U" are brand/protocol names that must not be translated. -->
+    <string name="setup_disclaimer">MaorTV is a media player only. It includes no channels, playlists, or content. You are responsible for adding your own legally accessible Xtream, M3U, Stalker, or Jellyfin sources.</string>
     <!-- Translators: Button on the first-run disclaimer screen to acknowledge and proceed. -->
     <string name="setup_i_understand">I Understand</string>
     <!-- Translators: Heading on the setup-choice screen (first run only) where the user chooses between a new profile or restoring a backup. -->
-    <string name="setup_set_up_owntv">Set up MyTV</string>
+    <string name="setup_set_up_owntv">Set up MaorTV</string>
     <!-- Translators: Description on the setup-choice screen. -->
     <string name="setup_setup_choice_description">Start fresh, or bring back your profiles, playlists and favorites from a backup file or another device.</string>
     <!-- Translators: ChoiceCard title on the setup-choice screen for creating a new profile. -->
@@ -75,10 +75,10 @@
     <string name="setup_create_profile_add_sources">Create a profile and add sources</string>
     <!-- Translators: Description text beneath the "Restore backup" choice card. -->
     <string name="setup_import_profiles_playlists">Import profiles &amp; playlists from a file</string>
-    <!-- Translators: ChoiceCard title on the setup-choice screen for copying everything from another MyTV device on the same Wi-Fi. -->
+    <!-- Translators: ChoiceCard title on the setup-choice screen for copying everything from another MaorTV device on the same Wi-Fi. -->
     <string name="setup_sync_device">From another device</string>
-    <!-- Translators: Description text beneath the "From another device" choice card. "MyTV" is the app name and must not be translated. -->
-    <string name="setup_sync_device_description">Copy everything from your other MyTV device over Wi-Fi</string>
+    <!-- Translators: Description text beneath the "From another device" choice card. "MaorTV" is the app name and must not be translated. -->
+    <string name="setup_sync_device_description">Copy everything from your other MaorTV device over Wi-Fi</string>
     <!-- Translators: Heading on the "add a playlist" step of the setup wizard. -->
     <string name="setup_add_playlist">Add a playlist</string>
     <!-- Translators: Description on the "add a playlist" step. -->
@@ -184,8 +184,8 @@
     <string name="setup_edit_from_phone">Edit from another device</string>
     <!-- Translators: Description on the AddSourceScreen when editing an existing source. -->
     <string name="setup_edit_source_description">Update this source\'s details, or change its auto-refresh setting.</string>
-    <!-- Translators: Description on the AddSourceScreen when adding a new source. "MyTV", "Xtream", "M3U", "Stalker" are brand/protocol names that must not be translated. -->
-    <string name="setup_byo_source_description">MyTV is a player \u2014 bring your own Xtream, M3U, Stalker, or Jellyfin source.</string>
+    <!-- Translators: Description on the AddSourceScreen when adding a new source. "MaorTV", "Xtream", "M3U", "Stalker" are brand/protocol names that must not be translated. -->
+    <string name="setup_byo_source_description">MaorTV is a player \u2014 bring your own Xtream, M3U, Stalker, or Jellyfin source.</string>
     <!-- Translators: KindChip label for the Xtream source type selector. "Xtream" is a brand name that must not be translated. Shown on the TV form and the companion web page. -->
     <string name="setup_xtream">Xtream</string>
     <!-- Translators: KindChip label for the M3U/M3U8 source type selector. "M3U" and "M3U8" are file format names that must not be translated. Shown on the TV form and the companion web page. -->
@@ -310,8 +310,8 @@
 
 
     <!-- Companion web UI is rendered outside Compose but still resolves through Android resources. -->
-    <!-- Translators: Page title in the companion browser tab for the PIN entry page. "MyTV" is a brand name. -->
-    <string name="companion_pin_page_title">MyTV \u2014 Enter PIN</string>
+    <!-- Translators: Page title in the companion browser tab for the PIN entry page. "MaorTV" is a brand name. -->
+    <string name="companion_pin_page_title">MaorTV \u2014 Enter PIN</string>
     <!-- Translators: Heading on the companion PIN entry page. -->
     <string name="companion_pin_heading">Enter the PIN</string>
     <!-- Translators: Description on the companion PIN entry page. -->
@@ -324,7 +324,7 @@
     <string name="companion_continue">Continue</string>
     <!-- Translators: Error text on the companion PIN entry page when the entered PIN does not match. -->
     <string name="companion_pin_mismatch">That PIN did not match \u2014 try again.</string>
-    <!-- Translators: Page title in the companion browser tab for the add-source page. "MyTV" is a brand name. -->
+    <!-- Translators: Page title in the companion browser tab for the add-source page. "MaorTV" is a brand name. -->
     <string name="companion_service_config_empty">Enter an API key, a Worker URL, or both.</string>
     <string name="companion_service_config_invalid_key">That API key does not look valid.</string>
     <string name="companion_service_config_invalid_url">Enter a valid HTTPS Worker URL.</string>
@@ -336,7 +336,7 @@
     <string name="companion_open_subtitles_description">Sign in to OpenSubtitles for your TV. Add your own API details below only if you have them.</string>
     <string name="companion_service_config_sent">The connection details are now waiting on your TV. Review and save them there.</string>
     <string name="companion_service_config_again">Send different connection details</string>
-    <string name="companion_add_page_title">MyTV \u2014 Add source</string>
+    <string name="companion_add_page_title">MaorTV \u2014 Add source</string>
     <!-- Translators: Heading on the companion add-source page. -->
     <string name="companion_add_heading">Add a source</string>
     <!-- Translators: Description on the companion add-source page. -->
@@ -349,16 +349,16 @@
     <string name="companion_sync_xtream_hint">What to sync \u2014 Now imports first, Later syncs in the background, Off is never fetched.</string>
     <!-- Translators: Tooltip/hint text on the companion add-source page explaining the Stalker sync scope defaults. -->
     <string name="companion_sync_stalker_hint">What to sync \u2014 Live defaults to Now; Movies/Series default to Later (Stalker VOD is slow).</string>
-    <!-- Translators: Page title in the companion browser tab after a source was sent successfully. "MyTV" is a brand name. -->
-    <string name="companion_saved_page_title">MyTV \u2014 Sent</string>
+    <!-- Translators: Page title in the companion browser tab after a source was sent successfully. "MaorTV" is a brand name. -->
+    <string name="companion_saved_page_title">MaorTV \u2014 Sent</string>
     <!-- Translators: Heading on the companion success page after sending a source. The checkmark is a visual indicator. -->
     <string name="companion_saved_heading">Sent to your TV \u2713</string>
     <!-- Translators: Body text on the companion success page when a source was sent. "name" is the source name entered by the user. -->
     <string name="companion_saved_source_body"><xliff:g id="name">%1$s</xliff:g> is now on the TV\'s Add source screen. Check the details there and press Start Import on the remote.</string>
     <!-- Translators: Button on the companion success page to send another source. -->
     <string name="companion_saved_send_another">Send another source</string>
-    <!-- Translators: Browser tab title of the companion page that edits one existing source. MyTV is the app name. -->
-    <string name="companion_edit_page_title">MyTV \u2014 Edit source</string>
+    <!-- Translators: Browser tab title of the companion page that edits one existing source. MaorTV is the app name. -->
+    <string name="companion_edit_page_title">MaorTV \u2014 Edit source</string>
     <!-- Translators: Heading on the companion edit page. "name" is the name of the source being edited. -->
     <string name="companion_edit_heading">Edit <xliff:g id="name">%1$s</xliff:g></string>
     <!-- Translators: Description on the companion edit page. Send to TV is the button on this page; Save is the button on the TV's edit screen. -->
@@ -377,12 +377,12 @@
     <string name="companion_saved_image_body">Your image is now the TV background.</string>
     <!-- Translators: Link text on the companion success page to send a different image. -->
     <string name="companion_saved_image_link">Send a different image</string>
-    <!-- Translators: Page title in the companion browser tab for the backup restore page. "MyTV" is a brand name. -->
-    <string name="companion_backup_page_title">MyTV \u2014 Restore backup</string>
+    <!-- Translators: Page title in the companion browser tab for the backup restore page. "MaorTV" is a brand name. -->
+    <string name="companion_backup_page_title">MaorTV \u2014 Restore backup</string>
     <!-- Translators: Heading on the companion backup restore page. -->
     <string name="companion_backup_heading">Restore a backup</string>
     <!-- Translators: Description on the companion backup restore page. -->
-    <string name="companion_backup_description">Choose an MyTV backup file (.own, or an older .json) and press Send. It is transferred to the TV \u2014 pick up the remote and choose what to restore there.</string>
+    <string name="companion_backup_description">Choose an MaorTV backup file (.own, or an older .json) and press Send. It is transferred to the TV \u2014 pick up the remote and choose what to restore there.</string>
     <!-- Translators: Label for the backup file input on the companion backup restore page. -->
     <string name="companion_backup_file">Backup file</string>
     <!-- Translators: Error text on the companion backup restore page when no file has been selected. -->
@@ -399,8 +399,8 @@
     <string name="companion_could_not_reach">Could not reach the TV. Stay on the same Wi-Fi and try again.</string>
     <!-- Translators: Error text on the companion page when the selected file cannot be read. -->
     <string name="companion_could_not_read">Could not read that file.</string>
-    <!-- Translators: Page title in the companion browser tab for the background image upload page. "MyTV" is a brand name. -->
-    <string name="companion_image_page_title">MyTV \u2014 Background image</string>
+    <!-- Translators: Page title in the companion browser tab for the background image upload page. "MaorTV" is a brand name. -->
+    <string name="companion_image_page_title">MaorTV \u2014 Background image</string>
     <!-- Translators: Heading on the companion background image upload page. -->
     <string name="companion_image_heading">Send a background image</string>
     <!-- Translators: Description on the companion background image upload page. -->
@@ -411,12 +411,12 @@
     <string name="companion_choose_image">Please choose an image first.</string>
     <!-- Translators: Error text on the companion image upload page when the selected image exceeds 25 MB. -->
     <string name="companion_image_too_large">That image is too large (max 25 MB).</string>
-    <!-- Translators: Page title in the companion browser tab for the backup download page. "MyTV" is a brand name. -->
-    <string name="companion_download_page_title">MyTV \u2014 Download backup</string>
+    <!-- Translators: Page title in the companion browser tab for the backup download page. "MaorTV" is a brand name. -->
+    <string name="companion_download_page_title">MaorTV \u2014 Download backup</string>
     <!-- Translators: Heading on the companion backup download page. -->
     <string name="companion_download_heading">Download your backup</string>
     <!-- Translators: Description on the companion backup download page. -->
-    <string name="companion_download_description">Your TV has prepared an MyTV backup file. Tap the button to save it to this device (owntv-backup.own). Keep it somewhere safe \u2014 you can restore from it later.</string>
+    <string name="companion_download_description">Your TV has prepared an MaorTV backup file. Tap the button to save it to this device (owntv-backup.own). Keep it somewhere safe \u2014 you can restore from it later.</string>
     <!-- Translators: Button label on the companion backup download page. -->
     <string name="companion_download_backup">Download backup</string>
     <!-- Translators: Generic HTTP 400 error text on the companion web page. -->
@@ -430,9 +430,9 @@
     <!-- Translators: Error returned to the other device when pairing for local sync could not be completed. -->
     <string name="companion_error_pair_failed">Could not pair with this device.</string>
     <!-- Translators: Title of the page shown if someone opens the local sync address in a web browser. -->
-    <string name="local_sync_browser_title">MyTV local sync</string>
-    <!-- Translators: Body of the page shown if someone opens the local sync address in a web browser. Local sync talks to the MyTV app on the other device, not to a browser. -->
-    <string name="local_sync_browser_body">This address is for the MyTV app on your other device. Open Local sync there and pick this device from the list.</string>
+    <string name="local_sync_browser_title">MaorTV local sync</string>
+    <!-- Translators: Body of the page shown if someone opens the local sync address in a web browser. Local sync talks to the MaorTV app on the other device, not to a browser. -->
+    <string name="local_sync_browser_body">This address is for the MaorTV app on your other device. Open Local sync there and pick this device from the list.</string>
     <!-- Translators: Error text on the companion download page when no backup is available on the TV. -->
     <string name="companion_error_no_backup">No backup is available.</string>
     <!-- Translators: Error text on the companion download page when the backup file is too large to transfer. -->
@@ -509,8 +509,8 @@
     <!-- Translators: Key hint after Back in the setup wizard. -->
     <string name="setup_key_previous_step">Previous step</string>
     <!-- Translators: Title of the first setup step. -->
-    <string name="setup_welcome_title">Welcome to MyTV</string>
-    <!-- Translators: Text under Welcome to MyTV. -->
+    <string name="setup_welcome_title">Welcome to MaorTV</string>
+    <!-- Translators: Text under Welcome to MaorTV. -->
     <string name="setup_welcome_sub">Your own IPTV player. Choose a language to begin — you can change it later in Settings.</string>
     <!-- Translators: First-run Welcome step, the Language row's line: how many languages the app offers. -->
     <plurals name="setup_languages_all">
@@ -526,9 +526,9 @@
     <!-- Translators: Line under Font size in setup. -->
     <string name="setup_line_font">Text only</string>
     <!-- Translators: Line under App icon in setup. -->
-    <string name="setup_line_app_icon">How MyTV appears on the TV’s home screen</string>
+    <string name="setup_line_app_icon">How MaorTV appears on the TV’s home screen</string>
     <!-- Translators: Phone version of setup_line_app_icon: the App icon row's line on the first-run Display step. -->
-    <string name="setup_line_app_icon_mobile">How MyTV appears on your home screen</string>
+    <string name="setup_line_app_icon_mobile">How MaorTV appears on your home screen</string>
     <!-- Translators: Line on the Restore a backup card in setup. -->
     <string name="setup_restore_card_line">From a file, or by Remote from another device</string>
     <!-- Translators: Line under Searching the network in setup. -->

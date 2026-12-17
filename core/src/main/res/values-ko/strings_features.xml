@@ -125,8 +125,8 @@
     <string name="update_not_enough_space">업데이트를 저장할 공간이 부족합니다. 약 <xliff:g id="size">%1$s</xliff:g>를 확보한 후 다시 시도하세요.</string>
     <string name="update_damaged_download">업데이트가 완전히 다운로드되지 않았습니다. 연결을 확인한 후 다시 시도하세요.</string>
     <string name="update_install_rejected">시스템 설치 프로그램이 업데이트를 거부했습니다: <xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g>을 설치할 준비가 되었습니다(현재 v<xliff:g id="current">%2$s</xliff:g>).</string>
-    <string name="recovery_title">MyTV에서 데이터베이스를 열 수 없습니다</string>
+    <string name="update_ready">MaorTV v<xliff:g id="available">%1$s</xliff:g>을 설치할 준비가 되었습니다(현재 v<xliff:g id="current">%2$s</xliff:g>).</string>
+    <string name="recovery_title">MaorTV에서 데이터베이스를 열 수 없습니다</string>
     <string name="recovery_data_safe_full">프로필, 플레이리스트, 즐겨찾기 및 시청 기록은 삭제되지 않았습니다 — 이는 데이터베이스 업그레이드 실패이며 데이터는 여전히 이 기기에 있습니다.\n\n문제를 해결할 수 있도록 이를 신고하고 아래 메시지를 포함해 주세요.</string>
     <string name="recovery_retry">다시 시도</string>
     <string name="recovery_backup_hint">백업 파일이 있다면 앱을 초기화한 후 복원할 수 있습니다. 초기화하면 이 기기에 저장된 모든 항목이 삭제됩니다.</string>
@@ -180,7 +180,7 @@
     <string name="home_trending_unavailable">이 버전은 더 이상 사용할 수 없습니다</string>
     <string name="recording_notification_title">녹화 중</string>
     <string name="auto_start_notification_channel">절전 해제 시 자동 시작</string>
-    <string name="auto_start_notification_text">TV가 깨어나면 MyTV가 열립니다</string>
+    <string name="auto_start_notification_text">TV가 깨어나면 MaorTV가 열립니다</string>
     <string name="recording_failed_no_space">중지됨: 저장 공간이 없습니다</string>
     <string name="recording_failed_no_connection">제공업체에 사용 가능한 연결이 없습니다</string>
     <string name="recording_failed_clash">다른 녹화가 연결을 사용 중이었습니다</string>
@@ -221,12 +221,12 @@
     <string name="settings_recording_pre_roll_description">표시된 시작 시각보다 이만큼 먼저 시작해, 편성표가 조금 빨라도 시작 부분을 놓치지 않습니다.</string>
     <string name="settings_recording_post_roll">종료 후에도 계속</string>
     <string name="settings_recording_post_roll_description">표시된 종료 시각보다 이만큼 더 계속해, 늘어진 방송이 잘리지 않도록 합니다.</string>
-    <string name="settings_recording_timers_inexact">이 기기는 MyTV가 정확한 알람을 설정하도록 허용하지 않아 녹화가 몇 분 늦게 시작될 수 있습니다. 이를 보완하려고 더 일찍 시작합니다.</string>
+    <string name="settings_recording_timers_inexact">이 기기는 MaorTV가 정확한 알람을 설정하도록 허용하지 않아 녹화가 몇 분 늦게 시작될 수 있습니다. 이를 보완하려고 더 일찍 시작합니다.</string>
     <plurals name="recording_minutes">
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g>분</item>
     </plurals>
     <string name="recording_failed_encrypted">이 채널은 암호화되어 있어 녹화할 수 없습니다</string>
-    <string name="recording_failed_drm">이 채널은 DRM으로 보호되어 있어 시청은 가능하지만 녹화할 수 없습니다. 이 보호는 MyTV가 아니라 제공업체에서 적용한 것입니다.</string>
+    <string name="recording_failed_drm">이 채널은 DRM으로 보호되어 있어 시청은 가능하지만 녹화할 수 없습니다. 이 보호는 MaorTV가 아니라 제공업체에서 적용한 것입니다.</string>
     <string name="recording_failed_metered">모바일 데이터로 녹화하지 않음</string>
     <string name="recording_card_empty_title">아직 녹화한 항목이 없습니다</string>
     <string name="recording_card_body">TV 편성표에서 프로그램을 골라 녹화를 선택하거나, 채널을 길게 눌러 시간을 예약하세요. 다른 것을 보는 동안에도 여기에 저장됩니다.</string>
@@ -476,7 +476,7 @@
     <string name="sports_live_refresh_description">스포츠 화면이나 점수가 표시될 때만</string>
     <string name="sports_about">스포츠 데이터 정보</string>
     <string name="sports_about_summary">점수: ESPN · 채널: 내 재생목록과 편성표</string>
-    <string name="sports_alerts_when_closed">MyTV가 닫혀 있을 때 알림</string>
+    <string name="sports_alerts_when_closed">MaorTV가 닫혀 있을 때 알림</string>
     <string name="sports_alerts_when_closed_description">알림 권한을 한 번 요청합니다</string>
     <string name="sports_alert_me_about">알림 받을 항목</string>
     <string name="sports_kind_goals">골과 위킷</string>
@@ -487,7 +487,7 @@
     <string name="sports_live_card">실시간 점수 카드</string>
     <string name="sports_live_card_offer">실시간 점수 카드 제공</string>
     <string name="sports_live_card_description">경기 종료까지 30초마다 갱신, 경기 페이지에서 시작</string>
-    <string name="sports_alerts_footnote">MyTV가 닫혀 있어도 알림은 보통 1분 안에 도착합니다. 휴대전화가 화면이 꺼진 채 오래 움직이지 않으면 Android가 최대 약 15분까지 늦출 수 있습니다. 실시간 점수 카드는 늦어지지 않습니다.</string>
+    <string name="sports_alerts_footnote">MaorTV가 닫혀 있어도 알림은 보통 1분 안에 도착합니다. 휴대전화가 화면이 꺼진 채 오래 움직이지 않으면 Android가 최대 약 15분까지 늦출 수 있습니다. 실시간 점수 카드는 늦어지지 않습니다.</string>
     <string name="sports_search_teams">팀, 선수, 리그 검색</string>
     <string name="sports_suggested">시청 기록 기반 추천</string>
     <plurals name="sports_watched_matches">
@@ -495,7 +495,7 @@
     </plurals>
     <string name="sports_league_label">리그</string>
     <string name="sports_no_playlist_title">경기를 보려면 재생목록을 추가하세요</string>
-    <string name="sports_no_playlist_body">점수, 순위, 알림은 재생목록 없이도 작동합니다. 재생목록이 있으면 MyTV가 이 경기를 방송하는 모든 채널을 찾습니다.</string>
+    <string name="sports_no_playlist_body">점수, 순위, 알림은 재생목록 없이도 작동합니다. 재생목록이 있으면 MaorTV가 이 경기를 방송하는 모든 채널을 찾습니다.</string>
     <string name="sports_add_playlist">재생목록 추가</string>
     <string name="sports_home_row">실시간 스포츠</string>
     <string name="sports_home_row_description">팔로우한 경기, 생중계 중이거나 곧 시작할 때</string>
@@ -505,7 +505,7 @@
     <string name="sports_sport_buttons">종목 버튼</string>
     <string name="sports_sport_buttons_mine">내 종목</string>
     <string name="sports_sport_buttons_all">모든 종목</string>
-    <string name="sports_sport_buttons_description">내 종목: 선택한 것만. 모든 종목: MyTV가 아는 모든 리그이며 불러오는 데 더 오래 걸립니다.</string>
+    <string name="sports_sport_buttons_description">내 종목: 선택한 것만. 모든 종목: MaorTV가 아는 모든 리그이며 불러오는 데 더 오래 걸립니다.</string>
     <string name="sports_auto_rebuild">자동 다시 구성</string>
     <string name="sports_auto_rebuild_description">점수, 경기 상세 정보, 순위표를 자동으로 다시 가져오는 주기</string>
     <plurals name="sports_auto_rebuild_hours">

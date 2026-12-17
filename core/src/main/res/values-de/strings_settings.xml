@@ -31,7 +31,7 @@
     <string name="settings_static">Statisch</string>
     <string name="settings_dynamic">Dynamisch</string>
     <string name="settings_use_proxy">Proxy verwenden</string>
-    <string name="settings_proxy_description">Den gesamten Datenverkehr und die gesamte Wiedergabe von MyTV über einen HTTP-Proxy leiten.</string>
+    <string name="settings_proxy_description">Den gesamten Datenverkehr und die gesamte Wiedergabe von MaorTV über einen HTTP-Proxy leiten.</string>
     <string name="settings_host">Host</string>
     <string name="settings_proxy_host_hint">proxy.example.com</string>
     <string name="settings_port">Port</string>
@@ -146,15 +146,15 @@
         <item quantity="other"><xliff:g id="remaining">%1$d</xliff:g> / <xliff:g id="limit">%2$d</xliff:g> übrig</item>
     </plurals>
     <string name="settings_metadata_active_source">Aktive Quelle</string>
-    <string name="settings_metadata_shared_worker_description">MyTV Worker · keine Einrichtung</string>
+    <string name="settings_metadata_shared_worker_description">MaorTV Worker · keine Einrichtung</string>
     <string name="settings_metadata_connection">Verbindung</string>
     <string name="settings_metadata_remote_advanced">Erweiterte TMDB-Daten abrufen</string>
     <string name="settings_metadata_remote_advanced_description">Verwende deinen eigenen TMDB-API-Schlüssel oder einen selbst gehosteten Worker statt der gemeinsamen Standardeinstellung.</string>
     <string name="settings_metadata_key_label">Schlüssel</string>
     <string name="settings_metadata_server_label">Server</string>
     <string name="settings_metadata_clear_advanced_title">Eigenen Schlüssel nicht mehr verwenden?</string>
-    <string name="settings_metadata_clear_advanced_message">Ihr TMDB-API-Schlüssel und die Adresse Ihres eigenen Servers werden von diesem Gerät gelöscht, und MyTV kehrt zum integrierten gemeinsamen Dienst mit seinem Tagesanteil zurück.</string>
-    <string name="settings_metadata_fair_share">Der integrierte Metadatendienst wird von allen MyTV-Nutzern gemeinsam genutzt, daher erhält jedes Gerät täglich seinen eigenen Anteil. Wenn Ihr Anteil aufgebraucht ist, pausieren Poster und Beschreibungen, bis er wieder aufgefüllt wird — die Informationen aus Ihrer eigenen Playlist funktionieren weiterhin normal. Ein eigener TMDB-API-Schlüssel oder Server hebt diese Beschränkung auf: Er ist kostenlos, und ein persönlicher Schlüssel hat praktisch kein Limit.</string>
+    <string name="settings_metadata_clear_advanced_message">Ihr TMDB-API-Schlüssel und die Adresse Ihres eigenen Servers werden von diesem Gerät gelöscht, und MaorTV kehrt zum integrierten gemeinsamen Dienst mit seinem Tagesanteil zurück.</string>
+    <string name="settings_metadata_fair_share">Der integrierte Metadatendienst wird von allen MaorTV-Nutzern gemeinsam genutzt, daher erhält jedes Gerät täglich seinen eigenen Anteil. Wenn Ihr Anteil aufgebraucht ist, pausieren Poster und Beschreibungen, bis er wieder aufgefüllt wird — die Informationen aus Ihrer eigenen Playlist funktionieren weiterhin normal. Ein eigener TMDB-API-Schlüssel oder Server hebt diese Beschränkung auf: Er ist kostenlos, und ein persönlicher Schlüssel hat praktisch kein Limit.</string>
     <string name="settings_metadata_limit_reached">Tagesanteil an Metadaten aufgebraucht — fügen Sie unter Einstellungen → Metadaten Ihren eigenen TMDB-Schlüssel hinzu, um diese Beschränkung aufzuheben.</string>
     <string name="settings_metadata_language">Metadatensprache</string>
     <string name="settings_metadata_language_description">Sprache für Handlungen, Genres und Titel von TMDB. Felder, die TMDB nicht übersetzt hat, bleiben auf Englisch. Details werden pro Sprache zwischengespeichert, das Zurückwechseln erfolgt daher sofort.</string>
@@ -257,9 +257,9 @@
     <string name="settings_audio_passthrough">Dolby- und DTS-Passthrough</string>
     <string name="settings_audio_passthrough_description">An: Dolby und DTS gehen undecodiert an Fernseher, Soundbar oder Receiver, wenn diese sie abspielen können (ExoPlayer). Aus: Die App decodiert sie, weiterhin als Surround, wo Surround-Sound es erlaubt. mpv decodiert immer. Nicht aktiv, solange Nachtmodus oder Lautstärkeangleichung an ist.</string>
     <string name="settings_ffmpeg_audio">FFmpeg-Audio für ExoPlayer</string>
-    <string name="settings_ffmpeg_audio_description">An: ExoPlayer kann auch Ton decodieren, für den das Gerät keinen Decoder hat, etwa DTS, TrueHD oder MP2. Die eigenen Decoder des Geräts haben weiterhin Vorrang. Aus: ExoPlayer nutzt nur die Decoder des Geräts. mpv decodiert immer mit FFmpeg. Eine Änderung startet MyTV neu.</string>
+    <string name="settings_ffmpeg_audio_description">An: ExoPlayer kann auch Ton decodieren, für den das Gerät keinen Decoder hat, etwa DTS, TrueHD oder MP2. Die eigenen Decoder des Geräts haben weiterhin Vorrang. Aus: ExoPlayer nutzt nur die Decoder des Geräts. mpv decodiert immer mit FFmpeg. Eine Änderung startet MaorTV neu.</string>
     <string name="settings_line_ffmpeg_audio">Für Ton, den das Gerät nicht decodieren kann</string>
-    <string name="settings_ffmpeg_audio_restart_message">Der Audio-Decoder wechselt, sobald MyTV neu startet.</string>
+    <string name="settings_ffmpeg_audio_restart_message">Der Audio-Decoder wechselt, sobald MaorTV neu startet.</string>
     <string name="settings_night_mode">Nachtmodus</string>
     <string name="settings_night_mode_description">Senkt laute Szenen ab und hebt leise Dialoge an – zum Schauen bei geringer Lautstärke.</string>
     <string name="settings_volume_leveling">Lautstärkeangleichung</string>
@@ -285,15 +285,15 @@
     <string name="settings_player_zoom">Player-Zoom</string>
     <string name="settings_app_group">App</string>
     <string name="settings_app_startup">App-Start</string>
-    <string name="settings_app_startup_description">Was MyTV beim Start öffnet</string>
+    <string name="settings_app_startup_description">Was MaorTV beim Start öffnet</string>
     <string name="settings_check_updates">Auf Updates prüfen</string>
     <string name="settings_check_updates_description">Die neueste Version von GitHub Releases abrufen</string>
     <string name="settings_update_startup">Beim Start auf Updates prüfen</string>
     <string name="settings_update_startup_description">Beim Öffnen der App nach einer neuen Version suchen</string>
     <string name="settings_auto_start_boot">Autostart beim Einschalten</string>
-    <string name="settings_auto_start_boot_description">MyTV öffnen, wenn der Fernseher eingeschaltet wird</string>
+    <string name="settings_auto_start_boot_description">MaorTV öffnen, wenn der Fernseher eingeschaltet wird</string>
     <string name="settings_auto_start_wake">Autostart beim Aufwachen</string>
-    <string name="settings_auto_start_wake_description">MyTV öffnen, wenn der Fernseher aus dem Standby aufwacht</string>
+    <string name="settings_auto_start_wake_description">MaorTV öffnen, wenn der Fernseher aus dem Standby aufwacht</string>
     <string name="settings_auto_start_needs_overlay">Benötigt „Über anderen Apps einblenden“</string>
     <string name="settings_about">Über</string>
     <string name="settings_live_latency">Live-Latenz</string>
@@ -510,7 +510,7 @@
     <string name="settings_open_subtitles_api_key">OpenSubtitles-Anwendungs-API-Schlüssel</string>
     <string name="settings_worker_server_url">Worker-/Server-URL</string>
     <string name="settings_shared">Gemeinsam</string>
-    <string name="settings_open_subtitles_access_priority">Lasse beide Felder leer, um den gemeinsamen Worker von MyTV zu nutzen. Eine eigene Worker-URL hat Vorrang vor einem direkten API-Schlüssel. Kontositzungen bleiben profilspezifisch.</string>
+    <string name="settings_open_subtitles_access_priority">Lasse beide Felder leer, um den gemeinsamen Worker von MaorTV zu nutzen. Eine eigene Worker-URL hat Vorrang vor einem direkten API-Schlüssel. Kontositzungen bleiben profilspezifisch.</string>
     <string name="settings_remove_custom_access">Eigenen Zugang entfernen</string>
     <string name="settings_preferred_audio_language">Bevorzugte Audiosprache</string>
     <string name="settings_audio_sync">Audio-Synchronisierung</string>
@@ -594,7 +594,7 @@
     <string name="settings_guide_synced">Programmübersicht synchronisiert</string>
     <string name="settings_guide_sync_failed">Synchronisierung der Programmübersicht fehlgeschlagen</string>
     <string name="settings_restore_remote_title">Von einem anderen Gerät wiederherstellen</string>
-    <string name="settings_restore_remote_description">Scannen Sie auf einem beliebigen Gerät mit Browser im selben WLAN – Smartphone, Computer oder ein anderer Fernseher – den QR-Code (oder öffnen Sie die URL), geben Sie diese PIN ein, wählen Sie Ihre MyTV-Sicherungsdatei und senden Sie sie. Was wiederhergestellt wird, wählen Sie dann hier.</string>
+    <string name="settings_restore_remote_description">Scannen Sie auf einem beliebigen Gerät mit Browser im selben WLAN – Smartphone, Computer oder ein anderer Fernseher – den QR-Code (oder öffnen Sie die URL), geben Sie diese PIN ein, wählen Sie Ihre MaorTV-Sicherungsdatei und senden Sie sie. Was wiederhergestellt wird, wählen Sie dann hier.</string>
     <string name="settings_try_again">Erneut versuchen</string>
     <string name="settings_new_pin">Mit einer neuen PIN neu starten</string>
     <string name="settings_download_remote_title">Auf einem anderen Gerät herunterladen</string>
@@ -609,7 +609,7 @@
     <string name="settings_catchup_timezone_automatic">Automatisch</string>
     <string name="settings_catchup_timezone_device">Gerät</string>
     <string name="settings_catchup_player_ask">Immer fragen</string>
-    <string name="settings_catchup_player_internal">MyTV-Player</string>
+    <string name="settings_catchup_player_internal">MaorTV-Player</string>
     <string name="settings_catchup_player_external">Externer Player</string>
     <string name="settings_download_folder_title">Download-Ordner auswählen</string>
     <string name="settings_pick_background_title">Hintergrundbild auswählen</string>
@@ -751,9 +751,9 @@
     <string name="settings_sources_ignore_limit">Verbindungslimit ignorieren</string>
     <string name="settings_sources_ignore_limit_on">Verbindungslimit wird ignoriert: Multiview und Aufnahmen können mehr Streams öffnen, als diese Playlist angibt. Ein Stream, den der Anbieter ablehnt, meldet das weiterhin.</string>
     <string name="settings_sources_probe_title">Diese Playlist testen?</string>
-    <string name="settings_sources_probe_warning">Viele Anbieter verraten nie, wie viele Kanäle Sie gleichzeitig sehen dürfen. MyTV findet es deshalb heraus, indem es einige öffnet und beobachtet, welche bestehen bleiben. Alles, was gerade läuft, wird beendet, und das kann bis zu zwei Minuten dauern.</string>
+    <string name="settings_sources_probe_warning">Viele Anbieter verraten nie, wie viele Kanäle Sie gleichzeitig sehen dürfen. MaorTV findet es deshalb heraus, indem es einige öffnet und beobachtet, welche bestehen bleiben. Alles, was gerade läuft, wird beendet, und das kann bis zu zwei Minuten dauern.</string>
     <string name="settings_sources_probe_running">Es wird geprüft, wie viele Kanäle dieser Anbieter erlaubt… (<xliff:g id="current">%1$d</xliff:g> von <xliff:g id="total">%2$d</xliff:g>)</string>
-    <string name="settings_sources_probe_unknown">MyTV konnte nicht ermitteln, wie viele Kanäle dieser Anbieter erlaubt.</string>
+    <string name="settings_sources_probe_unknown">MaorTV konnte nicht ermitteln, wie viele Kanäle dieser Anbieter erlaubt.</string>
     <string name="settings_sources_probe_skip">Überspringen</string>
     <string name="settings_sources_auto_refresh">⟳ <xliff:g id="mode">%1$s</xliff:g></string>
     <string name="settings_sources_default">STANDARD</string>
@@ -1002,7 +1002,7 @@
     <string name="settings_move_category_keep">Auch in „<xliff:g id="name">%1$s</xliff:g>“ behalten</string>
     <string name="settings_move_category_action">Verschieben</string>
     <string name="settings_dns_description">Einen benutzerdefinierten DNS-Server für Domainabfragen verwenden</string>
-    <string name="settings_dns_toggle_description">Alle Domainabfragen von MyTV über einen benutzerdefinierten DNS-Server auflösen.</string>
+    <string name="settings_dns_toggle_description">Alle Domainabfragen von MaorTV über einen benutzerdefinierten DNS-Server auflösen.</string>
     <string name="settings_dns_use_custom">Benutzerdefiniertes DNS verwenden</string>
     <string name="settings_dns_server_missing">Benutzerdefiniertes DNS ist aktiviert, aber es wurde kein Server konfiguriert. Geben Sie eine Serveradresse ein und wählen Sie „Speichern“ oder deaktivieren Sie diese Option.</string>
     <string name="settings_dns_server">DNS-Server</string>
@@ -1048,7 +1048,7 @@
     <string name="settings_live_preroll">Live-Streams vorpuffern</string>
     <string name="settings_live_preroll_description">Legt fest, wie viel Videomaterial vor dem Start eines Live-Senders und nach einem Ruckler erneut vorgepuffert wird. Es handelt sich um eine Menge an Videomaterial, nicht um einen Countdown. Bei „Aus“ startet die Wiedergabe so schnell wie möglich.</string>
     <string name="settings_live_tune_timeout">Sender aufgeben nach</string>
-    <string name="settings_live_tune_timeout_description">Zeigt ein Live-Sender bis dahin kein Bild, hört MyTV auf und sagt Ihnen Bescheid, statt einen schwarzen Bildschirm stehen zu lassen, während nacheinander alle Player durchprobiert werden. „Nie“ probiert weiter, was bei einem vom Anbieter entfernten Sender deutlich über eine Minute dauern kann. Wartezeiten, die Ihr Anbieter selbst verlangt, zählen nicht mit.</string>
+    <string name="settings_live_tune_timeout_description">Zeigt ein Live-Sender bis dahin kein Bild, hört MaorTV auf und sagt Ihnen Bescheid, statt einen schwarzen Bildschirm stehen zu lassen, während nacheinander alle Player durchprobiert werden. „Nie“ probiert weiter, was bei einem vom Anbieter entfernten Sender deutlich über eine Minute dauern kann. Wartezeiten, die Ihr Anbieter selbst verlangt, zählen nicht mit.</string>
     <string name="settings_live_preroll_per_playlist">Pro Playlist vorpuffern</string>
     <string name="settings_live_preroll_per_playlist_description">Überschreibt die obige Einstellung für eine Playlist, während die anderen Playlists schnell starten.</string>
     <string name="settings_live_engine_per_playlist">Player für Live-TV pro Playlist</string>
@@ -1070,7 +1070,7 @@
     <string name="settings_surround_auto_description_mobile">Auto — Dolby/DTS-Surround ausprobieren und automatisch wieder zu Stereo wechseln, wenn der Lautsprecher, die Kopfhörer oder der verbundene Receiver den Ton nicht wiedergeben können. Empfohlen.</string>
     <string name="settings_surround_stereo_description">Nur Stereo — immer in der App dekodieren und reinen 2.0-Ton ausgeben. Verwende diese Option bei TV-Lautsprechern oder einer Stereo-Soundbar oder wenn der Ton dem Bild hinterherhinkt.</string>
     <string name="settings_surround_stereo_description_mobile">Nur Stereo — immer in der App dekodieren und reinen 2.0-Ton ausgeben. Verwende diese Option beim eingebauten Lautsprecher, bei Kopfhörern oder einer Stereo-Soundbar oder wenn der Ton dem Bild hinterherhinkt.</string>
-    <string name="settings_surround_forced_description">Surround — Dolby/DTS an einen echten 5.1/7.1-Receiver ausgeben. Wenn der Ton ausfällt oder ruckelt, wechselt MyTV trotzdem zu Stereo und informiert dich.</string>
+    <string name="settings_surround_forced_description">Surround — Dolby/DTS an einen echten 5.1/7.1-Receiver ausgeben. Wenn der Ton ausfällt oder ruckelt, wechselt MaorTV trotzdem zu Stereo und informiert dich.</string>
     <string name="settings_panel_width">Panelbreite anpassen</string>
     <string name="settings_panel_width_description">Die Kategorie-, Listen- und Vorschau-Panels für Live-TV sowie Filme &amp; Serien in der Größe ändern.</string>
     <string name="settings_vod_layout">Layout für Filme und Serien</string>
@@ -1121,8 +1121,8 @@
     <string name="settings_auto_frame_rate_warning_suffix">Auf diesem Fernseher nicht empfohlen: Vor Android 12 lässt sich die Bildwiederholrate nicht fließend ändern.</string>
     <string name="settings_auto_frame_rate_warning_title">Auf diesem Fernseher nicht empfohlen</string>
     <string name="settings_auto_frame_rate_warning_title_mobile">Auf diesem Gerät nicht empfohlen</string>
-    <string name="settings_auto_frame_rate_warning_description">Auf diesem Gerät läuft Android <xliff:g id="android_version">%1$s</xliff:g>. Vor Android 12 kann der Fernseher MyTV nicht mitteilen, zu welchen Bildwiederholraten er fließend wechseln kann. Daher kann der Bildschirm beim Wechsel der Bildwiederholrate für ein oder zwei Sekunden schwarz werden – manchmal mehr als einmal während einer Sendung.\n\nWir empfehlen, die automatische Bildwiederholrate hier deaktiviert zu lassen. Wenn Ihr Fernseher sauber umschaltet, aktivieren Sie sie und sehen Sie selbst: Sie können die Einstellung jederzeit wieder ändern.</string>
-    <string name="settings_auto_frame_rate_warning_description_mobile">Auf diesem Gerät läuft Android <xliff:g id="android_version">%1$s</xliff:g>. Vor Android 12 kann das Gerät MyTV nicht mitteilen, zu welchen Bildwiederholraten es fließend wechseln kann. Daher kann der Bildschirm beim Wechsel der Bildwiederholrate für ein oder zwei Sekunden schwarz werden – manchmal mehr als einmal während einer Sendung.\n\nWir empfehlen, die automatische Bildwiederholrate hier deaktiviert zu lassen. Wenn Ihr Bildschirm sauber umschaltet, aktivieren Sie sie und sehen Sie selbst: Sie können die Einstellung jederzeit wieder ändern.</string>
+    <string name="settings_auto_frame_rate_warning_description">Auf diesem Gerät läuft Android <xliff:g id="android_version">%1$s</xliff:g>. Vor Android 12 kann der Fernseher MaorTV nicht mitteilen, zu welchen Bildwiederholraten er fließend wechseln kann. Daher kann der Bildschirm beim Wechsel der Bildwiederholrate für ein oder zwei Sekunden schwarz werden – manchmal mehr als einmal während einer Sendung.\n\nWir empfehlen, die automatische Bildwiederholrate hier deaktiviert zu lassen. Wenn Ihr Fernseher sauber umschaltet, aktivieren Sie sie und sehen Sie selbst: Sie können die Einstellung jederzeit wieder ändern.</string>
+    <string name="settings_auto_frame_rate_warning_description_mobile">Auf diesem Gerät läuft Android <xliff:g id="android_version">%1$s</xliff:g>. Vor Android 12 kann das Gerät MaorTV nicht mitteilen, zu welchen Bildwiederholraten es fließend wechseln kann. Daher kann der Bildschirm beim Wechsel der Bildwiederholrate für ein oder zwei Sekunden schwarz werden – manchmal mehr als einmal während einer Sendung.\n\nWir empfehlen, die automatische Bildwiederholrate hier deaktiviert zu lassen. Wenn Ihr Bildschirm sauber umschaltet, aktivieren Sie sie und sehen Sie selbst: Sie können die Einstellung jederzeit wieder ändern.</string>
     <string name="settings_auto_frame_rate_keep_off">Deaktiviert lassen</string>
     <string name="settings_auto_frame_rate_turn_on_anyway">Trotzdem aktivieren</string>
     <string name="settings_language_request_workflow">Möchtest du eine Sprache hinzufügen, die nicht aufgeführt ist? Stelle zuerst eine Sprachanfrage. Ein Maintainer registriert sie und bereitet die Basis-Übersetzungsdateien vor; sobald sie auf Hosted Weblate erscheint, kannst du mit dem Übersetzen beginnen.</string>
@@ -1257,7 +1257,7 @@
     <string name="local_sync_received_items">Empfangene Einträge: <xliff:g id="count">%1$d</xliff:g></string>
     <string name="local_sync_sent">Deine Daten wurden gesendet</string>
     <string name="local_sync_failed">Synchronisierung fehlgeschlagen</string>
-    <string name="local_sync_error_unreachable">Dieses Gerät war nicht erreichbar. Öffne dort MyTV → Mehr → Lokale Synchronisierung und schalte den Synchronisierungsmodus ein. Beide Geräte müssen im selben WLAN sein.</string>
+    <string name="local_sync_error_unreachable">Dieses Gerät war nicht erreichbar. Öffne dort MaorTV → Mehr → Lokale Synchronisierung und schalte den Synchronisierungsmodus ein. Beide Geräte müssen im selben WLAN sein.</string>
     <string name="local_sync_error_unauthorized">Das andere Gerät hat abgelehnt. Vielleicht ist die PIN falsch, oder es hat dieses Gerät vergessen.</string>
     <string name="local_sync_error_bad_payload">Das Empfangene konnte nicht gelesen werden. Falls du ein Passwort verwendet hast, prüfe, ob es auf beiden Geräten gleich ist.</string>
     <string name="local_sync_error_unknown">Etwas ist schiefgelaufen. Versuche es erneut.</string>
@@ -1275,7 +1275,7 @@
     <string name="local_auto_sync_waiting">Warte, bis <xliff:g id="device">%1$s</xliff:g> es erlaubt …</string>
     <string name="local_auto_sync_declined"><xliff:g id="device">%1$s</xliff:g> hat die Auto-Synchronisierung nicht erlaubt.</string>
     <string name="local_auto_sync_accept_title">Auto-Synchronisierung erlauben?</string>
-    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> möchte sich von selbst mit diesem Gerät synchronisieren, wenn MyTV auf beiden geöffnet ist. Es kommt nur herein, was du auf diesem Gerät erlaubst, und jedes der beiden Geräte kann es ausschalten.</string>
+    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> möchte sich von selbst mit diesem Gerät synchronisieren, wenn MaorTV auf beiden geöffnet ist. Es kommt nur herein, was du auf diesem Gerät erlaubst, und jedes der beiden Geräte kann es ausschalten.</string>
     <string name="local_auto_sync_accept">Erlauben</string>
     <string name="local_auto_sync_decline">Nicht erlauben</string>
     <string name="local_auto_sync_what_to_sync">Was dieses Gerät synchronisiert</string>
@@ -1291,7 +1291,7 @@
     <string name="local_auto_sync_turned_off">Auto-Synchronisierung auf <xliff:g id="device">%1$s</xliff:g> ausgeschaltet</string>
     <string name="local_auto_sync_unreachable"><xliff:g id="device">%1$s</xliff:g> nicht erreichbar, neuer Versuch folgt</string>
     <string name="local_auto_sync_listen">Auf Auto-Synchronisierung warten</string>
-    <string name="local_auto_sync_listen_description">An: Gekoppelte Geräte können sich mit diesem synchronisieren, wann immer MyTV hier geöffnet ist. Aus: Nur während der Synchronisierungsmodus an ist.</string>
+    <string name="local_auto_sync_listen_description">An: Gekoppelte Geräte können sich mit diesem synchronisieren, wann immer MaorTV hier geöffnet ist. Aus: Nur während der Synchronisierungsmodus an ist.</string>
     <string name="local_auto_sync_listening">Bereit</string>
     <string name="more_pane_last_backup">Letztes Backup</string>
     <string name="more_pane_encrypted">Verschlüsselt</string>
@@ -1371,8 +1371,8 @@
     <string name="settings_multiview_keep_two">Bei 2 bleiben</string>
     <string name="settings_multiview_use_anyway">Trotzdem verwenden</string>
     <string name="settings_app_icon">App-Symbol</string>
-    <string name="settings_app_icon_summary">Farbe des MyTV-Symbols und -Logos</string>
-    <string name="settings_app_icon_sheet_mobile">Wie MyTV auf deinem Startbildschirm erscheint. Die App startet einmal neu.</string>
+    <string name="settings_app_icon_summary">Farbe des MaorTV-Symbols und -Logos</string>
+    <string name="settings_app_icon_sheet_mobile">Wie MaorTV auf deinem Startbildschirm erscheint. Die App startet einmal neu.</string>
     <string name="settings_brand_accent">Logo in Akzentfarbe</string>
     <string name="app_icon_petrol">Petrol</string>
     <string name="app_icon_sunflower">Sonnenblume</string>
@@ -1383,8 +1383,8 @@
     <string name="app_icon_olive">Oliv</string>
     <string name="app_icon_olive_cream">Oliv auf Creme</string>
     <string name="app_icon_pixel">Pixel</string>
-    <string name="app_icon_restart_title">MyTV neu starten?</string>
-    <string name="app_icon_restart_message">Sie haben ein neues Symbol und Logo gewählt. Die Änderung wird nach einem Neustart von MyTV wirksam.</string>
+    <string name="app_icon_restart_title">MaorTV neu starten?</string>
+    <string name="app_icon_restart_message">Sie haben ein neues Symbol und Logo gewählt. Die Änderung wird nach einem Neustart von MaorTV wirksam.</string>
     <string name="app_icon_restart_now">Jetzt neu starten</string>
     <string name="settings_navigation">Navigation</string>
     <string name="settings_navigation_description">Wie sich das Menü links verhält</string>
@@ -1554,10 +1554,10 @@
     <string name="settings_help_epg_sources">Fügen Sie einen XMLTV-Guide per Link hinzu, aktualisieren oder entfernen Sie ihn. Die Quellen füllen den TV-Guide und die Sendungszeilen in Live-TV.</string>
     <string name="settings_help_guide_days">Wie viele Tage Sendungen der Guide im Voraus speichert. Weniger Tage machen Aktualisierungen schneller und die Datenbank kleiner.</string>
     <string name="settings_help_catchup_timezone">Catch-up spielt Sendungen aus dem Archiv Ihres Anbieters ab. Automatisch verwendet die Zeitzone, die Ihr Anbieter meldet, sonst die Uhr des Fernsehers; wählen Sie einen festen UTC-Versatz, wenn Catch-up trotzdem zur falschen Zeit beginnt. Hier wählen Sie auch den Player für Catch-up.</string>
-    <string name="settings_help_theme">MyTV ist für Dunkel gestaltet. System folgt der Einstellung des Fernsehers, sofern vorhanden; Hell passt zu einem hellen Raum.</string>
+    <string name="settings_help_theme">MaorTV ist für Dunkel gestaltet. System folgt der Einstellung des Fernsehers, sofern vorhanden; Hell passt zu einem hellen Raum.</string>
     <string name="settings_help_accent">Färbt Schaltflächen, das Fokusleuchten, Fortschrittsbalken und Hervorhebungen überall. Wählen Sie eine Vorgabe oder drücken Sie OK für die Palette und einen beliebigen Hex-Code.</string>
     <string name="settings_help_focus">Der Ring um das, was den Fokus hat. Wählen Sie Farbe und Stärke, damit er vom Sofa aus gut zu verfolgen ist.</string>
-    <string name="settings_help_fonts">Die Schrift in ganz MyTV und wie groß Text erscheint. Pop-ups verwenden dieselbe Schrift.</string>
+    <string name="settings_help_fonts">Die Schrift in ganz MaorTV und wie groß Text erscheint. Pop-ups verwenden dieselbe Schrift.</string>
     <string name="settings_help_popup_size">Macht Pop-ups, Menüs und Dialoge insgesamt größer oder kleiner. Nützlich, wenn sie beengt wirken oder zu viel vom Bild verdecken.</string>
     <string name="settings_help_zoom">Skaliert alles auf dem Bildschirm. Größer liest sich aus der Ferne leichter, kleiner zeigt mehr. Unter 85 %% kann TV-Boxen mit wenig Speicher der Speicher ausgehen.</string>
     <string name="settings_help_animations">Eingeschaltet bewegen sich Leisten, Menüs und Fokus fließend. Aus macht jede Änderung sofort.</string>
@@ -1567,13 +1567,13 @@
     <string name="settings_help_vod_layout">Kino zeigt das Bild des fokussierten Titels hinter einem Posterraster. Getrennt zeigt Kategorien, Titel und Details nebeneinander.</string>
     <string name="settings_help_home">Wählen Sie, welche Zeilen die Startseite in welcher Reihenfolge zeigt und wie die Zeile „Gerade angesagt“ aussieht.</string>
     <string name="settings_help_customize">Blenden Sie Kategorien und Einträge aus, die Sie nie ansehen, geben Sie Kategorien eigene Namen und bringen Sie sie in Ihre Reihenfolge. Ausgeblendetes holen Sie hier zurück — nichts geht verloren.</string>
-    <string name="settings_help_app_icon">Das MyTV-Symbol auf dem Startbildschirm des Fernsehers. Der Launcher braucht eventuell einen Moment, bis er die Änderung zeigt.</string>
-    <string name="settings_help_brand_accent">Das MyTV-Logo im Menü, unter „Über“ und in der Einrichtung zeigt sein Play-Dreieck in deiner Akzentfarbe. Das Symbol auf dem Startbildschirm behält seine eigenen Farben.</string>
-    <string name="settings_help_startup">Was MyTV beim Start zeigt: die Startseite, den zuletzt gesehenen Sender, Ihre Favoriten oder einen Sender Ihrer Wahl.</string>
-    <string name="settings_help_check_updates">Sucht jetzt auf GitHub nach einer neueren MyTV-Version und bietet die Installation an. Playlists, Favoriten und Einstellungen bleiben, wie sie sind.</string>
-    <string name="settings_help_update_startup">Sucht bei jedem Start von MyTV nach einer neuen Version und meldet sich, wenn es eine gibt. Ohne Rückfrage wird nichts installiert.</string>
-    <string name="settings_help_auto_start_boot">Öffnet MyTV von selbst, sobald der Fernseher gestartet ist, auf dem unter App-Start gewählten Bildschirm. Android erlaubt einer App das selbstständige Öffnen nur, wenn sie über anderen Apps eingeblendet werden darf; beim Einschalten öffnet sich daher die Seite für diese Berechtigung. Manche Fernseher bieten sie nicht an, dann funktioniert der Autostart dort nicht.</string>
-    <string name="settings_help_auto_start_wake">Öffnet MyTV jedes Mal, wenn der Fernseher aus dem Standby aufwacht – auch wenn er für eine andere App geweckt wurde. Öffnet App-Start einen Sender, startet jedes Aufwachen diesen Stream. Solange dies an ist, läuft ein kleiner Hintergrunddienst mit einer stummen Benachrichtigung. Wie der Autostart beim Einschalten braucht er die Berechtigung, über anderen Apps eingeblendet zu werden.</string>
+    <string name="settings_help_app_icon">Das MaorTV-Symbol auf dem Startbildschirm des Fernsehers. Der Launcher braucht eventuell einen Moment, bis er die Änderung zeigt.</string>
+    <string name="settings_help_brand_accent">Das MaorTV-Logo im Menü, unter „Über“ und in der Einrichtung zeigt sein Play-Dreieck in deiner Akzentfarbe. Das Symbol auf dem Startbildschirm behält seine eigenen Farben.</string>
+    <string name="settings_help_startup">Was MaorTV beim Start zeigt: die Startseite, den zuletzt gesehenen Sender, Ihre Favoriten oder einen Sender Ihrer Wahl.</string>
+    <string name="settings_help_check_updates">Sucht jetzt auf GitHub nach einer neueren MaorTV-Version und bietet die Installation an. Playlists, Favoriten und Einstellungen bleiben, wie sie sind.</string>
+    <string name="settings_help_update_startup">Sucht bei jedem Start von MaorTV nach einer neuen Version und meldet sich, wenn es eine gibt. Ohne Rückfrage wird nichts installiert.</string>
+    <string name="settings_help_auto_start_boot">Öffnet MaorTV von selbst, sobald der Fernseher gestartet ist, auf dem unter App-Start gewählten Bildschirm. Android erlaubt einer App das selbstständige Öffnen nur, wenn sie über anderen Apps eingeblendet werden darf; beim Einschalten öffnet sich daher die Seite für diese Berechtigung. Manche Fernseher bieten sie nicht an, dann funktioniert der Autostart dort nicht.</string>
+    <string name="settings_help_auto_start_wake">Öffnet MaorTV jedes Mal, wenn der Fernseher aus dem Standby aufwacht – auch wenn er für eine andere App geweckt wurde. Öffnet App-Start einen Sender, startet jedes Aufwachen diesen Stream. Solange dies an ist, läuft ein kleiner Hintergrunddienst mit einer stummen Benachrichtigung. Wie der Autostart beim Einschalten braucht er die Berechtigung, über anderen Apps eingeblendet zu werden.</string>
     <string name="settings_help_dns">Löst die Adressen Ihres Anbieters über einen DNS-Server Ihrer Wahl statt über den Ihres Netzes auf — hilfreich, wenn Ihr Netz sie sperrt oder umleitet.</string>
     <string name="settings_help_live_engine">ExoPlayer öffnet Sender viel schneller und kann als einziger Live-Untertitel. mpv spielt Sender, die ExoPlayer nicht schafft, auch manche ungewöhnliche Tonspur. Die kombinierten Optionen versuchen den anderen Player, wenn der erste scheitert.</string>
     <string name="settings_help_hw">Nutzt den Hardware-Decoder des Fernsehers: flüssiges 4K und weniger Wärme. Schalten Sie ihn nur aus, wenn Streams ruckeln oder Blöcke zeigen; dann übernimmt der Software-Decoder.</string>
@@ -1588,7 +1588,7 @@
     <string name="settings_help_timeshift_window">Wie weit „Live-TV pausieren und zurückspulen“ bei einem Sender ohne Catch-up zurückgehen kann. Länger hält mehr vom Sender im Speicher dieses Geräts.</string>
     <string name="settings_help_resume">Fragen bietet Fortsetzen oder Von vorn an, wenn ein Film oder eine Folge eine gespeicherte Position hat. Immer fortsetzen macht dort weiter, wo Sie aufgehört haben; Nie fortsetzen beginnt von vorn.</string>
     <string name="settings_help_mini">Der kleine Player, der einen Sender in einer Ecke weiterlaufen lässt, während Sie stöbern. Wählen Sie Größe und Ecke.</string>
-    <string name="settings_help_pip">Drücken Sie Home oder öffnen Sie eine andere App, während ein Video im Vollbild oder im Mini-Player läuft, und es spielt in einem kleinen Fenster über dem Rest des Fernsehers weiter. Öffnen Sie MyTV erneut, um es wieder im Vollbild zu sehen; schließen Sie das Fenster, um die Wiedergabe zu beenden. Multiview bleibt in MyTV.</string>
+    <string name="settings_help_pip">Drücken Sie Home oder öffnen Sie eine andere App, während ein Video im Vollbild oder im Mini-Player läuft, und es spielt in einem kleinen Fenster über dem Rest des Fernsehers weiter. Öffnen Sie MaorTV erneut, um es wieder im Vollbild zu sehen; schließen Sie das Fenster, um die Wiedergabe zu beenden. Multiview bleibt in MaorTV.</string>
     <string name="settings_key_palette">Palette</string>
     <string name="settings_live_preview_note">Änderungen erscheinen hier schon beim Durchgehen, bevor Sie die Zeile verlassen.</string>
     <string name="settings_synced_at">Synchronisiert <xliff:g id="when">%1$s</xliff:g></string>
@@ -1599,8 +1599,8 @@
     <string name="settings_profile_add">Profil hinzufügen</string>
     <string name="settings_profile_add_line">Eine Person mit eigenen Favoriten, eigenem Verlauf und eigenen Einstellungen</string>
     <plurals name="settings_help_language">
-        <item quantity="one">Die Sprache aller Menüs und Meldungen in MyTV. <xliff:g id="count">%1$d</xliff:g> Sprache; folgt der Sprache des Fernsehers, bis Sie eine wählen.</item>
-        <item quantity="other">Die Sprache aller Menüs und Meldungen in MyTV. <xliff:g id="count">%1$d</xliff:g> Sprachen; folgt der Sprache des Fernsehers, bis Sie eine wählen.</item>
+        <item quantity="one">Die Sprache aller Menüs und Meldungen in MaorTV. <xliff:g id="count">%1$d</xliff:g> Sprache; folgt der Sprache des Fernsehers, bis Sie eine wählen.</item>
+        <item quantity="other">Die Sprache aller Menüs und Meldungen in MaorTV. <xliff:g id="count">%1$d</xliff:g> Sprachen; folgt der Sprache des Fernsehers, bis Sie eine wählen.</item>
     </plurals>
     <plurals name="settings_profile_count">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> Profil</item>
@@ -1637,8 +1637,8 @@
     <string name="settings_home_show_row">Diese Zeile einblenden</string>
     <string name="settings_home_move_row">Verschieben (▲ ▼, dann OK)</string>
     <string name="settings_line_remote_shortcuts_on">Aus behält Ihre Belegungen</string>
-    <string name="settings_language_system_help">MyTV folgt der Sprache des Fernsehers (derzeit <xliff:g id="language">%1$s</xliff:g>). Wählen Sie unten eine Sprache, um sie nur in MyTV zu verwenden.</string>
-    <string name="settings_language_pick_help"><xliff:g id="language">%1$s</xliff:g> in MyTV verwenden, unabhängig von der Sprache des Fernsehers.</string>
+    <string name="settings_language_system_help">MaorTV folgt der Sprache des Fernsehers (derzeit <xliff:g id="language">%1$s</xliff:g>). Wählen Sie unten eine Sprache, um sie nur in MaorTV zu verwenden.</string>
+    <string name="settings_language_pick_help"><xliff:g id="language">%1$s</xliff:g> in MaorTV verwenden, unabhängig von der Sprache des Fernsehers.</string>
     <string name="settings_key_use">Verwenden</string>
     <string name="settings_line_metadata_source">Woher die Details zu Filmen &amp; Serien kommen</string>
     <string name="settings_line_metadata_language">Handlungen, Genres und Titel von TMDB</string>
@@ -1688,7 +1688,7 @@
     <string name="settings_line_glass_bg">Hintergrund, Bildwirkung, Glas</string>
     <string name="settings_bg_background">Hintergrund</string>
     <string name="settings_line_bg_background">Was hinter jedem Bildschirm liegt</string>
-    <string name="settings_help_bg_background">Stage zeigt die eigenen sanften Farben von MyTV. Bild zeigt ein eigenes Bild hinter jedem Bildschirm. Schlicht ist eine flache dunkle Fläche.</string>
+    <string name="settings_help_bg_background">Stage zeigt die eigenen sanften Farben von MaorTV. Bild zeigt ein eigenes Bild hinter jedem Bildschirm. Schlicht ist eine flache dunkle Fläche.</string>
     <string name="settings_bg_stage">Stage</string>
     <string name="settings_bg_picture">Bild</string>
     <string name="settings_bg_plain">Schlicht</string>

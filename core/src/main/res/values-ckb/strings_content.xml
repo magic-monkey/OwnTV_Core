@@ -30,7 +30,7 @@
     <string name="content_genre_scifi">خەیاڵی زانستی</string>
     <string name="content_genre_series">زنجیرەکان</string>
     <string name="content_genre_sport">وەرزش</string>
-    <string name="content_exit_owntv">دەرچوون لە MyTV؟</string>
+    <string name="content_exit_owntv">دەرچوون لە MaorTV؟</string>
     <string name="content_exit_confirmation">دڵنیایت دەتەوێت ئەپەکە دابخەیت؟</string>
     <string name="content_restore_incomplete_title">گەڕاندنەوەیەک تەواو نەبوو</string>
     <string name="content_restore_incomplete_message">ئەپەکە لە کاتی گەڕاندنەوەی <xliff:g id="description">%1$s</xliff:g> داخرا، بۆیە لەوانەیە هەندێکی نەمابێت. هیچ شتێک نەسڕایەوە — هەمان گەڕاندنەوە دووبارە بکەرەوە لە ڕێکخستنەکان → پاشەکەوت &amp; گەڕاندنەوە بۆ پڕکردنەوەی ئەوەی ماوە.</string>
@@ -178,7 +178,7 @@
     <string name="content_storage_choose_folder">بوخچەیەکی تر هەڵبژێرە…</string>
     <string name="content_storage_chosen_folder">بوخچەی هەڵبژێردراو</string>
     <string name="content_storage_folder_lost">ئەو بوخچەیە چیتر بەردەست نییە. دووبارە هەڵیبژێرەوە، یان یەکێکی تر هەڵبژێرە.</string>
-    <string name="content_storage_folder_fallback">بوخچەی داگرتنەکەت ئێستا بەردەست نییە، بۆیە داگرتنەکان لە بوخچەی تایبەتی MyTV پاشەکەوت دەکرێن تا دەگەڕێتەوە.</string>
+    <string name="content_storage_folder_fallback">بوخچەی داگرتنەکەت ئێستا بەردەست نییە، بۆیە داگرتنەکان لە بوخچەی تایبەتی MaorTV پاشەکەوت دەکرێن تا دەگەڕێتەوە.</string>
     <string name="content_downloads_queued">لە ڕیزدا…</string>
     <string name="content_downloads_failed_group">شکستخواردوو</string>
     <string name="content_downloads_play">پەخشکردن</string>
@@ -274,7 +274,7 @@
     <string name="content_epg_favourite">دڵخواز</string>
     <string name="content_epg_unfavourite">لابردن لە دڵخواز</string>
     <string name="content_epg_player_choice_description">لە ڕێکخستنەکان › Catch-up هەڵبژاردنێکی هەمیشەیی دابنێ.</string>
-    <string name="content_epg_own_player">لێدەری MyTV</string>
+    <string name="content_epg_own_player">لێدەری MaorTV</string>
     <string name="content_epg_external_player">لێدەری دەرەکی</string>
     <string name="content_epg_time_offset">جیاوازی کاتی EPG</string>
     <string name="content_epg_shift_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="minutes">%2$s</xliff:g> خولەک</string>

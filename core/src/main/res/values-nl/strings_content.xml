@@ -30,7 +30,7 @@
     <string name="content_genre_scifi">Sci-Fi</string>
     <string name="content_genre_series">Series</string>
     <string name="content_genre_sport">Sport</string>
-    <string name="content_exit_owntv">MyTV afsluiten?</string>
+    <string name="content_exit_owntv">MaorTV afsluiten?</string>
     <string name="content_exit_confirmation">Weet je zeker dat je de app wilt sluiten?</string>
     <string name="content_restore_incomplete_title">Een herstelbewerking is niet voltooid</string>
     <string name="content_restore_incomplete_message">De app is gesloten tijdens het herstellen van <xliff:g id="description">%1$s</xliff:g>, waardoor er mogelijk een deel ontbreekt. Er is niets verwijderd — voer dezelfde herstelbewerking opnieuw uit via Instellingen → Back-up en herstellen om de rest aan te vullen.</string>
@@ -178,7 +178,7 @@
     <string name="content_storage_choose_folder">Andere map kiezen…</string>
     <string name="content_storage_chosen_folder">Gekozen map</string>
     <string name="content_storage_folder_lost">Die map is niet meer beschikbaar. Kies de map opnieuw of selecteer een andere.</string>
-    <string name="content_storage_folder_fallback">Je downloadmap is nu niet beschikbaar, dus downloads worden in de eigen map van MyTV opgeslagen tot hij terug is.</string>
+    <string name="content_storage_folder_fallback">Je downloadmap is nu niet beschikbaar, dus downloads worden in de eigen map van MaorTV opgeslagen tot hij terug is.</string>
     <string name="content_downloads_queued">In wachtrij…</string>
     <string name="content_downloads_failed_group">Mislukt</string>
     <string name="content_downloads_play">Afspelen</string>
@@ -274,7 +274,7 @@
     <string name="content_epg_favourite">Favoriet maken</string>
     <string name="content_epg_unfavourite">Uit favorieten verwijderen</string>
     <string name="content_epg_player_choice_description">Stel een permanente keuze in via Instellingen › Terugkijken.</string>
-    <string name="content_epg_own_player">MyTV-speler</string>
+    <string name="content_epg_own_player">MaorTV-speler</string>
     <string name="content_epg_external_player">Externe speler</string>
     <string name="content_epg_time_offset">EPG-tijdverschuiving</string>
     <string name="content_epg_shift_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="minutes">%2$s</xliff:g>m</string>

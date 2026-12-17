@@ -1,4 +1,4 @@
-"""Writes the MyTV in-app brand vectors: the M mark (per theme) and the "My"/"TV" wordmark.
+"""Writes the MaorTV in-app brand vectors: the M mark (per theme) and the "My"/"TV" wordmark.
 
 Companion to render_mtv.py, which owns the launcher-facing art (mipmap foregrounds, banners,
 monochrome layer). This script owns what the app draws *inside* the UI:
@@ -14,7 +14,7 @@ The owntv_ file names stay: core's AppIcon enum and the adaptive-icon XMLs refer
 name, so only the artwork inside changes.
 
     python tools/brand/make_inapp_brand.py --out core/src/main/res \
-        --font ../mytv/app/src/main/res/font/plus_jakarta_sans_variable.ttf
+        --font <app>/app/src/main/res/font/plus_jakarta_sans_variable.ttf
 """
 import argparse
 import math
@@ -55,7 +55,7 @@ HEADER = ('<?xml version="1.0" encoding="utf-8"?>\n'
 # 182-unit viewport; matching that keeps the lockup the size it was.
 CAP = 178.0
 TRACKING_EM = -0.025
-PARTS = (('owntv_wordmark_my', 'My'), ('owntv_wordmark_tv', 'TV'))
+PARTS = (('owntv_wordmark_my', 'Maor'), ('owntv_wordmark_tv', 'TV'))
 
 
 def f(v):

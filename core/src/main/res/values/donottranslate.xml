@@ -5,7 +5,7 @@
   from translation export. Keep them here, not in strings*.xml.
 -->
 <resources>
-    <string name="app_name" translatable="false">MyTV</string>
+    <string name="app_name" translatable="false">MaorTV</string>
     <string name="settings_player_exoplayer" translatable="false">ExoPlayer</string>
     <string name="settings_player_mpv" translatable="false">mpv</string>
     <string name="settings_degree_celsius" translatable="false">°C</string>

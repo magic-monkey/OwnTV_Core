@@ -31,7 +31,7 @@
     <string name="settings_static">स्थिर</string>
     <string name="settings_dynamic">डायनेमिक</string>
     <string name="settings_use_proxy">प्रॉक्सी का उपयोग करें</string>
-    <string name="settings_proxy_description">MyTV का पूरा ट्रैफ़िक और प्लेबैक HTTP प्रॉक्सी के माध्यम से भेजें।</string>
+    <string name="settings_proxy_description">MaorTV का पूरा ट्रैफ़िक और प्लेबैक HTTP प्रॉक्सी के माध्यम से भेजें।</string>
     <string name="settings_host">होस्ट</string>
     <string name="settings_proxy_host_hint">proxy.example.com</string>
     <string name="settings_port">पोर्ट</string>
@@ -146,15 +146,15 @@
         <item quantity="other"><xliff:g id="remaining">%1$d</xliff:g> / <xliff:g id="limit">%2$d</xliff:g> शेष</item>
     </plurals>
     <string name="settings_metadata_active_source">सक्रिय स्रोत</string>
-    <string name="settings_metadata_shared_worker_description">MyTV Worker · कोई सेटअप नहीं</string>
+    <string name="settings_metadata_shared_worker_description">MaorTV Worker · कोई सेटअप नहीं</string>
     <string name="settings_metadata_connection">कनेक्शन</string>
     <string name="settings_metadata_remote_advanced">उन्नत TMDB जानकारी लें</string>
     <string name="settings_metadata_remote_advanced_description">साझा डिफ़ॉल्ट के बजाय अपनी TMDB API कुंजी या स्वयं होस्ट किया गया Worker इस्तेमाल करें।</string>
     <string name="settings_metadata_key_label">कुंजी</string>
     <string name="settings_metadata_server_label">सर्वर</string>
     <string name="settings_metadata_clear_advanced_title">अपनी कुंजी का उपयोग बंद करें?</string>
-    <string name="settings_metadata_clear_advanced_message">आपकी TMDB API कुंजी और आपके सर्वर का पता इस डिवाइस से हटा दिया जाएगा, और MyTV अपने दैनिक हिस्से वाली अंतर्निहित साझा सेवा पर लौट आएगा।</string>
-    <string name="settings_metadata_fair_share">अंतर्निहित मेटाडेटा सेवा MyTV का उपयोग करने वाले सभी लोगों के बीच साझा है, इसलिए हर डिवाइस को हर दिन अपना हिस्सा मिलता है। हिस्सा खत्म होने पर पोस्टर और विवरण तब तक रुक जाते हैं जब तक वह फिर से न भर जाए — आपकी अपनी प्लेलिस्ट की जानकारी सामान्य रूप से काम करती रहती है। अपनी TMDB API कुंजी या सर्वर जोड़ने पर यह सीमा हट जाती है: यह मुफ़्त है, और निजी कुंजी पर व्यावहारिक रूप से कोई सीमा नहीं है।</string>
+    <string name="settings_metadata_clear_advanced_message">आपकी TMDB API कुंजी और आपके सर्वर का पता इस डिवाइस से हटा दिया जाएगा, और MaorTV अपने दैनिक हिस्से वाली अंतर्निहित साझा सेवा पर लौट आएगा।</string>
+    <string name="settings_metadata_fair_share">अंतर्निहित मेटाडेटा सेवा MaorTV का उपयोग करने वाले सभी लोगों के बीच साझा है, इसलिए हर डिवाइस को हर दिन अपना हिस्सा मिलता है। हिस्सा खत्म होने पर पोस्टर और विवरण तब तक रुक जाते हैं जब तक वह फिर से न भर जाए — आपकी अपनी प्लेलिस्ट की जानकारी सामान्य रूप से काम करती रहती है। अपनी TMDB API कुंजी या सर्वर जोड़ने पर यह सीमा हट जाती है: यह मुफ़्त है, और निजी कुंजी पर व्यावहारिक रूप से कोई सीमा नहीं है।</string>
     <string name="settings_metadata_limit_reached">आज का मेटाडेटा हिस्सा खत्म हो गया — यह सीमा हटाने के लिए सेटिंग्स → मेटाडेटा में अपनी TMDB कुंजी जोड़ें।</string>
     <string name="settings_metadata_language">मेटाडेटा की भाषा</string>
     <string name="settings_metadata_language_description">TMDB से आने वाले कथानक, शैली और शीर्षक की भाषा। जिन फ़ील्ड का TMDB ने अनुवाद नहीं किया है वे अंग्रेज़ी में रहेंगे। विवरण हर भाषा के लिए अलग कैश होते हैं, इसलिए वापस बदलना तुरंत होता है।</string>
@@ -257,9 +257,9 @@
     <string name="settings_audio_passthrough">Dolby और DTS पासथ्रू</string>
     <string name="settings_audio_passthrough_description">चालू: जब टीवी, साउंडबार या रिसीवर बताता है कि वह इन्हें चला सकता है, तो Dolby और DTS बिना डिकोड किए भेजे जाते हैं (ExoPlayer)। बंद: ऐप इन्हें डिकोड करता है, और जहाँ सराउंड साउंड अनुमति दे वहाँ सराउंड ही रहता है। mpv हमेशा डिकोड करता है। नाइट मोड या वॉल्यूम समतलन चालू रहने पर इस्तेमाल नहीं होता।</string>
     <string name="settings_ffmpeg_audio">ExoPlayer के लिए FFmpeg ऑडियो</string>
-    <string name="settings_ffmpeg_audio_description">चालू: ExoPlayer वह आवाज़ भी डिकोड कर सकता है जिसके लिए डिवाइस में डिकोडर नहीं है, जैसे DTS, TrueHD या MP2। डिवाइस के अपने डिकोडर अब भी पहले आते हैं। बंद: ExoPlayer सिर्फ़ डिवाइस के डिकोडर इस्तेमाल करता है। mpv हमेशा FFmpeg से डिकोड करता है। इसे बदलने पर MyTV रीस्टार्ट होता है।</string>
+    <string name="settings_ffmpeg_audio_description">चालू: ExoPlayer वह आवाज़ भी डिकोड कर सकता है जिसके लिए डिवाइस में डिकोडर नहीं है, जैसे DTS, TrueHD या MP2। डिवाइस के अपने डिकोडर अब भी पहले आते हैं। बंद: ExoPlayer सिर्फ़ डिवाइस के डिकोडर इस्तेमाल करता है। mpv हमेशा FFmpeg से डिकोड करता है। इसे बदलने पर MaorTV रीस्टार्ट होता है।</string>
     <string name="settings_line_ffmpeg_audio">उस आवाज़ के लिए जिसे डिवाइस डिकोड नहीं कर सकता</string>
-    <string name="settings_ffmpeg_audio_restart_message">MyTV रीस्टार्ट होने के बाद ऑडियो डिकोडर बदल जाएगा।</string>
+    <string name="settings_ffmpeg_audio_restart_message">MaorTV रीस्टार्ट होने के बाद ऑडियो डिकोडर बदल जाएगा।</string>
     <string name="settings_night_mode">नाइट मोड</string>
     <string name="settings_night_mode_description">तेज़ दृश्यों को धीमा और धीमे संवादों को तेज़ करता है, ताकि कम आवाज़ में देखा जा सके।</string>
     <string name="settings_volume_leveling">वॉल्यूम समतलन</string>
@@ -285,15 +285,15 @@
     <string name="settings_player_zoom">प्लेयर ज़ूम</string>
     <string name="settings_app_group">ऐप</string>
     <string name="settings_app_startup">ऐप शुरू होने पर</string>
-    <string name="settings_app_startup_description">शुरू होने पर MyTV क्या खोलेगा</string>
+    <string name="settings_app_startup_description">शुरू होने पर MaorTV क्या खोलेगा</string>
     <string name="settings_check_updates">अपडेट जाँचें</string>
     <string name="settings_check_updates_description">GitHub Releases से नवीनतम संस्करण प्राप्त करें</string>
     <string name="settings_update_startup">शुरू होने पर अपडेट जाँचें</string>
     <string name="settings_update_startup_description">ऐप खुलने पर नया संस्करण खोजें</string>
     <string name="settings_auto_start_boot">चालू होने पर अपने-आप शुरू करें</string>
-    <string name="settings_auto_start_boot_description">टीवी चालू होने पर MyTV खोलें</string>
+    <string name="settings_auto_start_boot_description">टीवी चालू होने पर MaorTV खोलें</string>
     <string name="settings_auto_start_wake">जागने पर अपने-आप शुरू करें</string>
-    <string name="settings_auto_start_wake_description">टीवी के स्लीप से जागने पर MyTV खोलें</string>
+    <string name="settings_auto_start_wake_description">टीवी के स्लीप से जागने पर MaorTV खोलें</string>
     <string name="settings_auto_start_needs_overlay">“दूसरे ऐप्लिकेशन के ऊपर दिखाएं” ज़रूरी है</string>
     <string name="settings_about">परिचय</string>
     <string name="settings_live_latency">लाइव विलंबता</string>
@@ -510,7 +510,7 @@
     <string name="settings_open_subtitles_api_key">OpenSubtitles ऐप्लिकेशन API कुंजी</string>
     <string name="settings_worker_server_url">Worker / सर्वर URL</string>
     <string name="settings_shared">साझा</string>
-    <string name="settings_open_subtitles_access_priority">MyTV की साझा Worker सेवा उपयोग करने के लिए दोनों खाली छोड़ें। कस्टम Worker URL को सीधी API कुंजी पर प्राथमिकता मिलती है। खाता सत्र हर प्रोफ़ाइल के लिए अलग रहते हैं।</string>
+    <string name="settings_open_subtitles_access_priority">MaorTV की साझा Worker सेवा उपयोग करने के लिए दोनों खाली छोड़ें। कस्टम Worker URL को सीधी API कुंजी पर प्राथमिकता मिलती है। खाता सत्र हर प्रोफ़ाइल के लिए अलग रहते हैं।</string>
     <string name="settings_remove_custom_access">कस्टम एक्सेस हटाएँ</string>
     <string name="settings_preferred_audio_language">पसंदीदा ऑडियो भाषा</string>
     <string name="settings_audio_sync">ऑडियो सिंक</string>
@@ -594,7 +594,7 @@
     <string name="settings_guide_synced">टीवी गाइड सिंक हो गया</string>
     <string name="settings_guide_sync_failed">टीवी गाइड सिंक नहीं हो सका</string>
     <string name="settings_restore_remote_title">किसी दूसरे डिवाइस से रीस्टोर करें</string>
-    <string name="settings_restore_remote_description">उसी वाई-फ़ाई पर ब्राउज़र वाले किसी भी डिवाइस — फ़ोन, कंप्यूटर या दूसरा टीवी — पर QR स्कैन करें (या URL खोलें), यह PIN डालें, अपनी MyTV बैकअप फ़ाइल चुनें और भेजें। फिर यहाँ चुनें कि क्या वापस लाना है।</string>
+    <string name="settings_restore_remote_description">उसी वाई-फ़ाई पर ब्राउज़र वाले किसी भी डिवाइस — फ़ोन, कंप्यूटर या दूसरा टीवी — पर QR स्कैन करें (या URL खोलें), यह PIN डालें, अपनी MaorTV बैकअप फ़ाइल चुनें और भेजें। फिर यहाँ चुनें कि क्या वापस लाना है।</string>
     <string name="settings_try_again">फिर कोशिश करें</string>
     <string name="settings_new_pin">नए PIN के साथ फिर से शुरू करें</string>
     <string name="settings_download_remote_title">किसी दूसरे डिवाइस पर डाउनलोड करें</string>
@@ -609,7 +609,7 @@
     <string name="settings_catchup_timezone_automatic">अपने-आप</string>
     <string name="settings_catchup_timezone_device">डिवाइस</string>
     <string name="settings_catchup_player_ask">हमेशा पूछें</string>
-    <string name="settings_catchup_player_internal">MyTV प्लेयर</string>
+    <string name="settings_catchup_player_internal">MaorTV प्लेयर</string>
     <string name="settings_catchup_player_external">बाहरी प्लेयर</string>
     <string name="settings_download_folder_title">डाउनलोड फ़ोल्डर चुनें</string>
     <string name="settings_pick_background_title">पृष्ठभूमि चित्र चुनें</string>
@@ -751,9 +751,9 @@
     <string name="settings_sources_ignore_limit">कनेक्शन सीमा अनदेखी करें</string>
     <string name="settings_sources_ignore_limit_on">कनेक्शन सीमा अनदेखी की जा रही है: मल्टीव्यू और रिकॉर्डिंग इस प्लेलिस्ट की बताई संख्या से ज़्यादा स्ट्रीम खोल सकते हैं। प्रदाता किसी स्ट्रीम को मना करे तो यह पहले की तरह बताया जाएगा।</string>
     <string name="settings_sources_probe_title">इस प्लेलिस्ट की जाँच करें?</string>
-    <string name="settings_sources_probe_warning">कई प्रदाता कभी नहीं बताते कि आप एक साथ कितने चैनल देख सकते हैं, इसलिए MyTV कुछ चैनल खोलकर और यह देखकर पता लगाता है कि कौन से चलते रहते हैं। अभी जो कुछ चल रहा है वह रुक जाएगा, और इसमें दो मिनट तक लग सकते हैं।</string>
+    <string name="settings_sources_probe_warning">कई प्रदाता कभी नहीं बताते कि आप एक साथ कितने चैनल देख सकते हैं, इसलिए MaorTV कुछ चैनल खोलकर और यह देखकर पता लगाता है कि कौन से चलते रहते हैं। अभी जो कुछ चल रहा है वह रुक जाएगा, और इसमें दो मिनट तक लग सकते हैं।</string>
     <string name="settings_sources_probe_running">जाँचा जा रहा है कि यह प्रदाता कितने चैनलों की अनुमति देता है… (<xliff:g id="total">%2$d</xliff:g> में से <xliff:g id="current">%1$d</xliff:g>)</string>
-    <string name="settings_sources_probe_unknown">MyTV यह पता नहीं लगा सका कि यह प्रदाता कितने चैनलों की अनुमति देता है।</string>
+    <string name="settings_sources_probe_unknown">MaorTV यह पता नहीं लगा सका कि यह प्रदाता कितने चैनलों की अनुमति देता है।</string>
     <string name="settings_sources_probe_skip">छोड़ें</string>
     <string name="settings_sources_auto_refresh">⟳ <xliff:g id="mode">%1$s</xliff:g></string>
     <string name="settings_sources_default">डिफ़ॉल्ट</string>
@@ -1002,7 +1002,7 @@
     <string name="settings_move_category_keep">“<xliff:g id="name">%1$s</xliff:g>” में भी रखें</string>
     <string name="settings_move_category_action">ले जाएँ</string>
     <string name="settings_dns_description">डोमेन लुकअप के लिए कस्टम DNS सर्वर इस्तेमाल करें</string>
-    <string name="settings_dns_toggle_description">MyTV के सभी डोमेन लुकअप कस्टम DNS सर्वर के ज़रिए हल करें।</string>
+    <string name="settings_dns_toggle_description">MaorTV के सभी डोमेन लुकअप कस्टम DNS सर्वर के ज़रिए हल करें।</string>
     <string name="settings_dns_use_custom">कस्टम DNS इस्तेमाल करें</string>
     <string name="settings_dns_server_missing">कस्टम DNS चालू है, लेकिन कोई सर्वर कॉन्फ़िगर नहीं है। सर्वर पता दर्ज करके सहेजें चुनें या इसे बंद करें।</string>
     <string name="settings_dns_server">DNS सर्वर</string>
@@ -1048,7 +1048,7 @@
     <string name="settings_live_preroll">लाइव स्ट्रीम पहले से बफ़र करें</string>
     <string name="settings_live_preroll_description">लाइव चैनल चलना शुरू करने से पहले इतना वीडियो इकट्ठा करें, और अटकने के बाद फिर से। यह वीडियो की मात्रा है, कोई काउंटडाउन नहीं। बंद रखने पर सबसे तेज़ शुरुआत संभव होती है।</string>
     <string name="settings_live_tune_timeout">चैनल छोड़ने का समय</string>
-    <string name="settings_live_tune_timeout_description">अगर इस समय तक किसी लाइव चैनल पर तस्वीर नहीं आई, तो MyTV कोशिश करना बंद कर देगा और आपको बता देगा — अपने सारे प्लेयर एक-एक करके आज़माते हुए काली स्क्रीन छोड़ने के बजाय। “कभी नहीं” चुनने पर कोशिश चलती रहती है, और आपके प्रदाता द्वारा हटाए गए चैनल पर इसमें एक मिनट से भी ज़्यादा लग सकता है। प्रदाता खुद जो इंतज़ार माँगता है, वह इसमें नहीं गिना जाता।</string>
+    <string name="settings_live_tune_timeout_description">अगर इस समय तक किसी लाइव चैनल पर तस्वीर नहीं आई, तो MaorTV कोशिश करना बंद कर देगा और आपको बता देगा — अपने सारे प्लेयर एक-एक करके आज़माते हुए काली स्क्रीन छोड़ने के बजाय। “कभी नहीं” चुनने पर कोशिश चलती रहती है, और आपके प्रदाता द्वारा हटाए गए चैनल पर इसमें एक मिनट से भी ज़्यादा लग सकता है। प्रदाता खुद जो इंतज़ार माँगता है, वह इसमें नहीं गिना जाता।</string>
     <string name="settings_live_preroll_per_playlist">प्रति प्लेलिस्ट पहले से बफ़र करें</string>
     <string name="settings_live_preroll_per_playlist_description">ऊपर वाली सेटिंग को एक प्लेलिस्ट के लिए अलग से सेट करें, जबकि बाकी प्लेलिस्ट तेज़ बनी रहें।</string>
     <string name="settings_live_engine_per_playlist">हर प्लेलिस्ट के लिए लाइव टीवी का प्लेयर</string>
@@ -1070,7 +1070,7 @@
     <string name="settings_surround_auto_description_mobile">ऑटो — Dolby/DTS सराउंड आज़माता है, और अगर स्पीकर, हेडफ़ोन या जुड़ा हुआ रिसीवर उसे नहीं चला पाता तो अपने आप स्टीरियो पर लौट आता है। अनुशंसित।</string>
     <string name="settings_surround_stereo_description">केवल स्टीरियो — हमेशा ऐप में डिकोड करता है और सादा 2.0 ऑडियो भेजता है। इसे टीवी स्पीकर या स्टीरियो साउंडबार पर इस्तेमाल करें, या अगर ऑडियो वीडियो से पीछे रह जाता है।</string>
     <string name="settings_surround_stereo_description_mobile">केवल स्टीरियो — हमेशा ऐप में डिकोड करता है और सादा 2.0 ऑडियो भेजता है। इसे बिल्ट-इन स्पीकर, हेडफ़ोन या स्टीरियो साउंडबार के लिए इस्तेमाल करें, या अगर ऑडियो वीडियो से पीछे रह जाता है।</string>
-    <string name="settings_surround_forced_description">सराउंड — Dolby/DTS को असली 5.1/7.1 रिसीवर पर भेजता है। अगर आवाज़ बंद हो जाए या अटक जाए, तो MyTV फिर भी स्टीरियो पर लौट आता है और आपको बता देता है।</string>
+    <string name="settings_surround_forced_description">सराउंड — Dolby/DTS को असली 5.1/7.1 रिसीवर पर भेजता है। अगर आवाज़ बंद हो जाए या अटक जाए, तो MaorTV फिर भी स्टीरियो पर लौट आता है और आपको बता देता है।</string>
     <string name="settings_panel_width">पैनल चौड़ाई समायोजन</string>
     <string name="settings_panel_width_description">लाइव टीवी, फ़िल्मों और सीरीज़ में श्रेणी, सूची और पूर्वावलोकन पैनल का आकार बदलें।</string>
     <string name="settings_vod_layout">फ़िल्में और सीरीज़ का लेआउट</string>
@@ -1121,8 +1121,8 @@
     <string name="settings_auto_frame_rate_warning_suffix">इस टीवी पर अनुशंसित नहीं: Android 12 से नीचे रेट सुचारू रूप से नहीं बदला जा सकता।</string>
     <string name="settings_auto_frame_rate_warning_title">इस टीवी पर अनुशंसित नहीं</string>
     <string name="settings_auto_frame_rate_warning_title_mobile">इस डिवाइस पर अनुशंसित नहीं</string>
-    <string name="settings_auto_frame_rate_warning_description">यह डिवाइस Android <xliff:g id="android_version">%1$s</xliff:g> पर चलता है। Android 12 से नीचे टीवी MyTV को यह नहीं बता सकता कि वह किन रिफ़्रेश रेटों पर सुचारू रूप से स्विच कर सकता है, इसलिए रेट बदलने पर स्क्रीन एक-दो सेकंड के लिए काली हो सकती है — कभी-कभी कार्यक्रम के दौरान एक से अधिक बार।\n\nहम यहाँ Auto frame rate बंद रखने की अनुशंसा करते हैं। अगर आपका टीवी बिना किसी समस्या के स्विच करता है, तो इसे चालू करके देखें: आप इसे कभी भी वापस बदल सकते हैं।</string>
-    <string name="settings_auto_frame_rate_warning_description_mobile">यह डिवाइस Android <xliff:g id="android_version">%1$s</xliff:g> पर चलता है। Android 12 से नीचे डिवाइस MyTV को यह नहीं बता सकता कि वह किन रिफ़्रेश रेटों पर सुचारू रूप से स्विच कर सकता है, इसलिए रेट बदलने पर स्क्रीन एक-दो सेकंड के लिए काली हो सकती है — कभी-कभी कार्यक्रम के दौरान एक से अधिक बार।\n\nहम यहाँ Auto frame rate बंद रखने की अनुशंसा करते हैं। अगर आपकी स्क्रीन बिना किसी समस्या के स्विच करती है, तो इसे चालू करके देखें: आप इसे कभी भी वापस बदल सकते हैं।</string>
+    <string name="settings_auto_frame_rate_warning_description">यह डिवाइस Android <xliff:g id="android_version">%1$s</xliff:g> पर चलता है। Android 12 से नीचे टीवी MaorTV को यह नहीं बता सकता कि वह किन रिफ़्रेश रेटों पर सुचारू रूप से स्विच कर सकता है, इसलिए रेट बदलने पर स्क्रीन एक-दो सेकंड के लिए काली हो सकती है — कभी-कभी कार्यक्रम के दौरान एक से अधिक बार।\n\nहम यहाँ Auto frame rate बंद रखने की अनुशंसा करते हैं। अगर आपका टीवी बिना किसी समस्या के स्विच करता है, तो इसे चालू करके देखें: आप इसे कभी भी वापस बदल सकते हैं।</string>
+    <string name="settings_auto_frame_rate_warning_description_mobile">यह डिवाइस Android <xliff:g id="android_version">%1$s</xliff:g> पर चलता है। Android 12 से नीचे डिवाइस MaorTV को यह नहीं बता सकता कि वह किन रिफ़्रेश रेटों पर सुचारू रूप से स्विच कर सकता है, इसलिए रेट बदलने पर स्क्रीन एक-दो सेकंड के लिए काली हो सकती है — कभी-कभी कार्यक्रम के दौरान एक से अधिक बार।\n\nहम यहाँ Auto frame rate बंद रखने की अनुशंसा करते हैं। अगर आपकी स्क्रीन बिना किसी समस्या के स्विच करती है, तो इसे चालू करके देखें: आप इसे कभी भी वापस बदल सकते हैं।</string>
     <string name="settings_auto_frame_rate_keep_off">बंद रखें</string>
     <string name="settings_auto_frame_rate_turn_on_anyway">फिर भी चालू करें</string>
     <string name="settings_language_request_workflow">क्या आप कोई ऐसी भाषा जोड़ना चाहते हैं जो सूचीबद्ध नहीं है? पहले भाषा अनुरोध खोलें। एक मेंटेनर इसे पंजीकृत करेगा और आधार अनुवाद फ़ाइलें तैयार करेगा; एक बार यह Hosted Weblate पर दिखाई दे, तो आप योगदान देना शुरू कर सकते हैं।</string>
@@ -1257,7 +1257,7 @@
     <string name="local_sync_received_items">प्राप्त आइटम: <xliff:g id="count">%1$d</xliff:g></string>
     <string name="local_sync_sent">आपका डेटा भेज दिया गया</string>
     <string name="local_sync_failed">सिंक विफल</string>
-    <string name="local_sync_error_unreachable">इस डिवाइस तक नहीं पहुँचा जा सका। उस पर MyTV → अधिक → लोकल सिंक खोलें और सिंक मोड चालू करें। दोनों डिवाइस एक ही वाई-फ़ाई पर होने चाहिए।</string>
+    <string name="local_sync_error_unreachable">इस डिवाइस तक नहीं पहुँचा जा सका। उस पर MaorTV → अधिक → लोकल सिंक खोलें और सिंक मोड चालू करें। दोनों डिवाइस एक ही वाई-फ़ाई पर होने चाहिए।</string>
     <string name="local_sync_error_unauthorized">दूसरे डिवाइस ने मना कर दिया। पिन ग़लत हो सकता है, या उसने इस डिवाइस को भुला दिया है।</string>
     <string name="local_sync_error_bad_payload">जो आया उसे पढ़ा नहीं जा सका। अगर आपने पासवर्ड लगाया है, तो देखें कि वह दोनों डिवाइस पर एक जैसा है।</string>
     <string name="local_sync_error_unknown">कुछ ग़लत हो गया। दोबारा कोशिश करें।</string>
@@ -1275,7 +1275,7 @@
     <string name="local_auto_sync_waiting"><xliff:g id="device">%1$s</xliff:g> की अनुमति का इंतज़ार…</string>
     <string name="local_auto_sync_declined"><xliff:g id="device">%1$s</xliff:g> ने ऑटो-सिंक की अनुमति नहीं दी।</string>
     <string name="local_auto_sync_accept_title">ऑटो-सिंक की अनुमति दें?</string>
-    <string name="local_auto_sync_accept_body">जब भी दोनों पर MyTV खुला हो, <xliff:g id="device">%1$s</xliff:g> इस डिवाइस के साथ अपने आप सिंक करना चाहता है। इस डिवाइस पर आप जिसकी अनुमति देंगे, सिर्फ़ वही आएगा, और कोई भी डिवाइस इसे बंद कर सकता है।</string>
+    <string name="local_auto_sync_accept_body">जब भी दोनों पर MaorTV खुला हो, <xliff:g id="device">%1$s</xliff:g> इस डिवाइस के साथ अपने आप सिंक करना चाहता है। इस डिवाइस पर आप जिसकी अनुमति देंगे, सिर्फ़ वही आएगा, और कोई भी डिवाइस इसे बंद कर सकता है।</string>
     <string name="local_auto_sync_accept">अनुमति दें</string>
     <string name="local_auto_sync_decline">अनुमति न दें</string>
     <string name="local_auto_sync_what_to_sync">यह डिवाइस क्या सिंक करता है</string>
@@ -1291,7 +1291,7 @@
     <string name="local_auto_sync_turned_off"><xliff:g id="device">%1$s</xliff:g> पर ऑटो-सिंक बंद किया गया</string>
     <string name="local_auto_sync_unreachable"><xliff:g id="device">%1$s</xliff:g> तक नहीं पहुँच सके, फिर से कोशिश होगी</string>
     <string name="local_auto_sync_listen">ऑटो-सिंक के लिए सुनते रहें</string>
-    <string name="local_auto_sync_listen_description">चालू: जब भी यहाँ MyTV खुला हो, पेयर किए गए डिवाइस इसके साथ सिंक कर सकते हैं। बंद: सिर्फ़ सिंक मोड चालू रहने तक।</string>
+    <string name="local_auto_sync_listen_description">चालू: जब भी यहाँ MaorTV खुला हो, पेयर किए गए डिवाइस इसके साथ सिंक कर सकते हैं। बंद: सिर्फ़ सिंक मोड चालू रहने तक।</string>
     <string name="local_auto_sync_listening">सुन रहा है</string>
     <string name="more_pane_last_backup">पिछला बैकअप</string>
     <string name="more_pane_encrypted">एन्क्रिप्टेड</string>
@@ -1371,8 +1371,8 @@
     <string name="settings_multiview_keep_two">2 ही रखें</string>
     <string name="settings_multiview_use_anyway">फिर भी इस्तेमाल करें</string>
     <string name="settings_app_icon">ऐप आइकन</string>
-    <string name="settings_app_icon_summary">MyTV आइकन और लोगो का रंग</string>
-    <string name="settings_app_icon_sheet_mobile">आपकी होम स्क्रीन पर MyTV कैसा दिखता है। ऐप एक बार रीस्टार्ट होता है।</string>
+    <string name="settings_app_icon_summary">MaorTV आइकन और लोगो का रंग</string>
+    <string name="settings_app_icon_sheet_mobile">आपकी होम स्क्रीन पर MaorTV कैसा दिखता है। ऐप एक बार रीस्टार्ट होता है।</string>
     <string name="settings_brand_accent">एक्सेंट रंग का लोगो</string>
     <string name="app_icon_petrol">पेट्रोल</string>
     <string name="app_icon_sunflower">सूरजमुखी</string>
@@ -1383,8 +1383,8 @@
     <string name="app_icon_olive">ऑलिव</string>
     <string name="app_icon_olive_cream">क्रीम पर ऑलिव</string>
     <string name="app_icon_pixel">Pixel</string>
-    <string name="app_icon_restart_title">MyTV रीस्टार्ट करें?</string>
-    <string name="app_icon_restart_message">आपने नया आइकन और लोगो चुना है। MyTV रीस्टार्ट होने के बाद ये लागू होंगे।</string>
+    <string name="app_icon_restart_title">MaorTV रीस्टार्ट करें?</string>
+    <string name="app_icon_restart_message">आपने नया आइकन और लोगो चुना है। MaorTV रीस्टार्ट होने के बाद ये लागू होंगे।</string>
     <string name="app_icon_restart_now">अभी रीस्टार्ट करें</string>
     <string name="settings_navigation">नेविगेशन</string>
     <string name="settings_navigation_description">बाईं ओर का मेनू कैसे व्यवहार करे</string>
@@ -1554,10 +1554,10 @@
     <string name="settings_help_epg_sources">लिंक से XMLTV गाइड फ़ीड जोड़ें, रीफ़्रेश करें या हटाएँ। फ़ीड से टीवी गाइड और लाइव टीवी की कार्यक्रम पंक्तियाँ भरती हैं।</string>
     <string name="settings_help_guide_days">गाइड कितने दिनों के कार्यक्रम आगे तक रखे। कम दिन रखने से गाइड जल्दी रीफ़्रेश होती है और डेटाबेस छोटा रहता है।</string>
     <string name="settings_help_catchup_timezone">कैच-अप आपके प्रोवाइडर के आर्काइव से कार्यक्रम चलाता है। अपने-आप विकल्प प्रोवाइडर द्वारा बताए गए समय क्षेत्र का उपयोग करता है, और अगर वह कुछ नहीं बताता तो टीवी की अपनी घड़ी का; अगर कैच-अप फिर भी गलत समय पर शुरू हो, तो एक तय UTC ऑफ़सेट चुनें। कैच-अप कौन-सा प्लेयर इस्तेमाल करे, यह भी यहीं चुनें।</string>
-    <string name="settings_help_theme">MyTV डार्क थीम के लिए बना है। सिस्टम टीवी की अपनी सेटिंग मानता है, अगर हो; लाइट रोशन कमरे के लिए ठीक है।</string>
+    <string name="settings_help_theme">MaorTV डार्क थीम के लिए बना है। सिस्टम टीवी की अपनी सेटिंग मानता है, अगर हो; लाइट रोशन कमरे के लिए ठीक है।</string>
     <string name="settings_help_accent">हर जगह बटन, फ़ोकस की चमक, प्रोग्रेस बार और हाइलाइट रंगता है। कोई प्रीसेट चुनें, या पैलेट और कोई भी हेक्स कोड पाने के लिए OK दबाएँ।</string>
     <string name="settings_help_focus">फ़ोकस वाली चीज़ के चारों ओर का घेरा। उसका रंग और मोटाई चुनें ताकि सोफ़े से आसानी से दिखे।</string>
-    <string name="settings_help_fonts">पूरे MyTV में इस्तेमाल होने वाला फ़ॉन्ट और टेक्स्ट का आकार। पॉपअप भी यही फ़ॉन्ट इस्तेमाल करते हैं।</string>
+    <string name="settings_help_fonts">पूरे MaorTV में इस्तेमाल होने वाला फ़ॉन्ट और टेक्स्ट का आकार। पॉपअप भी यही फ़ॉन्ट इस्तेमाल करते हैं।</string>
     <string name="settings_help_popup_size">पॉपअप, मेनू और डायलॉग को पूरा बड़ा या छोटा करता है। जब पॉपअप तंग लगें या स्क्रीन का बहुत हिस्सा ढक दें, तब इस्तेमाल करें।</string>
     <string name="settings_help_zoom">स्क्रीन पर हर चीज़ का आकार बदलता है। बड़ा दूर से पढ़ने में आसान है; छोटा ज़्यादा जगह देता है। 85%% से नीचे कम मेमोरी वाले टीवी बॉक्स की मेमोरी खत्म हो सकती है।</string>
     <string name="settings_help_animations">चालू होने पर शीट, मेनू और फ़ोकस आराम से चलते हैं। बंद होने पर हर बदलाव तुरंत होता है।</string>
@@ -1567,13 +1567,13 @@
     <string name="settings_help_vod_layout">सिनेमैटिक फ़ोकस किए टाइटल की तस्वीर पोस्टरों की ग्रिड के पीछे दिखाता है। अलग श्रेणियाँ, टाइटल और विवरण साथ-साथ दिखाता है।</string>
     <string name="settings_help_home">चुनें कि होम कौन-सी पंक्तियाँ किस क्रम में दिखाए, और अभी ट्रेंडिंग पंक्ति कैसी दिखे।</string>
     <string name="settings_help_customize">जो श्रेणियाँ और आइटम आप कभी नहीं देखते उन्हें छिपाएँ, श्रेणियों को अपने नाम दें और अपने क्रम में रखें। छिपी चीज़ें यहीं से वापस आती हैं, कभी खोती नहीं।</string>
-    <string name="settings_help_app_icon">टीवी की होम स्क्रीन पर MyTV का आइकन। बदलाव दिखाने में लॉन्चर को थोड़ा समय लग सकता है।</string>
-    <string name="settings_help_brand_accent">मेन्यू, About और सेटअप में MyTV लोगो का प्ले त्रिकोण आपके एक्सेंट रंग में दिखता है। होम स्क्रीन का आइकन अपने रंग रखता है।</string>
-    <string name="settings_help_startup">शुरू होने पर MyTV क्या दिखाए: होम, आखिरी देखा चैनल, आपके पसंदीदा, या आपका चुना चैनल।</string>
-    <string name="settings_help_check_updates">अभी GitHub पर नया MyTV खोजता है और इंस्टॉल करने का विकल्प देता है। आपकी प्लेलिस्ट, पसंदीदा और सेटिंग्स जैसी हैं वैसी रहती हैं।</string>
-    <string name="settings_help_update_startup">हर बार MyTV शुरू होने पर नया संस्करण खोजता है और मिलने पर बताता है। बिना पूछे कुछ इंस्टॉल नहीं होता।</string>
-    <string name="settings_help_auto_start_boot">टीवी शुरू होने के बाद MyTV को अपने-आप खोलता है, ऐप शुरू होने पर सेटिंग में चुनी गई स्क्रीन पर। Android किसी ऐप को अपने-आप खुलने तभी देता है जब वह दूसरे ऐप्लिकेशन के ऊपर दिख सके, इसलिए इसे चालू करने पर उस अनुमति की स्क्रीन खुलती है। कुछ टीवी यह अनुमति नहीं देते, और उन पर अपने-आप शुरू होना काम नहीं कर सकता।</string>
-    <string name="settings_help_auto_start_wake">हर बार टीवी के स्लीप से जागने पर MyTV खोलता है, तब भी जब आपने उसे किसी दूसरे ऐप के लिए जगाया हो। अगर ऐप शुरू होने पर सेटिंग कोई चैनल खोलती है, तो हर बार जागने पर वह स्ट्रीम शुरू हो जाती है। यह चालू रहने तक MyTV एक छोटी बैकग्राउंड सेवा और एक बिना आवाज़ वाली सूचना रखता है। चालू होने पर अपने-आप शुरू करने की तरह, इसे भी दूसरे ऐप्लिकेशन के ऊपर दिखने की अनुमति चाहिए।</string>
+    <string name="settings_help_app_icon">टीवी की होम स्क्रीन पर MaorTV का आइकन। बदलाव दिखाने में लॉन्चर को थोड़ा समय लग सकता है।</string>
+    <string name="settings_help_brand_accent">मेन्यू, About और सेटअप में MaorTV लोगो का प्ले त्रिकोण आपके एक्सेंट रंग में दिखता है। होम स्क्रीन का आइकन अपने रंग रखता है।</string>
+    <string name="settings_help_startup">शुरू होने पर MaorTV क्या दिखाए: होम, आखिरी देखा चैनल, आपके पसंदीदा, या आपका चुना चैनल।</string>
+    <string name="settings_help_check_updates">अभी GitHub पर नया MaorTV खोजता है और इंस्टॉल करने का विकल्प देता है। आपकी प्लेलिस्ट, पसंदीदा और सेटिंग्स जैसी हैं वैसी रहती हैं।</string>
+    <string name="settings_help_update_startup">हर बार MaorTV शुरू होने पर नया संस्करण खोजता है और मिलने पर बताता है। बिना पूछे कुछ इंस्टॉल नहीं होता।</string>
+    <string name="settings_help_auto_start_boot">टीवी शुरू होने के बाद MaorTV को अपने-आप खोलता है, ऐप शुरू होने पर सेटिंग में चुनी गई स्क्रीन पर। Android किसी ऐप को अपने-आप खुलने तभी देता है जब वह दूसरे ऐप्लिकेशन के ऊपर दिख सके, इसलिए इसे चालू करने पर उस अनुमति की स्क्रीन खुलती है। कुछ टीवी यह अनुमति नहीं देते, और उन पर अपने-आप शुरू होना काम नहीं कर सकता।</string>
+    <string name="settings_help_auto_start_wake">हर बार टीवी के स्लीप से जागने पर MaorTV खोलता है, तब भी जब आपने उसे किसी दूसरे ऐप के लिए जगाया हो। अगर ऐप शुरू होने पर सेटिंग कोई चैनल खोलती है, तो हर बार जागने पर वह स्ट्रीम शुरू हो जाती है। यह चालू रहने तक MaorTV एक छोटी बैकग्राउंड सेवा और एक बिना आवाज़ वाली सूचना रखता है। चालू होने पर अपने-आप शुरू करने की तरह, इसे भी दूसरे ऐप्लिकेशन के ऊपर दिखने की अनुमति चाहिए।</string>
     <string name="settings_help_dns">आपके नेटवर्क के अपने DNS की जगह आपके चुने DNS सर्वर से प्रोवाइडर के पते खोजता है — जब नेटवर्क उन्हें रोके या मोड़ दे, तब काम आता है।</string>
     <string name="settings_help_live_engine">ExoPlayer चैनल बहुत तेज़ी से खोलता है और लाइव सबटाइटल सिर्फ़ इसी में हैं। mpv वे चैनल चलाता है जो ExoPlayer नहीं चला पाता, कुछ असामान्य ऑडियो समेत। मिले-जुले विकल्प पहले के विफल होने पर दूसरा प्लेयर आज़माते हैं।</string>
     <string name="settings_help_hw">टीवी का हार्डवेयर डिकोडर इस्तेमाल करता है: स्मूद 4K और कम गर्मी। अगर कुछ स्ट्रीम अटकें या ब्लॉक दिखें तभी बंद करें; तब सॉफ़्टवेयर डिकोडर काम करता है।</string>
@@ -1588,7 +1588,7 @@
     <string name="settings_help_timeshift_window">बिना कैच-अप वाले चैनल पर लाइव टीवी रोकें और पीछे करें कितना पीछे जा सकता है। ज़्यादा रखने पर चैनल का ज़्यादा हिस्सा इस डिवाइस के स्टोरेज में रहता है।</string>
     <string name="settings_help_resume">पूछें, फ़िल्म या एपिसोड की सहेजी स्थिति होने पर फिर से शुरू या शुरुआत से चलाने का विकल्प देता है। हमेशा फिर से शुरू वहीं से चलाता है जहाँ रुके थे; कभी नहीं शुरू से चलाता है।</string>
     <string name="settings_help_mini">छोटा प्लेयर, जो ब्राउज़ करते समय कोने में चैनल चलाता रहता है। उसका आकार और कोना चुनें।</string>
-    <string name="settings_help_pip">फ़ुल स्क्रीन या मिनी-प्लेयर में वीडियो चलते समय होम दबाएँ या कोई दूसरा ऐप खोलें, तो वह टीवी के बाकी हिस्से के ऊपर एक छोटी विंडो में चलता रहेगा। फ़ुल स्क्रीन पर लौटाने के लिए MyTV फिर से खोलें; प्लेबैक रोकने के लिए विंडो बंद करें। मल्टीव्यू MyTV में ही रहता है।</string>
+    <string name="settings_help_pip">फ़ुल स्क्रीन या मिनी-प्लेयर में वीडियो चलते समय होम दबाएँ या कोई दूसरा ऐप खोलें, तो वह टीवी के बाकी हिस्से के ऊपर एक छोटी विंडो में चलता रहेगा। फ़ुल स्क्रीन पर लौटाने के लिए MaorTV फिर से खोलें; प्लेबैक रोकने के लिए विंडो बंद करें। मल्टीव्यू MaorTV में ही रहता है।</string>
     <string name="settings_key_palette">पैलेट</string>
     <string name="settings_live_preview_note">बदलाव यहीं दिखते हैं, पंक्ति छोड़ने से पहले ही।</string>
     <string name="settings_synced_at"><xliff:g id="when">%1$s</xliff:g> सिंक हुआ</string>
@@ -1599,8 +1599,8 @@
     <string name="settings_profile_add">प्रोफ़ाइल जोड़ें</string>
     <string name="settings_profile_add_line">अपने पसंदीदा, इतिहास और सेटिंग्स वाला दर्शक</string>
     <plurals name="settings_help_language">
-        <item quantity="one">MyTV के हर मेनू और संदेश की भाषा। <xliff:g id="count">%1$d</xliff:g> भाषाएँ; जब तक आप न चुनें, टीवी की अपनी भाषा अपनाती है।</item>
-        <item quantity="other">MyTV के हर मेनू और संदेश की भाषा। <xliff:g id="count">%1$d</xliff:g> भाषाएँ; जब तक आप न चुनें, टीवी की अपनी भाषा अपनाती है।</item>
+        <item quantity="one">MaorTV के हर मेनू और संदेश की भाषा। <xliff:g id="count">%1$d</xliff:g> भाषाएँ; जब तक आप न चुनें, टीवी की अपनी भाषा अपनाती है।</item>
+        <item quantity="other">MaorTV के हर मेनू और संदेश की भाषा। <xliff:g id="count">%1$d</xliff:g> भाषाएँ; जब तक आप न चुनें, टीवी की अपनी भाषा अपनाती है।</item>
     </plurals>
     <plurals name="settings_profile_count">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> प्रोफ़ाइल</item>
@@ -1637,8 +1637,8 @@
     <string name="settings_home_show_row">यह पंक्ति दिखाएँ</string>
     <string name="settings_home_move_row">खिसकाएँ (▲ ▼, फिर OK)</string>
     <string name="settings_line_remote_shortcuts_on">बंद करने पर आपके असाइनमेंट बने रहते हैं</string>
-    <string name="settings_language_system_help">MyTV टीवी की भाषा का पालन करता है (अभी <xliff:g id="language">%1$s</xliff:g>)। सिर्फ़ MyTV में इस्तेमाल करने के लिए नीचे कोई भाषा चुनें।</string>
-    <string name="settings_language_pick_help">टीवी की भाषा जो भी हो, MyTV में <xliff:g id="language">%1$s</xliff:g> इस्तेमाल करें।</string>
+    <string name="settings_language_system_help">MaorTV टीवी की भाषा का पालन करता है (अभी <xliff:g id="language">%1$s</xliff:g>)। सिर्फ़ MaorTV में इस्तेमाल करने के लिए नीचे कोई भाषा चुनें।</string>
+    <string name="settings_language_pick_help">टीवी की भाषा जो भी हो, MaorTV में <xliff:g id="language">%1$s</xliff:g> इस्तेमाल करें।</string>
     <string name="settings_key_use">इस्तेमाल करें</string>
     <string name="settings_line_metadata_source">फ़िल्मों और सीरीज़ की जानकारी कहाँ से आती है</string>
     <string name="settings_line_metadata_language">TMDB से कहानी, शैलियाँ और शीर्षक</string>
@@ -1688,7 +1688,7 @@
     <string name="settings_line_glass_bg">बैकग्राउंड, तस्वीर का रूप, ग्लास</string>
     <string name="settings_bg_background">बैकग्राउंड</string>
     <string name="settings_line_bg_background">हर स्क्रीन के पीछे क्या है</string>
-    <string name="settings_help_bg_background">Stage MyTV के अपने हल्के रंग दिखाता है। तस्वीर हर स्क्रीन के पीछे आपकी अपनी तस्वीर दिखाती है। सादा एक सपाट गहरा रंग है।</string>
+    <string name="settings_help_bg_background">Stage MaorTV के अपने हल्के रंग दिखाता है। तस्वीर हर स्क्रीन के पीछे आपकी अपनी तस्वीर दिखाती है। सादा एक सपाट गहरा रंग है।</string>
     <string name="settings_bg_stage">Stage</string>
     <string name="settings_bg_picture">तस्वीर</string>
     <string name="settings_bg_plain">सादा</string>

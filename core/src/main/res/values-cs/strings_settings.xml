@@ -31,7 +31,7 @@
     <string name="settings_static">Statické</string>
     <string name="settings_dynamic">Dynamické</string>
     <string name="settings_use_proxy">Používat proxy</string>
-    <string name="settings_proxy_description">Odesílat veškerý provoz MyTV i přehrávání přes HTTP proxy.</string>
+    <string name="settings_proxy_description">Odesílat veškerý provoz MaorTV i přehrávání přes HTTP proxy.</string>
     <string name="settings_host">Hostitel</string>
     <string name="settings_proxy_host_hint">proxy.example.com</string>
     <string name="settings_port">Port</string>
@@ -148,15 +148,15 @@
         <item quantity="other">zbývá <xliff:g id="remaining">%1$d</xliff:g> / <xliff:g id="limit">%2$d</xliff:g></item>
     </plurals>
     <string name="settings_metadata_active_source">Aktivní zdroj</string>
-    <string name="settings_metadata_shared_worker_description">MyTV Worker · bez nastavování</string>
+    <string name="settings_metadata_shared_worker_description">MaorTV Worker · bez nastavování</string>
     <string name="settings_metadata_connection">Připojení</string>
     <string name="settings_metadata_remote_advanced">Získat pokročilé údaje TMDB</string>
     <string name="settings_metadata_remote_advanced_description">Použijte vlastní klíč TMDB API nebo vlastní Worker místo společného výchozího.</string>
     <string name="settings_metadata_key_label">Klíč</string>
     <string name="settings_metadata_server_label">Server</string>
     <string name="settings_metadata_clear_advanced_title">Přestat používat vlastní klíč?</string>
-    <string name="settings_metadata_clear_advanced_message">Váš klíč API TMDB a adresa vlastního serveru budou z tohoto zařízení smazány a MyTV se vrátí k vestavěné sdílené službě s jejím denním podílem.</string>
-    <string name="settings_metadata_fair_share">Vestavěnou službu metadat sdílejí všichni uživatelé MyTV, takže každé zařízení dostává každý den vlastní podíl. Pokud svůj podíl vyčerpáte, plakáty a popisy se pozastaví, dokud se podíl neobnoví — informace z vaší vlastní playlistu fungují dál normálně. Přidání vlastního klíče API TMDB nebo serveru toto omezení odstraní: je zdarma a osobní klíč prakticky žádný limit nemá.</string>
+    <string name="settings_metadata_clear_advanced_message">Váš klíč API TMDB a adresa vlastního serveru budou z tohoto zařízení smazány a MaorTV se vrátí k vestavěné sdílené službě s jejím denním podílem.</string>
+    <string name="settings_metadata_fair_share">Vestavěnou službu metadat sdílejí všichni uživatelé MaorTV, takže každé zařízení dostává každý den vlastní podíl. Pokud svůj podíl vyčerpáte, plakáty a popisy se pozastaví, dokud se podíl neobnoví — informace z vaší vlastní playlistu fungují dál normálně. Přidání vlastního klíče API TMDB nebo serveru toto omezení odstraní: je zdarma a osobní klíč prakticky žádný limit nemá.</string>
     <string name="settings_metadata_limit_reached">Denní podíl metadat je vyčerpán — přidejte v Nastavení → Metadata vlastní klíč TMDB a toto omezení zmizí.</string>
     <string name="settings_metadata_language">Jazyk metadat</string>
     <string name="settings_metadata_language_description">Jazyk popisů, žánrů a názvů z TMDB. Pole, která TMDB nepřeložilo, zůstanou anglicky. Podrobnosti se ukládají do mezipaměti pro každý jazyk, takže přepnutí zpět je okamžité.</string>
@@ -259,9 +259,9 @@
     <string name="settings_audio_passthrough">Passthrough Dolby a DTS</string>
     <string name="settings_audio_passthrough_description">Zapnuto: Dolby a DTS jdou nedekódované do televizoru, soundbaru nebo receiveru, pokud hlásí, že je umí přehrát (ExoPlayer). Vypnuto: aplikace je dekóduje, stále jako prostorový zvuk tam, kde to Prostorový zvuk dovoluje. mpv dekóduje vždy. Nepoužívá se, dokud běží Noční režim nebo Vyrovnání hlasitosti.</string>
     <string name="settings_ffmpeg_audio">Zvuk FFmpeg pro ExoPlayer</string>
-    <string name="settings_ffmpeg_audio_description">Zapnuto: ExoPlayer umí dekódovat i zvuk, pro který zařízení nemá dekodér, například DTS, TrueHD nebo MP2. Vlastní dekodéry zařízení mají stále přednost. Vypnuto: ExoPlayer používá jen dekodéry zařízení. mpv vždy dekóduje pomocí FFmpeg. Změna restartuje MyTV.</string>
+    <string name="settings_ffmpeg_audio_description">Zapnuto: ExoPlayer umí dekódovat i zvuk, pro který zařízení nemá dekodér, například DTS, TrueHD nebo MP2. Vlastní dekodéry zařízení mají stále přednost. Vypnuto: ExoPlayer používá jen dekodéry zařízení. mpv vždy dekóduje pomocí FFmpeg. Změna restartuje MaorTV.</string>
     <string name="settings_line_ffmpeg_audio">Pro zvuk, který zařízení neumí dekódovat</string>
-    <string name="settings_ffmpeg_audio_restart_message">Zvukový dekodér se změní po restartu MyTV.</string>
+    <string name="settings_ffmpeg_audio_restart_message">Zvukový dekodér se změní po restartu MaorTV.</string>
     <string name="settings_night_mode">Noční režim</string>
     <string name="settings_night_mode_description">Ztlumí hlasité scény a zesílí tichý dialog, pro sledování při nízké hlasitosti.</string>
     <string name="settings_volume_leveling">Vyrovnání hlasitosti</string>
@@ -289,15 +289,15 @@
     <string name="settings_player_zoom">Přiblížení obrazu přehrávače</string>
     <string name="settings_app_group">Aplikace</string>
     <string name="settings_app_startup">Spuštění aplikace</string>
-    <string name="settings_app_startup_description">Co MyTV otevře při spuštění</string>
+    <string name="settings_app_startup_description">Co MaorTV otevře při spuštění</string>
     <string name="settings_check_updates">Zkontrolovat aktualizace</string>
     <string name="settings_check_updates_description">Získat nejnovější verzi z GitHub Releases</string>
     <string name="settings_update_startup">Kontrolovat aktualizace při spuštění</string>
     <string name="settings_update_startup_description">Při otevření aplikace vyhledat novou verzi</string>
     <string name="settings_auto_start_boot">Automaticky spustit po zapnutí</string>
-    <string name="settings_auto_start_boot_description">Otevřít MyTV po zapnutí televize</string>
+    <string name="settings_auto_start_boot_description">Otevřít MaorTV po zapnutí televize</string>
     <string name="settings_auto_start_wake">Automaticky spustit po probuzení</string>
-    <string name="settings_auto_start_wake_description">Otevřít MyTV, když se televize probudí z režimu spánku</string>
+    <string name="settings_auto_start_wake_description">Otevřít MaorTV, když se televize probudí z režimu spánku</string>
     <string name="settings_auto_start_needs_overlay">Vyžaduje „Zobrazení přes ostatní aplikace“</string>
     <string name="settings_about">O aplikaci</string>
     <string name="settings_live_latency">Zpoždění živého vysílání</string>
@@ -514,7 +514,7 @@
     <string name="settings_open_subtitles_api_key">Aplikační klíč API pro OpenSubtitles</string>
     <string name="settings_worker_server_url">Adresa Workeru / serveru</string>
     <string name="settings_shared">Společné</string>
-    <string name="settings_open_subtitles_access_priority">Pro společný Worker MyTV nechte obojí prázdné. Vlastní adresa Workeru má přednost před přímým klíčem API. Přihlášení k účtu zůstává specifické pro profil.</string>
+    <string name="settings_open_subtitles_access_priority">Pro společný Worker MaorTV nechte obojí prázdné. Vlastní adresa Workeru má přednost před přímým klíčem API. Přihlášení k účtu zůstává specifické pro profil.</string>
     <string name="settings_remove_custom_access">Odebrat vlastní přístup</string>
     <string name="settings_preferred_audio_language">Preferovaný jazyk zvuku</string>
     <string name="settings_audio_sync">Synchronizace zvuku</string>
@@ -600,7 +600,7 @@
     <string name="settings_guide_synced">TV program synchronizován</string>
     <string name="settings_guide_sync_failed">Synchronizace TV programu se nezdařila</string>
     <string name="settings_restore_remote_title">Obnovit z jiného zařízení</string>
-    <string name="settings_restore_remote_description">Na libovolném zařízení s prohlížečem ve stejné Wi-Fi — telefonu, počítači nebo jiné televizi — naskenujte QR (nebo otevřete adresu), zadejte tento PIN, vyberte soubor zálohy MyTV a odešlete ho. Co obnovit, pak zvolíte zde.</string>
+    <string name="settings_restore_remote_description">Na libovolném zařízení s prohlížečem ve stejné Wi-Fi — telefonu, počítači nebo jiné televizi — naskenujte QR (nebo otevřete adresu), zadejte tento PIN, vyberte soubor zálohy MaorTV a odešlete ho. Co obnovit, pak zvolíte zde.</string>
     <string name="settings_try_again">Zkusit znovu</string>
     <string name="settings_new_pin">Spustit znovu s novým PIN</string>
     <string name="settings_download_remote_title">Stáhnout na jiném zařízení</string>
@@ -615,7 +615,7 @@
     <string name="settings_catchup_timezone_automatic">Automaticky</string>
     <string name="settings_catchup_timezone_device">Zařízení</string>
     <string name="settings_catchup_player_ask">Vždy se zeptat</string>
-    <string name="settings_catchup_player_internal">Přehrávač MyTV</string>
+    <string name="settings_catchup_player_internal">Přehrávač MaorTV</string>
     <string name="settings_catchup_player_external">Externí přehrávač</string>
     <string name="settings_download_folder_title">Vyberte složku pro stahování</string>
     <string name="settings_pick_background_title">Vyberte obrázek na pozadí</string>
@@ -761,9 +761,9 @@
     <string name="settings_sources_ignore_limit">Ignorovat limit připojení</string>
     <string name="settings_sources_ignore_limit_on">Limit připojení se ignoruje: Multiview a nahrávání mohou otevřít více streamů, než tento playlist uvádí. Stream, který poskytovatel odmítne, to stále oznámí.</string>
     <string name="settings_sources_probe_title">Otestovat tento seznam?</string>
-    <string name="settings_sources_probe_warning">Mnozí poskytovatelé nikdy neuvedou, kolik kanálů můžete sledovat najednou, a tak to MyTV zjistí tím, že jich několik otevře a sleduje, které vydrží. Vše, co právě běží, se zastaví a může to trvat až dvě minuty.</string>
+    <string name="settings_sources_probe_warning">Mnozí poskytovatelé nikdy neuvedou, kolik kanálů můžete sledovat najednou, a tak to MaorTV zjistí tím, že jich několik otevře a sleduje, které vydrží. Vše, co právě běží, se zastaví a může to trvat až dvě minuty.</string>
     <string name="settings_sources_probe_running">Zjišťuje se, kolik kanálů tento poskytovatel dovolí… (<xliff:g id="current">%1$d</xliff:g> z <xliff:g id="total">%2$d</xliff:g>)</string>
-    <string name="settings_sources_probe_unknown">MyTV nedokázal zjistit, kolik kanálů tento poskytovatel dovolí.</string>
+    <string name="settings_sources_probe_unknown">MaorTV nedokázal zjistit, kolik kanálů tento poskytovatel dovolí.</string>
     <string name="settings_sources_probe_skip">Přeskočit</string>
     <string name="settings_sources_auto_refresh">⟳ <xliff:g id="mode">%1$s</xliff:g></string>
     <string name="settings_sources_default">VÝCHOZÍ</string>
@@ -1038,7 +1038,7 @@
     <string name="settings_move_category_keep">Ponechat i v kategorii „<xliff:g id="name">%1$s</xliff:g>“</string>
     <string name="settings_move_category_action">Přesunout</string>
     <string name="settings_dns_description">Používat k vyhledávání domén vlastní server DNS</string>
-    <string name="settings_dns_toggle_description">Všechna vyhledávání domén MyTV provádět prostřednictvím vlastního serveru DNS.</string>
+    <string name="settings_dns_toggle_description">Všechna vyhledávání domén MaorTV provádět prostřednictvím vlastního serveru DNS.</string>
     <string name="settings_dns_use_custom">Používat vlastní DNS</string>
     <string name="settings_dns_server_missing">Používání vlastního DNS je zapnuté, ale není nastaven žádný server. Zadejte adresu serveru a vyberte Uložit nebo tuto funkci vypněte.</string>
     <string name="settings_dns_server">Server DNS</string>
@@ -1084,7 +1084,7 @@
     <string name="settings_live_preroll">Přednačítání živých streamů</string>
     <string name="settings_live_preroll_description">Kolik videa se má načíst, než začne hrát živý kanál, a znovu po zadrhnutí. Jde o množství videa, ne o odpočet. Vypnuto zajistí nejrychlejší možné spuštění.</string>
     <string name="settings_live_tune_timeout">Vzdát kanál po</string>
-    <string name="settings_live_tune_timeout_description">Pokud se u živého kanálu do této doby neobjeví obraz, MyTV to vzdá a dá vám vědět, místo aby nechal černou obrazovku, zatímco zkouší všechny své přehrávače. Volba „Nikdy“ zkouší dál, což u kanálu, který váš poskytovatel zrušil, může trvat výrazně přes minutu. Čekání, o které si řekne poskytovatel, se nezapočítává.</string>
+    <string name="settings_live_tune_timeout_description">Pokud se u živého kanálu do této doby neobjeví obraz, MaorTV to vzdá a dá vám vědět, místo aby nechal černou obrazovku, zatímco zkouší všechny své přehrávače. Volba „Nikdy“ zkouší dál, což u kanálu, který váš poskytovatel zrušil, může trvat výrazně přes minutu. Čekání, o které si řekne poskytovatel, se nezapočítává.</string>
     <string name="settings_live_preroll_per_playlist">Přednačítání podle playlistu</string>
     <string name="settings_live_preroll_per_playlist_description">Přepíše výše uvedené nastavení pro jeden playlist, zatímco ostatní playlisty zůstanou rychlé.</string>
     <string name="settings_live_engine_per_playlist">Přehrávač živého vysílání pro playlist</string>
@@ -1108,7 +1108,7 @@
     <string name="settings_surround_auto_description_mobile">Auto – zkusí prostorový zvuk Dolby/DTS a automaticky přepne zpět na stereo, pokud ho reproduktor, sluchátka nebo připojený přijímač nepřehrají. Doporučeno.</string>
     <string name="settings_surround_stereo_description">Pouze stereo – vždy dekódujte v aplikaci a posílejte čistý zvuk 2.0. Použijte to u reproduktorů televize nebo stereo soundbaru, případně pokud zvuk zaostává za obrazem.</string>
     <string name="settings_surround_stereo_description_mobile">Pouze stereo – vždy dekódujte v aplikaci a posílejte čistý zvuk 2.0. Použijte to u vestavěného reproduktoru, sluchátek nebo stereo soundbaru, případně pokud zvuk zaostává za obrazem.</string>
-    <string name="settings_surround_forced_description">Prostorový zvuk – posílejte Dolby/DTS do skutečného přijímače 5.1/7.1. Pokud ztichne nebo se zadrhává, MyTV se i tak vrátí ke stereu a dá vám vědět.</string>
+    <string name="settings_surround_forced_description">Prostorový zvuk – posílejte Dolby/DTS do skutečného přijímače 5.1/7.1. Pokud ztichne nebo se zadrhává, MaorTV se i tak vrátí ke stereu a dá vám vědět.</string>
     <string name="settings_panel_width">Úprava šířky panelů</string>
     <string name="settings_panel_width_description">Změňte velikost panelů kategorií, seznamu a náhledu v Živé TV, filmech a seriálech.</string>
     <string name="settings_vod_layout">Rozvržení Filmů a Seriálů</string>
@@ -1159,8 +1159,8 @@
     <string name="settings_auto_frame_rate_warning_suffix">Na tomto televizoru se nedoporučuje: na Androidu nižším než 12 nelze frekvenci měnit plynule.</string>
     <string name="settings_auto_frame_rate_warning_title">Na tomto televizoru se nedoporučuje</string>
     <string name="settings_auto_frame_rate_warning_title_mobile">Na tomto zařízení se nedoporučuje</string>
-    <string name="settings_auto_frame_rate_warning_description">Toto zařízení běží na Androidu <xliff:g id="android_version">%1$s</xliff:g>. Na Androidu nižším než 12 televizor nedokáže MyTV sdělit, které obnovovací frekvence umí plynule přepínat, takže změna frekvence může na vteřinu nebo dvě zhasnout obrazovku – někdy i vícekrát během jednoho pořadu.\n\nDoporučujeme zde nechat automatickou snímkovou frekvenci vypnutou. Pokud váš televizor přepíná bez problémů, zapněte ji a uvidíte: můžete to kdykoli změnit zpět.</string>
-    <string name="settings_auto_frame_rate_warning_description_mobile">Toto zařízení běží na Androidu <xliff:g id="android_version">%1$s</xliff:g>. Na Androidu nižším než 12 zařízení nedokáže MyTV sdělit, které obnovovací frekvence umí plynule přepínat, takže změna frekvence může na vteřinu nebo dvě zhasnout obrazovku – někdy i vícekrát během jednoho pořadu.\n\nDoporučujeme zde nechat automatickou snímkovou frekvenci vypnutou. Pokud vaše obrazovka přepíná bez problémů, zapněte ji a uvidíte: můžete to kdykoli změnit zpět.</string>
+    <string name="settings_auto_frame_rate_warning_description">Toto zařízení běží na Androidu <xliff:g id="android_version">%1$s</xliff:g>. Na Androidu nižším než 12 televizor nedokáže MaorTV sdělit, které obnovovací frekvence umí plynule přepínat, takže změna frekvence může na vteřinu nebo dvě zhasnout obrazovku – někdy i vícekrát během jednoho pořadu.\n\nDoporučujeme zde nechat automatickou snímkovou frekvenci vypnutou. Pokud váš televizor přepíná bez problémů, zapněte ji a uvidíte: můžete to kdykoli změnit zpět.</string>
+    <string name="settings_auto_frame_rate_warning_description_mobile">Toto zařízení běží na Androidu <xliff:g id="android_version">%1$s</xliff:g>. Na Androidu nižším než 12 zařízení nedokáže MaorTV sdělit, které obnovovací frekvence umí plynule přepínat, takže změna frekvence může na vteřinu nebo dvě zhasnout obrazovku – někdy i vícekrát během jednoho pořadu.\n\nDoporučujeme zde nechat automatickou snímkovou frekvenci vypnutou. Pokud vaše obrazovka přepíná bez problémů, zapněte ji a uvidíte: můžete to kdykoli změnit zpět.</string>
     <string name="settings_auto_frame_rate_keep_off">Ponechat vypnuté</string>
     <string name="settings_auto_frame_rate_turn_on_anyway">Přesto zapnout</string>
     <string name="settings_language_request_workflow">Chcete přidat jazyk, který není v seznamu? Nejprve otevřete žádost o jazyk. Správce jej zaregistruje a připraví základní soubory překladů; jakmile se objeví na Hosted Weblate, můžete začít přispívat.</string>
@@ -1299,7 +1299,7 @@
     <string name="local_sync_received_items">Přijaté položky: <xliff:g id="count">%1$d</xliff:g></string>
     <string name="local_sync_sent">Vaše data byla odeslána</string>
     <string name="local_sync_failed">Synchronizace selhala</string>
-    <string name="local_sync_error_unreachable">Toto zařízení se nepodařilo kontaktovat. Otevřete na něm MyTV → Více → Místní synchronizace a zapněte Režim synchronizace. Obě zařízení musí být na stejné Wi-Fi.</string>
+    <string name="local_sync_error_unreachable">Toto zařízení se nepodařilo kontaktovat. Otevřete na něm MaorTV → Více → Místní synchronizace a zapněte Režim synchronizace. Obě zařízení musí být na stejné Wi-Fi.</string>
     <string name="local_sync_error_unauthorized">Druhé zařízení odmítlo spojení. PIN může být špatný, nebo si toto zařízení už nepamatuje.</string>
     <string name="local_sync_error_bad_payload">Přijatá data se nepodařilo přečíst. Pokud jste použili heslo, ověřte, že je na obou zařízeních stejné.</string>
     <string name="local_sync_error_unknown">Něco se pokazilo. Zkuste to znovu.</string>
@@ -1317,7 +1317,7 @@
     <string name="local_auto_sync_waiting">Čeká se, až to <xliff:g id="device">%1$s</xliff:g> povolí…</string>
     <string name="local_auto_sync_declined"><xliff:g id="device">%1$s</xliff:g> automatickou synchronizaci nepovolilo.</string>
     <string name="local_auto_sync_accept_title">Povolit automatickou synchronizaci?</string>
-    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> se chce s tímto zařízením synchronizovat samo, kdykoli je MyTV otevřené na obou. Dovnitř se dostane jen to, co povolíte na tomto zařízení, a kterékoli z nich ji může vypnout.</string>
+    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> se chce s tímto zařízením synchronizovat samo, kdykoli je MaorTV otevřené na obou. Dovnitř se dostane jen to, co povolíte na tomto zařízení, a kterékoli z nich ji může vypnout.</string>
     <string name="local_auto_sync_accept">Povolit</string>
     <string name="local_auto_sync_decline">Nepovolit</string>
     <string name="local_auto_sync_what_to_sync">Co toto zařízení synchronizuje</string>
@@ -1333,7 +1333,7 @@
     <string name="local_auto_sync_turned_off">Automatická synchronizace vypnuta na zařízení <xliff:g id="device">%1$s</xliff:g></string>
     <string name="local_auto_sync_unreachable">Zařízení <xliff:g id="device">%1$s</xliff:g> nedostupné, zkusí se to znovu</string>
     <string name="local_auto_sync_listen">Naslouchat automatické synchronizaci</string>
-    <string name="local_auto_sync_listen_description">Zapnuto: spárovaná zařízení se s tímto mohou synchronizovat, kdykoli je zde MyTV otevřené. Vypnuto: jen při zapnutém režimu synchronizace.</string>
+    <string name="local_auto_sync_listen_description">Zapnuto: spárovaná zařízení se s tímto mohou synchronizovat, kdykoli je zde MaorTV otevřené. Vypnuto: jen při zapnutém režimu synchronizace.</string>
     <string name="local_auto_sync_listening">Naslouchá</string>
     <string name="more_pane_last_backup">Poslední záloha</string>
     <string name="more_pane_encrypted">Zašifrováno</string>
@@ -1425,8 +1425,8 @@
     <string name="settings_multiview_keep_two">Nechat 2</string>
     <string name="settings_multiview_use_anyway">Přesto použít</string>
     <string name="settings_app_icon">Ikona aplikace</string>
-    <string name="settings_app_icon_summary">Barva ikony a loga MyTV</string>
-    <string name="settings_app_icon_sheet_mobile">Jak se MyTV zobrazí na vaší domovské obrazovce. Aplikace se jednou restartuje.</string>
+    <string name="settings_app_icon_summary">Barva ikony a loga MaorTV</string>
+    <string name="settings_app_icon_sheet_mobile">Jak se MaorTV zobrazí na vaší domovské obrazovce. Aplikace se jednou restartuje.</string>
     <string name="settings_brand_accent">Logo v barvě zvýraznění</string>
     <string name="app_icon_petrol">Petrolejová</string>
     <string name="app_icon_sunflower">Slunečnice</string>
@@ -1437,8 +1437,8 @@
     <string name="app_icon_olive">Olivová</string>
     <string name="app_icon_olive_cream">Olivová na krémové</string>
     <string name="app_icon_pixel">Pixel</string>
-    <string name="app_icon_restart_title">Restartovat MyTV?</string>
-    <string name="app_icon_restart_message">Vybrali jste novou ikonu a logo. Projeví se po restartu MyTV.</string>
+    <string name="app_icon_restart_title">Restartovat MaorTV?</string>
+    <string name="app_icon_restart_message">Vybrali jste novou ikonu a logo. Projeví se po restartu MaorTV.</string>
     <string name="app_icon_restart_now">Restartovat nyní</string>
     <string name="settings_navigation">Navigace</string>
     <string name="settings_navigation_description">Jak se chová nabídka vlevo</string>
@@ -1610,10 +1610,10 @@
     <string name="settings_help_epg_sources">Přidejte zdroj průvodce XMLTV podle odkazu, obnovte ho nebo ho odeberte. Zdroje plní TV průvodce a řádky pořadů v živé TV.</string>
     <string name="settings_help_guide_days">Kolik dní pořadů dopředu průvodce uchovává. Méně dní znamená rychlejší obnovu průvodce a menší databázi.</string>
     <string name="settings_help_catchup_timezone">Zpětné sledování přehrává pořady z archivu poskytovatele. Automaticky použije časové pásmo, které poskytovatel hlásí, a když žádné nehlásí, hodiny televize; pokud záznam přesto začíná ve špatný čas, zvolte pevný posun UTC. Zde také vyberete přehrávač pro zpětné sledování.</string>
-    <string name="settings_help_theme">MyTV je navržen pro tmavý motiv. Systém se řídí nastavením televize, pokud ho má; světlý se hodí do světlé místnosti.</string>
+    <string name="settings_help_theme">MaorTV je navržen pro tmavý motiv. Systém se řídí nastavením televize, pokud ho má; světlý se hodí do světlé místnosti.</string>
     <string name="settings_help_accent">Obarví tlačítka, záři výběru, ukazatele průběhu a zvýraznění všude. Vyberte předvolbu, nebo stiskněte OK pro paletu a libovolný hex kód.</string>
     <string name="settings_help_focus">Rámeček kolem prvku, který je vybraný. Zvolte jeho barvu a tloušťku, aby byl z gauče dobře vidět.</string>
-    <string name="settings_help_fonts">Písmo používané v celém MyTV a velikost textu. Vyskakovací okna používají stejné písmo.</string>
+    <string name="settings_help_fonts">Písmo používané v celém MaorTV a velikost textu. Vyskakovací okna používají stejné písmo.</string>
     <string name="settings_help_popup_size">Zvětší nebo zmenší vyskakovací okna, nabídky a dialogy jako celek. Použijte, když jsou okna stísněná nebo zakrývají příliš mnoho obrazovky.</string>
     <string name="settings_help_zoom">Změní velikost všeho na obrazovce. Větší se lépe čte z dálky, menší pojme víc obsahu. Pod 85 %% může TV boxům s malou pamětí dojít paměť.</string>
     <string name="settings_help_animations">Když je zapnuto, panely, nabídky a výběr se pohybují plynule. Vypnuto znamená, že se vše změní okamžitě.</string>
@@ -1623,13 +1623,13 @@
     <string name="settings_help_vod_layout">Filmový zobrazí obrázek vybraného titulu za mřížkou plakátů. Samostatné ukáže kategorie, tituly a podrobnosti vedle sebe.</string>
     <string name="settings_help_home">Vyberte, které řádky Domů zobrazí a v jakém pořadí, a jak bude vypadat řádek Právě populární.</string>
     <string name="settings_help_customize">Skryjte kategorie a položky, které nikdy nesledujete, pojmenujte kategorie po svém a seřaďte je podle sebe. Skryté věci se vrátí tady, nikdy se neztratí.</string>
-    <string name="settings_help_app_icon">Ikona MyTV na domovské obrazovce televize. Spouštěči může chvíli trvat, než změnu zobrazí.</string>
-    <string name="settings_help_brand_accent">Logo MyTV v nabídce, v sekci O aplikaci a v nastavení ukazuje trojúhelník přehrávání ve vaší barvě zvýraznění. Ikona na domovské obrazovce si ponechá své barvy.</string>
-    <string name="settings_help_startup">Co MyTV zobrazí po spuštění: Domů, naposledy sledovaný kanál, oblíbené, nebo kanál, který vyberete.</string>
-    <string name="settings_help_check_updates">Hned vyhledá na GitHubu novější MyTV a nabídne instalaci. Playlisty, oblíbené a nastavení zůstanou, jak jsou.</string>
-    <string name="settings_help_update_startup">Při každém spuštění MyTV hledá novou verzi a dá vědět, když nějaká je. Bez zeptání se nic nenainstaluje.</string>
-    <string name="settings_help_auto_start_boot">Otevře MyTV samo, jakmile televize nastartuje, na obrazovce zvolené v nastavení Spuštění aplikace. Android dovolí aplikaci otevřít se sama, jen pokud smí zobrazovat přes ostatní aplikace, proto se po zapnutí otevře obrazovka tohoto oprávnění. Některé televize ho nenabízejí a tam automatické spuštění fungovat nemůže.</string>
-    <string name="settings_help_auto_start_wake">Otevře MyTV pokaždé, když se televize probudí z režimu spánku, i když jste ji probudili kvůli jiné aplikaci. Pokud Spuštění aplikace otevírá kanál, každé probuzení spustí tento stream. Dokud je to zapnuté, MyTV udržuje malou službu na pozadí s tichým oznámením. Stejně jako automatické spuštění po zapnutí potřebuje oprávnění zobrazovat přes ostatní aplikace.</string>
+    <string name="settings_help_app_icon">Ikona MaorTV na domovské obrazovce televize. Spouštěči může chvíli trvat, než změnu zobrazí.</string>
+    <string name="settings_help_brand_accent">Logo MaorTV v nabídce, v sekci O aplikaci a v nastavení ukazuje trojúhelník přehrávání ve vaší barvě zvýraznění. Ikona na domovské obrazovce si ponechá své barvy.</string>
+    <string name="settings_help_startup">Co MaorTV zobrazí po spuštění: Domů, naposledy sledovaný kanál, oblíbené, nebo kanál, který vyberete.</string>
+    <string name="settings_help_check_updates">Hned vyhledá na GitHubu novější MaorTV a nabídne instalaci. Playlisty, oblíbené a nastavení zůstanou, jak jsou.</string>
+    <string name="settings_help_update_startup">Při každém spuštění MaorTV hledá novou verzi a dá vědět, když nějaká je. Bez zeptání se nic nenainstaluje.</string>
+    <string name="settings_help_auto_start_boot">Otevře MaorTV samo, jakmile televize nastartuje, na obrazovce zvolené v nastavení Spuštění aplikace. Android dovolí aplikaci otevřít se sama, jen pokud smí zobrazovat přes ostatní aplikace, proto se po zapnutí otevře obrazovka tohoto oprávnění. Některé televize ho nenabízejí a tam automatické spuštění fungovat nemůže.</string>
+    <string name="settings_help_auto_start_wake">Otevře MaorTV pokaždé, když se televize probudí z režimu spánku, i když jste ji probudili kvůli jiné aplikaci. Pokud Spuštění aplikace otevírá kanál, každé probuzení spustí tento stream. Dokud je to zapnuté, MaorTV udržuje malou službu na pozadí s tichým oznámením. Stejně jako automatické spuštění po zapnutí potřebuje oprávnění zobrazovat přes ostatní aplikace.</string>
     <string name="settings_help_dns">Vyhledává adresy poskytovatele přes zvolený server DNS místo serveru vaší sítě — hodí se, když je síť blokuje nebo přesměrovává.</string>
     <string name="settings_help_live_engine">ExoPlayer otevírá kanály mnohem rychleji a jako jediný umí živé titulky. mpv přehraje kanály, které ExoPlayer nezvládne, včetně neobvyklého zvuku. Kombinované volby zkusí druhý přehrávač, když první selže.</string>
     <string name="settings_help_hw">Používá hardwarový dekodér televize: plynulé 4K a méně tepla. Vypněte jen tehdy, když se některé streamy trhají nebo ukazují kostičky; práci pak převezme softwarový dekodér.</string>
@@ -1644,7 +1644,7 @@
     <string name="settings_help_timeshift_window">Jak daleko zpět může Pozastavit a přetočit živou TV jít u kanálu bez archivu. Delší uchová víc z kanálu v úložišti zařízení.</string>
     <string name="settings_help_resume">Zeptat se nabídne Pokračovat nebo Začít znovu, když má film nebo díl uloženou pozici. Vždy pokračovat naváže tam, kde jste skončili; Nikdy nepokračovat začne od začátku.</string>
     <string name="settings_help_mini">Malý přehrávač, který při procházení nechá kanál běžet v rohu. Zvolte jeho velikost a roh, ve kterém je.</string>
-    <string name="settings_help_pip">Stiskněte Domů nebo otevřete jinou aplikaci, když video hraje na celou obrazovku nebo v minipřehrávači, a bude hrát dál v malém okně nad zbytkem televize. Znovu otevřete MyTV a video se vrátí na celou obrazovku; zavřením okna přehrávání zastavíte. Multiview zůstává v MyTV.</string>
+    <string name="settings_help_pip">Stiskněte Domů nebo otevřete jinou aplikaci, když video hraje na celou obrazovku nebo v minipřehrávači, a bude hrát dál v malém okně nad zbytkem televize. Znovu otevřete MaorTV a video se vrátí na celou obrazovku; zavřením okna přehrávání zastavíte. Multiview zůstává v MaorTV.</string>
     <string name="settings_key_palette">Paleta</string>
     <string name="settings_live_preview_note">Změny se tu ukazují hned, ještě než řádek opustíte.</string>
     <string name="settings_synced_at">Synchronizováno <xliff:g id="when">%1$s</xliff:g></string>
@@ -1655,10 +1655,10 @@
     <string name="settings_profile_add">Přidat profil</string>
     <string name="settings_profile_add_line">Divák s vlastními oblíbenými, historií a nastavením</string>
     <plurals name="settings_help_language">
-        <item quantity="one">Jazyk všech nabídek a zpráv v MyTV. <xliff:g id="count">%1$d</xliff:g> jazyk; dokud nějaký nevyberete, řídí se jazykem televize.</item>
-        <item quantity="few">Jazyk všech nabídek a zpráv v MyTV. <xliff:g id="count">%1$d</xliff:g> jazyky; dokud nějaký nevyberete, řídí se jazykem televize.</item>
-        <item quantity="many">Jazyk všech nabídek a zpráv v MyTV. <xliff:g id="count">%1$d</xliff:g> jazyků; dokud nějaký nevyberete, řídí se jazykem televize.</item>
-        <item quantity="other">Jazyk všech nabídek a zpráv v MyTV. <xliff:g id="count">%1$d</xliff:g> jazyků; dokud nějaký nevyberete, řídí se jazykem televize.</item>
+        <item quantity="one">Jazyk všech nabídek a zpráv v MaorTV. <xliff:g id="count">%1$d</xliff:g> jazyk; dokud nějaký nevyberete, řídí se jazykem televize.</item>
+        <item quantity="few">Jazyk všech nabídek a zpráv v MaorTV. <xliff:g id="count">%1$d</xliff:g> jazyky; dokud nějaký nevyberete, řídí se jazykem televize.</item>
+        <item quantity="many">Jazyk všech nabídek a zpráv v MaorTV. <xliff:g id="count">%1$d</xliff:g> jazyků; dokud nějaký nevyberete, řídí se jazykem televize.</item>
+        <item quantity="other">Jazyk všech nabídek a zpráv v MaorTV. <xliff:g id="count">%1$d</xliff:g> jazyků; dokud nějaký nevyberete, řídí se jazykem televize.</item>
     </plurals>
     <plurals name="settings_profile_count">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> profil</item>
@@ -1699,8 +1699,8 @@
     <string name="settings_home_show_row">Zobrazit tento řádek</string>
     <string name="settings_home_move_row">Přesunout (▲ ▼, pak OK)</string>
     <string name="settings_line_remote_shortcuts_on">Vypnutí zachová vaše přiřazení</string>
-    <string name="settings_language_system_help">MyTV používá jazyk televize (nyní <xliff:g id="language">%1$s</xliff:g>). Vyberte níže jazyk, který chcete používat jen v MyTV.</string>
-    <string name="settings_language_pick_help">Používat <xliff:g id="language">%1$s</xliff:g> v MyTV bez ohledu na jazyk televize.</string>
+    <string name="settings_language_system_help">MaorTV používá jazyk televize (nyní <xliff:g id="language">%1$s</xliff:g>). Vyberte níže jazyk, který chcete používat jen v MaorTV.</string>
+    <string name="settings_language_pick_help">Používat <xliff:g id="language">%1$s</xliff:g> v MaorTV bez ohledu na jazyk televize.</string>
     <string name="settings_key_use">Použít</string>
     <string name="settings_line_metadata_source">Odkud pocházejí podrobnosti filmů a seriálů</string>
     <string name="settings_line_metadata_language">Děje, žánry a názvy z TMDB</string>
@@ -1756,7 +1756,7 @@
     <string name="settings_line_glass_bg">Pozadí, vzhled obrázku, sklo</string>
     <string name="settings_bg_background">Pozadí</string>
     <string name="settings_line_bg_background">Co je za každou obrazovkou</string>
-    <string name="settings_help_bg_background">Stage ukazuje vlastní jemné barvy MyTV. Obrázek ukazuje váš obrázek za každou obrazovkou. Prosté je plochá tmavá výplň.</string>
+    <string name="settings_help_bg_background">Stage ukazuje vlastní jemné barvy MaorTV. Obrázek ukazuje váš obrázek za každou obrazovkou. Prosté je plochá tmavá výplň.</string>
     <string name="settings_bg_stage">Stage</string>
     <string name="settings_bg_picture">Obrázek</string>
     <string name="settings_bg_plain">Prosté</string>

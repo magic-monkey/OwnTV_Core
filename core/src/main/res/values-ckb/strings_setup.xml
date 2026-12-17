@@ -29,15 +29,15 @@
     <string name="setup_get_started">دەست پێبکە</string>
     <string name="setup_display_size_title">با خوێندنەوە ئاسوودە بێت</string>
     <string name="setup_before_you_start">پێش دەستپێکردن</string>
-    <string name="setup_disclaimer">MyTV تەنها لێدەرێکی میدیایە. هیچ کەناڵ، لیستی پەخش یان ناوەڕۆکێکی تێدا نییە. تۆ بەرپرسیاری زیادکردنی سەرچاوەکانی Xtream، M3U، Stalker یان Jellyfin ی خۆتی کە بە شێوەیەکی یاسایی دەستت پێیان دەگات.</string>
+    <string name="setup_disclaimer">MaorTV تەنها لێدەرێکی میدیایە. هیچ کەناڵ، لیستی پەخش یان ناوەڕۆکێکی تێدا نییە. تۆ بەرپرسیاری زیادکردنی سەرچاوەکانی Xtream، M3U، Stalker یان Jellyfin ی خۆتی کە بە شێوەیەکی یاسایی دەستت پێیان دەگات.</string>
     <string name="setup_i_understand">تێدەگەم</string>
-    <string name="setup_set_up_owntv">ڕێکخستنی MyTV</string>
+    <string name="setup_set_up_owntv">ڕێکخستنی MaorTV</string>
     <string name="setup_setup_choice_description">لە سەرەتاوە دەست پێبکە، یان پرۆفایل، لیستی پەخش و دڵخوازەکانت لە فایلێکی پاشەکەوت یان ئامێرێکی تر بگەڕێنەوە.</string>
     <string name="setup_new_profile">پرۆفایلی نوێ</string>
     <string name="setup_create_profile_add_sources">پرۆفایلێک دروست بکە و سەرچاوە زیاد بکە</string>
     <string name="setup_import_profiles_playlists">هێنانی پرۆفایل &amp; لیستی پەخش لە فایلێکەوە</string>
     <string name="setup_sync_device">لە ئامێرێکی تر</string>
-    <string name="setup_sync_device_description">هەموو شتێک لە ئامێری MyTVی ترتەوە بە Wi-Fi کۆپی بکە</string>
+    <string name="setup_sync_device_description">هەموو شتێک لە ئامێری MaorTVی ترتەوە بە Wi-Fi کۆپی بکە</string>
     <string name="setup_add_playlist">زیادکردنی لیستی پەخش</string>
     <string name="setup_add_playlist_description">سەرچاوەیەک بۆ ئەم پرۆفایلە زیاد بکە، یان دواتر ڕێکی بخە.</string>
     <string name="setup_existing">هەبوو</string>
@@ -94,7 +94,7 @@
     <string name="setup_edit_source">دەستکاریکردنی سەرچاوە</string>
     <string name="setup_edit_from_phone">دەستکاریکردن لە ئامێرێکی تر</string>
     <string name="setup_edit_source_description">وردەکارییەکانی ئەم سەرچاوەیە نوێ بکەرەوە، یان ڕێکخستنی نوێکردنەوەی خۆکارەکەی بگۆڕە.</string>
-    <string name="setup_byo_source_description">MyTV لێدەرێکە — سەرچاوەی Xtream، M3U، Stalker یان Jellyfin ی خۆت بهێنە.</string>
+    <string name="setup_byo_source_description">MaorTV لێدەرێکە — سەرچاوەی Xtream، M3U، Stalker یان Jellyfin ی خۆت بهێنە.</string>
     <string name="setup_xtream">Xtream</string>
     <string name="setup_m3u">M3U / M3U8</string>
     <string name="setup_stalker_mac">Stalker (MAC)</string>
@@ -158,7 +158,7 @@
     <string name="setup_mag254">MAG254</string>
     <string name="setup_mag270">MAG270</string>
     <string name="setup_mag420">MAG420</string>
-    <string name="companion_pin_page_title">MyTV — PIN بنووسە</string>
+    <string name="companion_pin_page_title">MaorTV — PIN بنووسە</string>
     <string name="companion_pin_heading">PIN بنووسە</string>
     <string name="companion_pin_description">PINی 6 ژمارەیی کە لەسەر تیڤییەکەت پیشان دراوە بنووسە بۆ بەردەوامبوون.</string>
     <string name="companion_pin_placeholder">••••••</string>
@@ -173,18 +173,18 @@
     <string name="companion_open_subtitles_description">بۆ تیڤییەکەت چوونەژوورەوە بکە لە OpenSubtitles. وردەکارییەکانی API ی خۆت لە خوارەوە زیاد بکە تەنها ئەگەر هەتبێت.</string>
     <string name="companion_service_config_sent">وردەکارییەکانی پەیوەندی ئێستا لەسەر تیڤییەکەتن و چاوەڕێن. لەوێ بیانپشکنە و پاشەکەوتیان بکە.</string>
     <string name="companion_service_config_again">ناردنی وردەکاری پەیوەندیی جیاواز</string>
-    <string name="companion_add_page_title">MyTV — زیادکردنی سەرچاوە</string>
+    <string name="companion_add_page_title">MaorTV — زیادکردنی سەرچاوە</string>
     <string name="companion_add_heading">زیادکردنی سەرچاوە</string>
     <string name="companion_add_description">یەک سەرچاوە پڕ بکەرەوە و ناردن دابگرە. لەسەر تیڤییەکە دەردەکەوێت — کاتێک ئامادە بووی ڕیمۆتەکە هەڵبگرە و لەوێ دەستپێکردنی هێنان دابگرە.</string>
     <string name="companion_default_playlist">لیستی پەخشی بنەڕەتی</string>
     <string name="companion_send_to_tv">ناردن بۆ تیڤی</string>
     <string name="companion_sync_xtream_hint">چی هاوکات بکرێت — ئێستا یەکەم جار دەهێنرێت، دواتر لە پاشبنەمادا هاوکات دەبێت، کوژاو هەرگیز وەرناگیرێت.</string>
     <string name="companion_sync_stalker_hint">چی هاوکات بکرێت — ڕاستەوخۆ بنەڕەتی ئێستایە؛ فیلم/زنجیرە بنەڕەتی دواتر (VODی Stalker خاوە).</string>
-    <string name="companion_saved_page_title">MyTV — نێردرا</string>
+    <string name="companion_saved_page_title">MaorTV — نێردرا</string>
     <string name="companion_saved_heading">بۆ تیڤییەکەت نێردرا ✓</string>
     <string name="companion_saved_source_body"><xliff:g id="name">%1$s</xliff:g> ئێستا لەسەر شاشەی زیادکردنی سەرچاوەی تیڤییەکەیە. وردەکارییەکان لەوێ بپشکنە و دەستپێکردنی هێنان لەسەر ڕیمۆتەکە دابگرە.</string>
     <string name="companion_saved_send_another">ناردنی سەرچاوەیەکی تر</string>
-    <string name="companion_edit_page_title">MyTV — دەستکاریکردنی سەرچاوە</string>
+    <string name="companion_edit_page_title">MaorTV — دەستکاریکردنی سەرچاوە</string>
     <string name="companion_edit_heading">دەستکاریکردنی <xliff:g id="name">%1$s</xliff:g></string>
     <string name="companion_edit_description">ئەوەی دەتەوێت بیگۆڕە و ناردن بۆ تیڤی دابگرە. خانەی بەتاڵ بەهای ئێستای خۆی دەهێڵێتەوە. گۆڕانکارییەکان لەسەر تیڤییەکە دەردەکەون — لەوێ بە ڕیمۆتەکە پاشەکەوتکردن دابگرە.</string>
     <string name="companion_keep_current">بەتاڵی بهێڵەرەوە بۆ هێشتنەوەی ئێستا</string>
@@ -194,9 +194,9 @@
     <string name="companion_saved_backup_link">ناردنی فایلێکی جیاواز</string>
     <string name="companion_saved_image_body">وێنەکەت ئێستا پاشبنەمای تیڤییەکەیە.</string>
     <string name="companion_saved_image_link">ناردنی وێنەیەکی جیاواز</string>
-    <string name="companion_backup_page_title">MyTV — گەڕاندنەوەی پاشەکەوت</string>
+    <string name="companion_backup_page_title">MaorTV — گەڕاندنەوەی پاشەکەوت</string>
     <string name="companion_backup_heading">گەڕاندنەوەی پاشەکەوتێک</string>
-    <string name="companion_backup_description">فایلێکی پاشەکەوتی MyTV هەڵبژێرە (.own، یان .jsonی کۆنتر) و ناردن دابگرە. دەگوازرێتەوە بۆ تیڤییەکە — ڕیمۆتەکە هەڵبگرە و لەوێ هەڵبژێرە چی بگەڕێنرێتەوە.</string>
+    <string name="companion_backup_description">فایلێکی پاشەکەوتی MaorTV هەڵبژێرە (.own، یان .jsonی کۆنتر) و ناردن دابگرە. دەگوازرێتەوە بۆ تیڤییەکە — ڕیمۆتەکە هەڵبگرە و لەوێ هەڵبژێرە چی بگەڕێنرێتەوە.</string>
     <string name="companion_backup_file">فایلی پاشەکەوت</string>
     <string name="companion_choose_backup">تکایە سەرەتا فایلێکی پاشەکەوت هەڵبژێرە.</string>
     <string name="companion_playlist_file">یان فایلی لیستی پەخش بار بکە</string>
@@ -205,23 +205,23 @@
     <string name="companion_upload_failed">بارکردن سەرکەوتوو نەبوو (HTTP <xliff:g id="status">%1$d</xliff:g>). PIN بپشکنە و دووبارە هەوڵبدەرەوە.</string>
     <string name="companion_could_not_reach">نەتوانرا بە تیڤییەکە بگەیت. لەسەر هەمان Wi-Fi بمێنەرەوە و دووبارە هەوڵبدەرەوە.</string>
     <string name="companion_could_not_read">نەتوانرا ئەو فایلە بخوێنرێتەوە.</string>
-    <string name="companion_image_page_title">MyTV — وێنەی پاشبنەما</string>
+    <string name="companion_image_page_title">MaorTV — وێنەی پاشبنەما</string>
     <string name="companion_image_heading">ناردنی وێنەی پاشبنەما</string>
     <string name="companion_image_description">وێنەیەک (JPG، PNG یان WebP) هەڵبژێرە و ناردن دابگرە. دەبێتە وێنەی پاشبنەما لە پشت ڕووکاری تیڤییەکە.</string>
     <string name="companion_image_file">فایلی وێنە</string>
     <string name="companion_choose_image">تکایە سەرەتا وێنەیەک هەڵبژێرە.</string>
     <string name="companion_image_too_large">ئەو وێنەیە زۆر گەورەیە (زۆرترین 25 MB).</string>
-    <string name="companion_download_page_title">MyTV — داگرتنی پاشەکەوت</string>
+    <string name="companion_download_page_title">MaorTV — داگرتنی پاشەکەوت</string>
     <string name="companion_download_heading">پاشەکەوتەکەت دابگرە</string>
-    <string name="companion_download_description">تیڤییەکەت فایلێکی پاشەکەوتی MyTVی ئامادە کردووە. دوگمەکە دابگرە بۆ پاشەکەوتکردنی لەسەر ئەم ئامێرە (owntv-backup.own). لە شوێنێکی پارێزراو بیهێڵەرەوە — دواتر دەتوانیت لێیەوە بیگەڕێنیتەوە.</string>
+    <string name="companion_download_description">تیڤییەکەت فایلێکی پاشەکەوتی MaorTVی ئامادە کردووە. دوگمەکە دابگرە بۆ پاشەکەوتکردنی لەسەر ئەم ئامێرە (owntv-backup.own). لە شوێنێکی پارێزراو بیهێڵەرەوە — دواتر دەتوانیت لێیەوە بیگەڕێنیتەوە.</string>
     <string name="companion_download_backup">داگرتنی پاشەکەوت</string>
     <string name="companion_error_bad_request">داواکاری هەڵەیە</string>
     <string name="companion_error_body_too_large">ناوەڕۆکی داواکارییەکە زۆر گەورەیە.</string>
     <string name="companion_error_unauthorized">ڕێگەپێنەدراو. PIN بپشکنە و دووبارە هەوڵبدەرەوە.</string>
     <string name="companion_error_not_found">نەدۆزرایەوە.</string>
     <string name="companion_error_pair_failed">نەتوانرا لەگەڵ ئەم ئامێرە جووت بکرێت.</string>
-    <string name="local_sync_browser_title">هاوکاتکردنی ناوخۆیی MyTV</string>
-    <string name="local_sync_browser_body">ئەم ناونیشانە بۆ ئەپی MyTVە لەسەر ئامێرە ترەکەت. لەوێ هاوکاتکردنی ناوخۆیی بکەرەوە و ئەم ئامێرە لە لیستەکە هەڵبژێرە.</string>
+    <string name="local_sync_browser_title">هاوکاتکردنی ناوخۆیی MaorTV</string>
+    <string name="local_sync_browser_body">ئەم ناونیشانە بۆ ئەپی MaorTVە لەسەر ئامێرە ترەکەت. لەوێ هاوکاتکردنی ناوخۆیی بکەرەوە و ئەم ئامێرە لە لیستەکە هەڵبژێرە.</string>
     <string name="companion_error_no_backup">هیچ پاشەکەوتێک بەردەست نییە.</string>
     <string name="companion_error_backup_too_large">پاشەکەوتەکە زۆر گەورەیە.</string>
     <string name="companion_error_empty_backup">پاشەکەوتەکە بەتاڵە.</string>
@@ -258,7 +258,7 @@
     <string name="setup_step_playlist">لیستی پەخش</string>
     <string name="setup_step_ready">ئامادە</string>
     <string name="setup_key_previous_step">هەنگاوی پێشوو</string>
-    <string name="setup_welcome_title">بەخێربێیت بۆ MyTV</string>
+    <string name="setup_welcome_title">بەخێربێیت بۆ MaorTV</string>
     <string name="setup_welcome_sub">لێدەری IPTVی خۆت. زمانێک هەڵبژێرە بۆ دەستپێکردن — دواتر لە ڕێکخستنەکان دەتوانیت بیگۆڕیت.</string>
     <plurals name="setup_languages_all">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> زمان</item>
@@ -268,8 +268,8 @@
     <string name="setup_display_sub_mobile">ڕووکار و دەقەکەی چەند گەورەن لەسەر ئەم تەلەفۆنە. ڕیزی خوارەوە بە درێژایی گۆڕانکارییەکان دەگۆڕێت.</string>
     <string name="setup_line_zoom">هەموو شتێک لەسەر شاشە</string>
     <string name="setup_line_font">تەنها دەق</string>
-    <string name="setup_line_app_icon">MyTV چۆن لەسەر شاشەی سەرەکی تیڤییەکە دەردەکەوێت</string>
-    <string name="setup_line_app_icon_mobile">MyTV چۆن لەسەر شاشەی سەرەکی ئامێرەکەت دەردەکەوێت</string>
+    <string name="setup_line_app_icon">MaorTV چۆن لەسەر شاشەی سەرەکی تیڤییەکە دەردەکەوێت</string>
+    <string name="setup_line_app_icon_mobile">MaorTV چۆن لەسەر شاشەی سەرەکی ئامێرەکەت دەردەکەوێت</string>
     <string name="setup_restore_card_line">لە فایلێکەوە، یان بە شێوەی دوورەدەست لە ئامێرێکی ترەوە</string>
     <string name="setup_device_appear">ئەو ئامێرانەی دۆخی هاوکاتکردنیان کراوەیە لێرە دەردەکەون</string>
     <string name="setup_device_address_hint">یان ناونیشانی ئامێرەکەی تر بنووسە</string>

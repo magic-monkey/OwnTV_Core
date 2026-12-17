@@ -30,7 +30,7 @@
     <string name="content_genre_scifi">Zientzia fikzioa</string>
     <string name="content_genre_series">Telesailak</string>
     <string name="content_genre_sport">Kirola</string>
-    <string name="content_exit_owntv">MyTV itxi?</string>
+    <string name="content_exit_owntv">MaorTV itxi?</string>
     <string name="content_exit_confirmation">Ziur aplikazioa itxi nahi duzula?</string>
     <string name="content_restore_incomplete_title">Leheneratze batek ez du amaitu</string>
     <string name="content_restore_incomplete_message">Aplikazioa itxi egin da <xliff:g id="description">%1$s</xliff:g> leheneratzen ari zela, beraz baliteke zati bat falta izatea. Ez da ezer ezabatu — exekutatu berriro leheneratze bera Ezarpenak → Babeskopia eta leheneratzea atalean, gainerakoa osatzeko.</string>
@@ -158,7 +158,7 @@
     <string name="content_storage_choose_folder">Aukeratu beste karpeta bat…</string>
     <string name="content_storage_chosen_folder">Aukeratutako karpeta</string>
     <string name="content_storage_folder_lost">Karpeta hori ez dago eskuragarri jada. Aukeratu berriro, edo hautatu beste bat.</string>
-    <string name="content_storage_folder_fallback">Zure deskarga-karpeta ez dago eskuragarri oraintxe, beraz deskargak MyTVren karpeta propioan gordetzen ari dira berriro eskuragarri egon arte.</string>
+    <string name="content_storage_folder_fallback">Zure deskarga-karpeta ez dago eskuragarri oraintxe, beraz deskargak MaorTVren karpeta propioan gordetzen ari dira berriro eskuragarri egon arte.</string>
     <string name="content_downloads_queued">Ilaran…</string>
     <string name="content_downloads_failed_group">Huts egin dutenak</string>
     <string name="content_downloads_play">Erreproduzitu</string>
@@ -222,7 +222,7 @@
     <string name="content_epg_favourite">Gogokoa</string>
     <string name="content_epg_unfavourite">Kendu gogokoetatik</string>
     <string name="content_epg_player_choice_description">Ezarri aukera iraunkor bat Ezarpenak › Berrikusi atalean.</string>
-    <string name="content_epg_own_player">MyTV erreproduzigailua</string>
+    <string name="content_epg_own_player">MaorTV erreproduzigailua</string>
     <string name="content_epg_external_player">Kanpoko erreproduzigailua</string>
     <string name="content_epg_time_offset">EPGaren ordu-desplazamendua</string>
     <string name="content_epg_shift_minutes"><xliff:g id="sign">%1$s</xliff:g><xliff:g id="minutes">%2$s</xliff:g>m</string>

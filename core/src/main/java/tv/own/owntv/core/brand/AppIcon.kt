@@ -5,7 +5,7 @@ import androidx.annotation.StringRes
 import tv.own.owntv.core.R
 
 /**
- * The nine colours of the MyTV icon and logo. The launcher art (foregrounds, banners, themed-icon
+ * The nine colours of the MaorTV icon and logo. The launcher art (foregrounds, banners, themed-icon
  * layer) comes from `tools/brand/render_mtv.py`; the in-app vectors from `tools/brand/make_inapp_brand.py`.
  *
  * Each colour is its own launcher activity in the host app: `MainActivity` + [activitySuffix]. Eggshell, the
@@ -23,17 +23,17 @@ enum class AppIcon(
     /** ARGB of the wordmark's "TV" on a dark surface. */
     val accent: Long,
 ) {
-    PETROL("Petrol", R.string.app_icon_petrol, R.drawable.owntv_mark_petrol, R.drawable.owntv_mark_small_petrol, R.drawable.owntv_banner_petrol, 0xFF5CC2BC),
-    SUNFLOWER("Sunflower", R.string.app_icon_sunflower, R.drawable.owntv_mark_sunflower, R.drawable.owntv_mark_small_sunflower, R.drawable.owntv_banner_sunflower, 0xFFFFD24D),
-    COBALT("Cobalt", R.string.app_icon_cobalt, R.drawable.owntv_mark_cobalt, R.drawable.owntv_mark_small_cobalt, R.drawable.owntv_banner_cobalt, 0xFF8AAAFF),
-    TOMATO("Tomato", R.string.app_icon_tomato, R.drawable.owntv_mark_tomato, R.drawable.owntv_mark_small_tomato, R.drawable.owntv_banner_tomato, 0xFFFF9C84),
-    BOARD("Board", R.string.app_icon_board, R.drawable.owntv_mark_board, R.drawable.owntv_mark_small_board, R.drawable.owntv_banner_board, 0xFF52DBC8),
-    EGGSHELL("", R.string.app_icon_eggshell, R.drawable.owntv_mark_eggshell, R.drawable.owntv_mark_small_eggshell, R.drawable.owntv_banner_eggshell, 0xFF86D3DB),
-    OLIVE("Olive", R.string.app_icon_olive, R.drawable.owntv_mark_olive, R.drawable.owntv_mark_small_olive, R.drawable.owntv_banner_olive, 0xFFA5CC4E),
-    OLIVE_CREAM("OliveCream", R.string.app_icon_olive_cream, R.drawable.owntv_mark_olive_cream, R.drawable.owntv_mark_small_olive_cream, R.drawable.owntv_banner_olive_cream, 0xFFA5CC4E),
+    PETROL("Petrol", R.string.app_icon_petrol, R.drawable.maortv_mark, R.drawable.maortv_mark, R.drawable.owntv_banner_petrol, 0xFF5CC2BC),
+    SUNFLOWER("Sunflower", R.string.app_icon_sunflower, R.drawable.maortv_mark, R.drawable.maortv_mark, R.drawable.owntv_banner_sunflower, 0xFFFFD24D),
+    COBALT("Cobalt", R.string.app_icon_cobalt, R.drawable.maortv_mark, R.drawable.maortv_mark, R.drawable.owntv_banner_cobalt, 0xFF8AAAFF),
+    TOMATO("Tomato", R.string.app_icon_tomato, R.drawable.maortv_mark, R.drawable.maortv_mark, R.drawable.owntv_banner_tomato, 0xFFFF9C84),
+    BOARD("Board", R.string.app_icon_board, R.drawable.maortv_mark, R.drawable.maortv_mark, R.drawable.owntv_banner_board, 0xFF52DBC8),
+    EGGSHELL("", R.string.app_icon_eggshell, R.drawable.maortv_mark, R.drawable.maortv_mark, R.drawable.owntv_banner_eggshell, 0xFF86D3DB),
+    OLIVE("Olive", R.string.app_icon_olive, R.drawable.maortv_mark, R.drawable.maortv_mark, R.drawable.owntv_banner_olive, 0xFFA5CC4E),
+    OLIVE_CREAM("OliveCream", R.string.app_icon_olive_cream, R.drawable.maortv_mark, R.drawable.maortv_mark, R.drawable.owntv_banner_olive_cream, 0xFFA5CC4E),
 
     // Pixel keeps its name and dot-matrix banner theme, but its mark is the M like every other colour.
-    PIXEL("Pixel", R.string.app_icon_pixel, R.drawable.owntv_mark_pixel, R.drawable.owntv_mark_small_pixel, R.drawable.owntv_banner_pixel, 0xFF52DBC8);
+    PIXEL("Pixel", R.string.app_icon_pixel, R.drawable.maortv_mark, R.drawable.maortv_mark, R.drawable.owntv_banner_pixel, 0xFF52DBC8);
 
     /**
      * Whether the mark's play triangle sits where the host app can tint it with the accent. True for

@@ -323,7 +323,7 @@
     <string name="multiview_tile_show_picture">وێنەکە پیشان بدە</string>
     <string name="multiview_sound_only_note">تەنها دەنگ — هێشتا یەکێکە لە ستریمەکانی دابینکەرەکەت\'</string>
     <string name="player_trailer_skip">تێپەڕاندن 10 چرکە</string>
-    <string name="player_trailer_blocked_title">ئەم ترەیلەرە ناتوانرێت’ لە MyTV پەخش بکرێت</string>
+    <string name="player_trailer_blocked_title">ئەم ترەیلەرە ناتوانرێت’ لە MaorTV پەخش بکرێت</string>
     <string name="player_trailer_blocked_body">خاوەنەکەی تەنها ڕێگە دەدات لە YouTube پەخش بکرێت.</string>
     <string name="player_trailer_open_youtube">لە YouTube بیکەرەوە</string>
     <string name="player_lock_screen">قفڵکردنی شاشە</string>

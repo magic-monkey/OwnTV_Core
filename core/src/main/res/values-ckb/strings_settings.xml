@@ -31,7 +31,7 @@
     <string name="settings_static">جێگیر</string>
     <string name="settings_dynamic">ئۆتۆماتیکی</string>
     <string name="settings_use_proxy">بەکارهێنانی پرۆکسی</string>
-    <string name="settings_proxy_description">هەموو هاتوچۆ و پەخشی MyTV لە ڕێگەی پرۆکسییەکی HTTP بنێرە.</string>
+    <string name="settings_proxy_description">هەموو هاتوچۆ و پەخشی MaorTV لە ڕێگەی پرۆکسییەکی HTTP بنێرە.</string>
     <string name="settings_host">هۆست</string>
     <string name="settings_proxy_host_hint">proxy.example.com</string>
     <string name="settings_port">پۆرت</string>
@@ -146,7 +146,7 @@
         <item quantity="other"><xliff:g id="remaining">%1$d</xliff:g> / <xliff:g id="limit">%2$d</xliff:g> ماوە</item>
     </plurals>
     <string name="settings_metadata_active_source">سەرچاوەی چالاک</string>
-    <string name="settings_metadata_shared_worker_description">MyTV Worker · بێ ڕێکخستن</string>
+    <string name="settings_metadata_shared_worker_description">MaorTV Worker · بێ ڕێکخستن</string>
     <string name="settings_metadata_connection">پەیوەندی</string>
     <string name="settings_metadata_remote_advanced">وەرگرتنی زانیاری پێشکەوتووی TMDB</string>
     <string name="settings_metadata_remote_advanced_description">کلیلی API ی TMDB ی خۆت یان Workerـی خۆ-میوانداری بەکاربهێنە لەجیاتی ئەوەی هاوبەشی بنەڕەتی.</string>
@@ -161,13 +161,13 @@
     <string name="settings_open_subtitles_api_key">کلیلی API ی ئەپی OpenSubtitles</string>
     <string name="settings_worker_server_url">URLی Worker / سێرڤەر</string>
     <string name="settings_shared">هاوبەش</string>
-    <string name="settings_open_subtitles_access_priority">هەردووکیان بەتاڵ بهێڵەرەوە بۆ Workerـی هاوبەشی MyTV. URLی Workerـی تایبەت لە کلیلی API ی ڕاستەوخۆ پێشترە. دانیشتنی هەژمار تایبەتە بە هەر پرۆفایلێک.</string>
+    <string name="settings_open_subtitles_access_priority">هەردووکیان بەتاڵ بهێڵەرەوە بۆ Workerـی هاوبەشی MaorTV. URLی Workerـی تایبەت لە کلیلی API ی ڕاستەوخۆ پێشترە. دانیشتنی هەژمار تایبەتە بە هەر پرۆفایلێک.</string>
     <string name="settings_remove_custom_access">لابردنی دەستپێگەیشتنی تایبەت</string>
     <string name="settings_metadata_key_label">کلیل</string>
     <string name="settings_metadata_server_label">سێرڤەر</string>
     <string name="settings_metadata_clear_advanced_title">وازهێنان لە بەکارهێنانی کلیلی خۆت؟</string>
-    <string name="settings_metadata_clear_advanced_message">کلیلی API ی TMDB و ناونیشانی سێرڤەری خۆ-میوانداریت لەسەر ئەم ئامێرە دەسڕدرێنەوە، و MyTV دەگەڕێتەوە بۆ خزمەتگوزاری هاوبەشی ناوەکی بە بەشی ڕۆژانەی خۆی.</string>
-    <string name="settings_metadata_fair_share">خزمەتگوزاری ناوەکی لەنێوان هەموو بەکارهێنەرانی MyTV هاوبەشە. ئەگەر هەر بەشێکی خولەکی، کاتژمێری یان ڕۆژانە تەواو بێت، وردەکارییەکانی TMDB ڕادەوەستن تا ئەو ماوەیە دووبارە دەست پێدەکاتەوە؛ زانیاری لیستی پەخش بەردەوام کار دەکات. کلیل یان Workerـی خۆت ئەم بەشە لادەبات.</string>
+    <string name="settings_metadata_clear_advanced_message">کلیلی API ی TMDB و ناونیشانی سێرڤەری خۆ-میوانداریت لەسەر ئەم ئامێرە دەسڕدرێنەوە، و MaorTV دەگەڕێتەوە بۆ خزمەتگوزاری هاوبەشی ناوەکی بە بەشی ڕۆژانەی خۆی.</string>
+    <string name="settings_metadata_fair_share">خزمەتگوزاری ناوەکی لەنێوان هەموو بەکارهێنەرانی MaorTV هاوبەشە. ئەگەر هەر بەشێکی خولەکی، کاتژمێری یان ڕۆژانە تەواو بێت، وردەکارییەکانی TMDB ڕادەوەستن تا ئەو ماوەیە دووبارە دەست پێدەکاتەوە؛ زانیاری لیستی پەخش بەردەوام کار دەکات. کلیل یان Workerـی خۆت ئەم بەشە لادەبات.</string>
     <string name="settings_metadata_limit_reached">بەشی ڕۆژانەی مێتاداتا تەواو بوو — کلیلی TMDB ی خۆت لە ڕێکخستنەکان → مێتاداتا زیاد بکە بۆ لابردنی ئەم سنوورە.</string>
     <string name="settings_metadata_language">زمانی مێتاداتا</string>
     <string name="settings_metadata_language_description">زمانی چیرۆک، ژانر &amp; ناونیشانەکان لە TMDB. ئەو خانانەی TMDB وەرینەگێڕاون بە ئینگلیزی دەمێننەوە. وردەکارییەکان بۆ هەر زمانێک کاش دەکرێن، بۆیە گەڕانەوە یەکسەرە.</string>
@@ -309,9 +309,9 @@
     <string name="settings_audio_passthrough">تێپەڕاندنی Dolby و DTS</string>
     <string name="settings_audio_passthrough_description">کراوە: Dolby و DTS بێ دیکۆدکردن بۆ تیڤی، ساوندبار یان ڕیسیڤەر دەنێردرێن کاتێک دەڵێت دەتوانێت پەخشیان بکات (ExoPlayer). کوژاوە: ئەپەکە دیکۆدیان دەکات، هێشتا وەک دەنگی دەورەبەر ئەگەر Surround sound ڕێگە بدات. mpv هەمیشە دیکۆد دەکات. لە کاتی چالاکبوونی Night mode یان Volume leveling بەکار نایەت.</string>
     <string name="settings_ffmpeg_audio">دەنگی FFmpeg بۆ ExoPlayer</string>
-    <string name="settings_ffmpeg_audio_description">کراوە: ExoPlayer دەتوانێت ئەو دەنگانەش دیکۆد بکات کە ئامێرەکەت دیکۆدەری بۆ نییە، وەک DTS، TrueHD یان MP2. دیکۆدەرەکانی خودی ئامێر هێشتا یەکەمن. کوژاوە: ExoPlayer تەنها دیکۆدەری ئامێر بەکاردێنێت. mpv هەمیشە بە FFmpeg دیکۆد دەکات. گۆڕینی ئەمە MyTV دووبارە دەست پێدەکاتەوە.</string>
+    <string name="settings_ffmpeg_audio_description">کراوە: ExoPlayer دەتوانێت ئەو دەنگانەش دیکۆد بکات کە ئامێرەکەت دیکۆدەری بۆ نییە، وەک DTS، TrueHD یان MP2. دیکۆدەرەکانی خودی ئامێر هێشتا یەکەمن. کوژاوە: ExoPlayer تەنها دیکۆدەری ئامێر بەکاردێنێت. mpv هەمیشە بە FFmpeg دیکۆد دەکات. گۆڕینی ئەمە MaorTV دووبارە دەست پێدەکاتەوە.</string>
     <string name="settings_line_ffmpeg_audio">بۆ ئەو دەنگەی ئامێر ناتوانێت دیکۆدی بکات</string>
-    <string name="settings_ffmpeg_audio_restart_message">دیکۆدەری دەنگ دوای دووبارە دەستپێکردنەوەی MyTV دەگۆڕێت.</string>
+    <string name="settings_ffmpeg_audio_restart_message">دیکۆدەری دەنگ دوای دووبارە دەستپێکردنەوەی MaorTV دەگۆڕێت.</string>
     <string name="settings_night_mode">دۆخی شەو</string>
     <string name="settings_night_mode_description">دیمەنە بەدەنگەکان نزم دەکاتەوە و قسەی کزەکان بەرز دەکاتەوە، بۆ سەیرکردن بە دەنگێکی نزم.</string>
     <string name="settings_volume_leveling">هاوسەنگکردنی دەنگ</string>
@@ -337,15 +337,15 @@
     <string name="settings_player_zoom">زوومی لێدەر</string>
     <string name="settings_app_group">ئەپ</string>
     <string name="settings_app_startup">دەستپێکردنی ئەپ</string>
-    <string name="settings_app_startup_description">MyTV لە کاتی دەستپێکردندا چی دەکاتەوە</string>
+    <string name="settings_app_startup_description">MaorTV لە کاتی دەستپێکردندا چی دەکاتەوە</string>
     <string name="settings_check_updates">پشکنینی نوێکردنەوە</string>
     <string name="settings_check_updates_description">دوایین وەشان لە GitHub Releases وەربگرە</string>
     <string name="settings_update_startup">لە دەستپێکردندا نوێکردنەوە بپشکنە</string>
     <string name="settings_update_startup_description">کاتێک ئەپەکە دەکرێتەوە بەدوای وەشانێکی نوێدا بگەڕێ</string>
     <string name="settings_auto_start_boot">دەستپێکردنی خۆکار لە کاتی بوتدا</string>
-    <string name="settings_auto_start_boot_description">کاتێک تیڤی دەکرێتەوە MyTV بکەرەوە</string>
+    <string name="settings_auto_start_boot_description">کاتێک تیڤی دەکرێتەوە MaorTV بکەرەوە</string>
     <string name="settings_auto_start_wake">دەستپێکردنی خۆکار لە کاتی بەخەبەرهاتن</string>
-    <string name="settings_auto_start_wake_description">کاتێک تیڤی لە خەو بەخەبەر دێت MyTV بکەرەوە</string>
+    <string name="settings_auto_start_wake_description">کاتێک تیڤی لە خەو بەخەبەر دێت MaorTV بکەرەوە</string>
     <string name="settings_auto_start_needs_overlay">پێویستی بە “Display over other apps” هەیە</string>
     <string name="settings_about">دەربارە</string>
     <string name="settings_live_latency">دواکەوتنی ڕاستەوخۆ</string>
@@ -633,7 +633,7 @@
     <string name="settings_guide_synced">ڕێنمای تیڤی هاوکات کرا</string>
     <string name="settings_guide_sync_failed">هاوکاتکردنی ڕێنمای تیڤی سەرکەوتوو نەبوو</string>
     <string name="settings_restore_remote_title">گەڕاندنەوە لە ئامێرێکی تر</string>
-    <string name="settings_restore_remote_description">لە هەر ئامێرێکدا کە وێبگەڕی هەبێت و لەسەر هەمان Wi-Fi بێت — تەلەفۆن، کۆمپیوتەر یان تیڤییەکی تر — QR سکان بکە (یان URL بکەرەوە)، ئەم PIN بنووسە، فایلی پاشەکەوتی MyTVـەکەت هەڵبژێرە و بینێرە. پاشان لێرە هەڵدەبژێریت چی بگەڕێنرێتەوە.</string>
+    <string name="settings_restore_remote_description">لە هەر ئامێرێکدا کە وێبگەڕی هەبێت و لەسەر هەمان Wi-Fi بێت — تەلەفۆن، کۆمپیوتەر یان تیڤییەکی تر — QR سکان بکە (یان URL بکەرەوە)، ئەم PIN بنووسە، فایلی پاشەکەوتی MaorTVـەکەت هەڵبژێرە و بینێرە. پاشان لێرە هەڵدەبژێریت چی بگەڕێنرێتەوە.</string>
     <string name="settings_try_again">دووبارە هەوڵبدەرەوە</string>
     <string name="settings_new_pin">دووبارە دەستپێبکەرەوە بە PINێکی نوێ</string>
     <string name="settings_download_remote_title">داگرتن لەسەر ئامێرێکی تر</string>
@@ -648,7 +648,7 @@
     <string name="settings_catchup_timezone_automatic">خۆکار</string>
     <string name="settings_catchup_timezone_device">ئامێر</string>
     <string name="settings_catchup_player_ask">هەمیشە بپرسە</string>
-    <string name="settings_catchup_player_internal">لێدەری MyTV</string>
+    <string name="settings_catchup_player_internal">لێدەری MaorTV</string>
     <string name="settings_catchup_player_external">لێدەری دەرەکی</string>
     <string name="settings_download_folder_title">بوخچەی داگرتن هەڵبژێرە</string>
     <string name="settings_pick_background_title">وێنەی پاشبنەما هەڵبژێرە</string>
@@ -790,9 +790,9 @@
     <string name="settings_sources_ignore_limit">Ignore connection limit</string>
     <string name="settings_sources_ignore_limit_on">Connection limit ignored: Multiview and recordings may open more streams than this playlist reports. A stream the provider refuses still says so.</string>
     <string name="settings_sources_probe_title">Test this playlist?</string>
-    <string name="settings_sources_probe_warning">Many providers never say how many channels you may watch at the same time, so MyTV finds out by opening a few and seeing which ones survive. Anything playing now will stop, and this can take up to two minutes.</string>
+    <string name="settings_sources_probe_warning">Many providers never say how many channels you may watch at the same time, so MaorTV finds out by opening a few and seeing which ones survive. Anything playing now will stop, and this can take up to two minutes.</string>
     <string name="settings_sources_probe_running">Checking how many channels this provider allows… (<xliff:g id="current">%1$d</xliff:g> of <xliff:g id="total">%2$d</xliff:g>)</string>
-    <string name="settings_sources_probe_unknown">MyTV could not work out how many channels this provider allows.</string>
+    <string name="settings_sources_probe_unknown">MaorTV could not work out how many channels this provider allows.</string>
     <string name="settings_sources_probe_skip">Skip</string>
     <string name="settings_sources_auto_refresh">⟳ <xliff:g id="mode">%1$s</xliff:g></string>
     <string name="settings_sources_default">DEFAULT</string>
@@ -1041,7 +1041,7 @@
     <string name="settings_move_category_keep">Keep in “<xliff:g id="name">%1$s</xliff:g>” as well</string>
     <string name="settings_move_category_action">Move</string>
     <string name="settings_dns_description">Use a custom DNS server for domain lookups</string>
-    <string name="settings_dns_toggle_description">Resolve all MyTV domain lookups through a custom DNS server.</string>
+    <string name="settings_dns_toggle_description">Resolve all MaorTV domain lookups through a custom DNS server.</string>
     <string name="settings_dns_use_custom">Use custom DNS</string>
     <string name="settings_dns_server_missing">Custom DNS is enabled but no server is configured. Enter a server address and select Save, or turn this off.</string>
     <string name="settings_dns_server">DNS server</string>
@@ -1087,7 +1087,7 @@
     <string name="settings_live_preroll">Pre-buffer live streams</string>
     <string name="settings_live_preroll_description">Collect this much video before a live channel starts playing, and again after a stutter. This is an amount of video, not a countdown. Off keeps the fastest possible start and is right for most providers. Raise it only if playback actually stutters: many providers publish only a few seconds ahead of live, and asking for more video than they send can make stuttering worse.</string>
     <string name="settings_live_tune_timeout">Give up on a channel after</string>
-    <string name="settings_live_tune_timeout_description">If a live channel has shown no picture by this time, MyTV stops trying and tells you, instead of leaving a black screen while it works through every player it has. Never keeps trying, which can take well over a minute on a channel your provider has removed. Waits your provider asks for are not counted.</string>
+    <string name="settings_live_tune_timeout_description">If a live channel has shown no picture by this time, MaorTV stops trying and tells you, instead of leaving a black screen while it works through every player it has. Never keeps trying, which can take well over a minute on a channel your provider has removed. Waits your provider asks for are not counted.</string>
     <string name="settings_live_preroll_per_playlist">Pre-buffer per playlist</string>
     <string name="settings_live_preroll_per_playlist_description">Override the setting above for one playlist while keeping your other playlists fast.</string>
     <string name="settings_live_engine_per_playlist">Live TV player per playlist</string>
@@ -1109,7 +1109,7 @@
     <string name="settings_surround_auto_description_mobile">Auto — try Dolby/DTS surround, and switch back to stereo automatically if the speaker, headphones or connected receiver do not play it. Recommended.</string>
     <string name="settings_surround_stereo_description">Stereo only — always decode in the app and send plain 2.0 sound. Use this on TV speakers or a stereo soundbar, or if audio lags behind the picture.</string>
     <string name="settings_surround_stereo_description_mobile">Stereo only — always decode in the app and send plain 2.0 sound. Use this for the built-in speaker, headphones or a stereo soundbar, or if audio lags behind the picture.</string>
-    <string name="settings_surround_forced_description">Surround — send Dolby/DTS to a real 5.1/7.1 receiver. If it goes silent or stutters, MyTV still falls back to stereo and tells you.</string>
+    <string name="settings_surround_forced_description">Surround — send Dolby/DTS to a real 5.1/7.1 receiver. If it goes silent or stutters, MaorTV still falls back to stereo and tells you.</string>
     <string name="settings_panel_width">Panel widths</string>
     <string name="settings_panel_width_description">Resize the category, list and preview panels in Live TV, Movies &amp; Series.</string>
     <string name="settings_vod_layout">Movies &amp; Series layout</string>
@@ -1257,7 +1257,7 @@
     <string name="local_sync_received_items">Items received: <xliff:g id="count">%1$d</xliff:g></string>
     <string name="local_sync_sent">Your data was sent</string>
     <string name="local_sync_failed">Sync failed</string>
-    <string name="local_sync_error_unreachable">This device could not be reached. On it, open MyTV → More → Local sync and turn Sync mode on. Both devices must be on the same Wi-Fi.</string>
+    <string name="local_sync_error_unreachable">This device could not be reached. On it, open MaorTV → More → Local sync and turn Sync mode on. Both devices must be on the same Wi-Fi.</string>
     <string name="local_sync_error_unauthorized">The other device refused. The PIN may be wrong, or it may have forgotten this device.</string>
     <string name="local_sync_error_bad_payload">What arrived could not be read. If you used a password, check it is the same on both devices.</string>
     <string name="local_sync_error_unknown">Something went wrong. Try again.</string>
@@ -1275,7 +1275,7 @@
     <string name="local_auto_sync_waiting">Waiting for <xliff:g id="device">%1$s</xliff:g> to allow…</string>
     <string name="local_auto_sync_declined"><xliff:g id="device">%1$s</xliff:g> didn\'t allow auto-sync.</string>
     <string name="local_auto_sync_accept_title">Allow auto-sync?</string>
-    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> wants to sync with this device by itself whenever MyTV is open on both. Only what you allow on this device comes in, and either device can turn it off.</string>
+    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> wants to sync with this device by itself whenever MaorTV is open on both. Only what you allow on this device comes in, and either device can turn it off.</string>
     <string name="local_auto_sync_accept">Allow</string>
     <string name="local_auto_sync_decline">Don\'t allow</string>
     <string name="local_auto_sync_what_to_sync">What this device syncs</string>
@@ -1291,7 +1291,7 @@
     <string name="local_auto_sync_turned_off">Auto-sync turned off on <xliff:g id="device">%1$s</xliff:g></string>
     <string name="local_auto_sync_unreachable">Couldn\'t reach <xliff:g id="device">%1$s</xliff:g>, will try again</string>
     <string name="local_auto_sync_listen">Keep auto-sync listening</string>
-    <string name="local_auto_sync_listen_description">On: paired devices can auto-sync with this one whenever MyTV is open here. Off: only while Sync mode is on.</string>
+    <string name="local_auto_sync_listen_description">On: paired devices can auto-sync with this one whenever MaorTV is open here. Off: only while Sync mode is on.</string>
     <string name="local_auto_sync_listening">Listening</string>
     <string name="more_pane_last_backup">Last backup</string>
     <string name="more_pane_encrypted">Encrypted</string>
@@ -1371,8 +1371,8 @@
     <string name="settings_multiview_keep_two">Keep 2</string>
     <string name="settings_multiview_use_anyway">Use anyway</string>
     <string name="settings_app_icon">App icon</string>
-    <string name="settings_app_icon_summary">Color of the MyTV icon and logo</string>
-    <string name="settings_app_icon_sheet_mobile">How MyTV appears on your home screen. The app restarts once.</string>
+    <string name="settings_app_icon_summary">Color of the MaorTV icon and logo</string>
+    <string name="settings_app_icon_sheet_mobile">How MaorTV appears on your home screen. The app restarts once.</string>
     <string name="settings_brand_accent">Accent-colored logo</string>
     <string name="app_icon_petrol">Petrol</string>
     <string name="app_icon_sunflower">Sunflower</string>
@@ -1383,8 +1383,8 @@
     <string name="app_icon_olive">Olive</string>
     <string name="app_icon_olive_cream">Olive on Cream</string>
     <string name="app_icon_pixel">Pixel</string>
-    <string name="app_icon_restart_title">Restart MyTV?</string>
-    <string name="app_icon_restart_message">You chose a new icon and logo. They take effect after MyTV restarts.</string>
+    <string name="app_icon_restart_title">Restart MaorTV?</string>
+    <string name="app_icon_restart_message">You chose a new icon and logo. They take effect after MaorTV restarts.</string>
     <string name="app_icon_restart_now">Restart now</string>
     <string name="settings_navigation">Navigation</string>
     <string name="settings_navigation_description">How the menu on the left behaves</string>
@@ -1554,10 +1554,10 @@
     <string name="settings_help_epg_sources">Add an XMLTV guide feed by its link, refresh it, or remove it. Feeds fill the TV Guide and the program lines in Live TV.</string>
     <string name="settings_help_guide_days">How many days of programs the guide stores ahead. Fewer days make guide refreshes faster and the database smaller.</string>
     <string name="settings_help_catchup_timezone">Catch-up plays programs from your provider’s archive. Automatic uses the time zone your provider reports, or your TV’s own clock if it reports none; choose a fixed UTC offset if catch-up still starts at the wrong time. This is also where you choose which player catch-up uses.</string>
-    <string name="settings_help_theme">Dark is what MyTV is designed for. System follows the TV’s own setting where it has one; Light suits a bright room.</string>
+    <string name="settings_help_theme">Dark is what MaorTV is designed for. System follows the TV’s own setting where it has one; Light suits a bright room.</string>
     <string name="settings_help_accent">Tints buttons, the focus glow, progress bars and highlights everywhere. Pick a preset, or press OK for the palette and any hex code.</string>
     <string name="settings_help_focus">The ring drawn around whatever has focus. Pick its color and thickness so it stays easy to follow from the sofa.</string>
-    <string name="settings_help_fonts">The font used across MyTV, and how large text is drawn. Popups use the same font.</string>
+    <string name="settings_help_fonts">The font used across MaorTV, and how large text is drawn. Popups use the same font.</string>
     <string name="settings_help_popup_size">Makes popups, menus and dialogs larger or smaller as a whole. Use it when popups feel cramped or cover too much of the screen.</string>
     <string name="settings_help_zoom">Scales everything on screen. Larger is easier to read from a distance; smaller fits more on screen. Below 85%% low-memory TV boxes can run out of memory.</string>
     <string name="settings_help_animations">Sheets, menus and focus move smoothly while this is on. Off makes every change instant.</string>
@@ -1567,13 +1567,13 @@
     <string name="settings_help_vod_layout">Cinematic shows the focused title’s artwork behind a grid of posters. Separate shows categories, titles and details side by side.</string>
     <string name="settings_help_home">Pick which rows Home shows and in what order, and how the Now trending row looks.</string>
     <string name="settings_help_customize">Hide categories and items you never watch, give categories your own names and put them in your order. Hidden things come back here, never lost.</string>
-    <string name="settings_help_app_icon">The MyTV icon on your TV’s home screen. The launcher may take a moment to show the change.</string>
-    <string name="settings_help_brand_accent">The MyTV logo in the menu, About and setup shows its play triangle in your accent color. The icon on the home screen keeps its own colors.</string>
-    <string name="settings_help_startup">What MyTV shows when it starts: Home, the channel you watched last, your favorites, or a channel you pick.</string>
-    <string name="settings_help_check_updates">Looks on GitHub for a newer MyTV now and offers to install it. Your playlists, favorites and settings stay as they are.</string>
-    <string name="settings_help_update_startup">Looks for a new version each time MyTV starts and tells you when there is one. Nothing is installed without asking.</string>
-    <string name="settings_help_auto_start_boot">Opens MyTV by itself once the TV has started up, on the screen chosen in App startup. Android lets an app open by itself only when it may display over other apps, so turning this on opens that permission’s screen. Some TVs do not offer it, and then auto start cannot work there.</string>
-    <string name="settings_help_auto_start_wake">Opens MyTV each time the TV wakes from sleep, also when you woke it for another app. If App startup opens a channel, every wake-up starts that stream. While this is on, MyTV keeps a small background service with a silent notification. Like auto start on boot, it needs permission to display over other apps.</string>
+    <string name="settings_help_app_icon">The MaorTV icon on your TV’s home screen. The launcher may take a moment to show the change.</string>
+    <string name="settings_help_brand_accent">The MaorTV logo in the menu, About and setup shows its play triangle in your accent color. The icon on the home screen keeps its own colors.</string>
+    <string name="settings_help_startup">What MaorTV shows when it starts: Home, the channel you watched last, your favorites, or a channel you pick.</string>
+    <string name="settings_help_check_updates">Looks on GitHub for a newer MaorTV now and offers to install it. Your playlists, favorites and settings stay as they are.</string>
+    <string name="settings_help_update_startup">Looks for a new version each time MaorTV starts and tells you when there is one. Nothing is installed without asking.</string>
+    <string name="settings_help_auto_start_boot">Opens MaorTV by itself once the TV has started up, on the screen chosen in App startup. Android lets an app open by itself only when it may display over other apps, so turning this on opens that permission’s screen. Some TVs do not offer it, and then auto start cannot work there.</string>
+    <string name="settings_help_auto_start_wake">Opens MaorTV each time the TV wakes from sleep, also when you woke it for another app. If App startup opens a channel, every wake-up starts that stream. While this is on, MaorTV keeps a small background service with a silent notification. Like auto start on boot, it needs permission to display over other apps.</string>
     <string name="settings_help_dns">Looks up your provider’s addresses with a DNS server of your choice instead of your network’s own — useful when your network blocks or redirects them.</string>
     <string name="settings_help_live_engine">ExoPlayer opens channels much faster and is the only one with live subtitles. mpv plays channels ExoPlayer can’t, including some unusual audio. The combined options try the other player when the first one fails.</string>
     <string name="settings_help_hw">Uses the TV’s hardware decoder: smooth 4K and less heat. Turn it off only if some streams stutter or show blocks; the software decoder then does the work.</string>
@@ -1588,7 +1588,7 @@
     <string name="settings_help_timeshift_window">How far back Pause and rewind live TV can go on a channel without catch-up. Longer keeps more of the channel in this device’s storage.</string>
     <string name="settings_help_resume">Ask to resume offers Resume or Start over when a film or episode has a saved position. Always resume carries on where you stopped; Never resume starts from the beginning.</string>
     <string name="settings_help_mini">The small player that keeps a channel going in a corner while you browse. Choose its size and the corner it sits in.</string>
-    <string name="settings_help_pip">Press Home or open another app while a video plays full screen or in the mini-player, and it keeps playing in a small window over the rest of the TV. Open MyTV again to bring it back full screen; close the window to stop playback. Multiview stays in MyTV.</string>
+    <string name="settings_help_pip">Press Home or open another app while a video plays full screen or in the mini-player, and it keeps playing in a small window over the rest of the TV. Open MaorTV again to bring it back full screen; close the window to stop playback. Multiview stays in MaorTV.</string>
     <string name="settings_key_palette">Palette</string>
     <string name="settings_live_preview_note">Changes show here as you move, before you leave the row.</string>
     <string name="settings_synced_at">Synced <xliff:g id="when">%1$s</xliff:g></string>
@@ -1599,8 +1599,8 @@
     <string name="settings_profile_add">Add a profile</string>
     <string name="settings_profile_add_line">A viewer with their own favorites, history and settings</string>
     <plurals name="settings_help_language">
-        <item quantity="one">The language of every menu and message in MyTV. <xliff:g id="count">%1$d</xliff:g> language; follows the TV’s own language until you pick one.</item>
-        <item quantity="other">The language of every menu and message in MyTV. <xliff:g id="count">%1$d</xliff:g> languages; follows the TV’s own language until you pick one.</item>
+        <item quantity="one">The language of every menu and message in MaorTV. <xliff:g id="count">%1$d</xliff:g> language; follows the TV’s own language until you pick one.</item>
+        <item quantity="other">The language of every menu and message in MaorTV. <xliff:g id="count">%1$d</xliff:g> languages; follows the TV’s own language until you pick one.</item>
     </plurals>
     <plurals name="settings_profile_count">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> profile</item>
@@ -1637,8 +1637,8 @@
     <string name="settings_home_show_row">Show this row</string>
     <string name="settings_home_move_row">Move (▲ ▼, then OK)</string>
     <string name="settings_line_remote_shortcuts_on">Off keeps your assignments</string>
-    <string name="settings_language_system_help">MyTV follows the language of the TV (now <xliff:g id="language">%1$s</xliff:g>). Pick one below to use it in MyTV only.</string>
-    <string name="settings_language_pick_help">Use <xliff:g id="language">%1$s</xliff:g> in MyTV, whatever language the TV is set to.</string>
+    <string name="settings_language_system_help">MaorTV follows the language of the TV (now <xliff:g id="language">%1$s</xliff:g>). Pick one below to use it in MaorTV only.</string>
+    <string name="settings_language_pick_help">Use <xliff:g id="language">%1$s</xliff:g> in MaorTV, whatever language the TV is set to.</string>
     <string name="settings_key_use">Use</string>
     <string name="settings_line_metadata_source">Where Movies &amp; Series details come from</string>
     <string name="settings_line_metadata_language">Plots, genres and titles from TMDB</string>
@@ -1688,7 +1688,7 @@
     <string name="settings_line_glass_bg">Background, picture look, glass</string>
     <string name="settings_bg_background">Background</string>
     <string name="settings_line_bg_background">What sits behind every screen</string>
-    <string name="settings_help_bg_background">Stage draws MyTV’s own soft colors. Picture shows a picture of yours behind every screen. Plain is a flat dark fill.</string>
+    <string name="settings_help_bg_background">Stage draws MaorTV’s own soft colors. Picture shows a picture of yours behind every screen. Plain is a flat dark fill.</string>
     <string name="settings_bg_stage">Stage</string>
     <string name="settings_bg_picture">Picture</string>
     <string name="settings_bg_plain">Plain</string>

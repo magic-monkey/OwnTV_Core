@@ -29,15 +29,15 @@
     <string name="setup_get_started">開始使用</string>
     <string name="setup_display_size_title">調整到看著舒服的大小</string>
     <string name="setup_before_you_start">開始之前</string>
-    <string name="setup_disclaimer">MyTV 僅為媒體播放器，不包含任何頻道、播放清單或內容。您有責任自行新增可合法存取的 Xtream、M3U、Stalker 或 Jellyfin 來源。</string>
+    <string name="setup_disclaimer">MaorTV 僅為媒體播放器，不包含任何頻道、播放清單或內容。您有責任自行新增可合法存取的 Xtream、M3U、Stalker 或 Jellyfin 來源。</string>
     <string name="setup_i_understand">我瞭解了</string>
-    <string name="setup_set_up_owntv">設定 MyTV</string>
+    <string name="setup_set_up_owntv">設定 MaorTV</string>
     <string name="setup_setup_choice_description">從頭開始，或從備份檔案或另一部裝置還原您的使用者檔案、播放清單和我的最愛。</string>
     <string name="setup_new_profile">新增使用者檔案</string>
     <string name="setup_create_profile_add_sources">建立使用者檔案並新增來源</string>
     <string name="setup_import_profiles_playlists">從檔案匯入使用者檔案和播放清單</string>
     <string name="setup_sync_device">從另一部裝置</string>
-    <string name="setup_sync_device_description">透過 Wi-Fi 從你的另一部 MyTV 裝置複製所有內容</string>
+    <string name="setup_sync_device_description">透過 Wi-Fi 從你的另一部 MaorTV 裝置複製所有內容</string>
     <string name="setup_add_playlist">新增播放清單</string>
     <string name="setup_add_playlist_description">為此使用者檔案新增來源，或稍後再設定。</string>
     <string name="setup_existing">現有項目</string>
@@ -91,7 +91,7 @@
     <string name="setup_edit_source">編輯來源</string>
     <string name="setup_edit_from_phone">從其他裝置編輯</string>
     <string name="setup_edit_source_description">更新此來源的詳細資料，或變更其自動重新整理設定。</string>
-    <string name="setup_byo_source_description">MyTV 是一款播放器，請自行提供 Xtream、M3U、Stalker 或 Jellyfin 來源。</string>
+    <string name="setup_byo_source_description">MaorTV 是一款播放器，請自行提供 Xtream、M3U、Stalker 或 Jellyfin 來源。</string>
     <string name="setup_xtream">Xtream</string>
     <string name="setup_m3u">M3U / M3U8</string>
     <string name="setup_stalker_mac">Stalker (MAC)</string>
@@ -150,7 +150,7 @@
     <string name="setup_mag254">MAG254</string>
     <string name="setup_mag270">MAG270</string>
     <string name="setup_mag420">MAG420</string>
-    <string name="companion_pin_page_title">MyTV — 輸入 PIN</string>
+    <string name="companion_pin_page_title">MaorTV — 輸入 PIN</string>
     <string name="companion_pin_heading">輸入 PIN</string>
     <string name="companion_pin_description">輸入電視上顯示的 6 位數 PIN 以繼續。</string>
     <string name="companion_pin_placeholder">••••••</string>
@@ -165,18 +165,18 @@
     <string name="companion_open_subtitles_description">為你的電視登入 OpenSubtitles。只有當你擁有自己的 API 資訊時，才需在下方填寫。</string>
     <string name="companion_service_config_sent">連線資訊已在你的電視上等待。請在電視上確認並儲存。</string>
     <string name="companion_service_config_again">傳送其他連線資訊</string>
-    <string name="companion_add_page_title">MyTV — 新增來源</string>
+    <string name="companion_add_page_title">MaorTV — 新增來源</string>
     <string name="companion_add_heading">新增來源</string>
     <string name="companion_add_description">填寫一個來源並按下「傳送」。來源會顯示在電視上，準備好後，拿起遙控器並在電視上按下「開始匯入」。</string>
     <string name="companion_default_playlist">預設播放清單</string>
     <string name="companion_send_to_tv">傳送至電視</string>
     <string name="companion_sync_xtream_hint">要同步的內容 — 「立即」會優先匯入，「稍後」會在背景同步，「關閉」則永不擷取。</string>
     <string name="companion_sync_stalker_hint">要同步的內容 — 電視直播預設為「立即」；電影／影集預設為「稍後」（Stalker VOD 速度較慢）。</string>
-    <string name="companion_saved_page_title">MyTV — 已傳送</string>
+    <string name="companion_saved_page_title">MaorTV — 已傳送</string>
     <string name="companion_saved_heading">已傳送至您的電視 ✓</string>
     <string name="companion_saved_source_body"><xliff:g id="name">%1$s</xliff:g> 現已顯示在電視的「新增來源」畫面上。請在該處檢查詳細資料，然後使用遙控器按下「開始匯入」。</string>
     <string name="companion_saved_send_another">傳送其他來源</string>
-    <string name="companion_edit_page_title">MyTV — 編輯來源</string>
+    <string name="companion_edit_page_title">MaorTV — 編輯來源</string>
     <string name="companion_edit_heading">編輯 <xliff:g id="name">%1$s</xliff:g></string>
     <string name="companion_edit_description">修改需要變更的內容，然後點按「傳送至電視」。留空的欄位會保留目前的值。變更會顯示在電視上，請在電視上用遙控器按「儲存」。</string>
     <string name="companion_keep_current">留空即保留目前的值</string>
@@ -186,9 +186,9 @@
     <string name="companion_saved_backup_link">傳送其他檔案</string>
     <string name="companion_saved_image_body">您的圖片現已成為電視背景。</string>
     <string name="companion_saved_image_link">傳送其他圖片</string>
-    <string name="companion_backup_page_title">MyTV — 還原備份</string>
+    <string name="companion_backup_page_title">MaorTV — 還原備份</string>
     <string name="companion_backup_heading">還原備份</string>
-    <string name="companion_backup_description">選擇 MyTV 備份檔案（.own 或較舊的 .json）並按下「傳送」。檔案會傳輸至電視，請拿起遙控器並在電視上選擇要還原的內容。</string>
+    <string name="companion_backup_description">選擇 MaorTV 備份檔案（.own 或較舊的 .json）並按下「傳送」。檔案會傳輸至電視，請拿起遙控器並在電視上選擇要還原的內容。</string>
     <string name="companion_backup_file">備份檔案</string>
     <string name="companion_choose_backup">請先選擇備份檔案。</string>
     <string name="companion_playlist_file">或上傳播放清單檔案</string>
@@ -197,15 +197,15 @@
     <string name="companion_upload_failed">上傳失敗 (HTTP <xliff:g id="status">%1$d</xliff:g>)。請檢查 PIN 並再試一次。</string>
     <string name="companion_could_not_reach">無法連線至電視。請保持連線至相同 Wi-Fi 網路並再試一次。</string>
     <string name="companion_could_not_read">無法讀取該檔案。</string>
-    <string name="companion_image_page_title">MyTV — 背景圖片</string>
+    <string name="companion_image_page_title">MaorTV — 背景圖片</string>
     <string name="companion_image_heading">傳送背景圖片</string>
     <string name="companion_image_description">選擇相片（JPG、PNG 或 WebP）並按下「傳送」。相片會成為電視介面後方的背景圖片。</string>
     <string name="companion_image_file">圖片檔案</string>
     <string name="companion_choose_image">請先選擇圖片。</string>
     <string name="companion_image_too_large">該圖片太大（上限為 25 MB）。</string>
-    <string name="companion_download_page_title">MyTV — 下載備份</string>
+    <string name="companion_download_page_title">MaorTV — 下載備份</string>
     <string name="companion_download_heading">下載您的備份</string>
-    <string name="companion_download_description">您的電視已準備好 MyTV 備份檔案。點選按鈕，將檔案儲存到此裝置（owntv-backup.own）。請妥善保管，之後可用它進行還原。</string>
+    <string name="companion_download_description">您的電視已準備好 MaorTV 備份檔案。點選按鈕，將檔案儲存到此裝置（owntv-backup.own）。請妥善保管，之後可用它進行還原。</string>
     <string name="companion_download_backup">下載備份</string>
     <string name="companion_error_bad_request">要求無效</string>
     <string name="companion_error_body_too_large">要求本文太大。</string>
@@ -249,13 +249,13 @@
     <string name="setup_stalker_device_id2_optional">裝置 ID2（選填）</string>
     <string name="setup_stalker_signature_optional">簽章（選填）</string>
     <string name="companion_error_pair_failed">無法與此裝置配對。</string>
-    <string name="local_sync_browser_title">MyTV 本機同步</string>
-    <string name="local_sync_browser_body">此位址供你另一部裝置上的 MyTV 應用程式使用。請在那裡開啟「本機同步」，並從清單中選擇本機。</string>
+    <string name="local_sync_browser_title">MaorTV 本機同步</string>
+    <string name="local_sync_browser_body">此位址供你另一部裝置上的 MaorTV 應用程式使用。請在那裡開啟「本機同步」，並從清單中選擇本機。</string>
     <string name="setup_step_display">顯示</string>
     <string name="setup_step_playlist">播放清單</string>
     <string name="setup_step_ready">完成</string>
     <string name="setup_key_previous_step">上一步</string>
-    <string name="setup_welcome_title">歡迎使用 MyTV</string>
+    <string name="setup_welcome_title">歡迎使用 MaorTV</string>
     <string name="setup_welcome_sub">你自己的 IPTV 播放器。請先選擇語言，之後可在設定中變更。</string>
     <plurals name="setup_languages_all">
         <item quantity="other">全部 <xliff:g id="count">%1$d</xliff:g> 種語言</item>
@@ -264,8 +264,8 @@
     <string name="setup_display_sub_mobile">介面與文字在這支手機上的大小。下方這一列會隨之變化。</string>
     <string name="setup_line_zoom">畫面上的所有內容</string>
     <string name="setup_line_font">僅文字</string>
-    <string name="setup_line_app_icon">MyTV 在電視主畫面上的樣子</string>
-    <string name="setup_line_app_icon_mobile">MyTV 在主畫面上的樣子</string>
+    <string name="setup_line_app_icon">MaorTV 在電視主畫面上的樣子</string>
+    <string name="setup_line_app_icon_mobile">MaorTV 在主畫面上的樣子</string>
     <string name="setup_restore_card_line">從檔案還原，或從另一台裝置遠端傳送</string>
     <string name="setup_device_appear">開啟同步模式的裝置會顯示在這裡</string>
     <string name="setup_device_address_hint">或輸入另一台裝置的位址</string>

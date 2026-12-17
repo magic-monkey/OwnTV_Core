@@ -137,8 +137,8 @@
     <string name="update_not_enough_space">No hay espacio suficiente para la actualización. Libera unos <xliff:g id="size">%1$s</xliff:g> e inténtalo de nuevo.</string>
     <string name="update_damaged_download">La actualización no se descargó por completo. Comprueba tu conexión e inténtalo de nuevo.</string>
     <string name="update_install_rejected">El instalador del sistema rechazó la actualización: <xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g> está lista (tienes la v<xliff:g id="current">%2$s</xliff:g>).</string>
-    <string name="recovery_title">MyTV no ha podido abrir su base de datos</string>
+    <string name="update_ready">MaorTV v<xliff:g id="available">%1$s</xliff:g> está lista (tienes la v<xliff:g id="current">%2$s</xliff:g>).</string>
+    <string name="recovery_title">MaorTV no ha podido abrir su base de datos</string>
     <string name="recovery_data_safe_full">Tus perfiles, listas de reproducción, favoritos e historial NO se han eliminado: se trata de un fallo al actualizar la base de datos y los datos siguen en este dispositivo.\n\nInforma de este problema para que pueda corregirse e incluye el mensaje que aparece abajo.</string>
     <string name="recovery_retry">Intentar de nuevo</string>
     <string name="recovery_backup_hint">Si tienes un archivo de copia de seguridad, puedes restablecer la aplicación y restaurarlo después. Al restablecerla se elimina todo lo almacenado en este dispositivo.</string>
@@ -200,7 +200,7 @@
     <string name="home_trending_unavailable">Esta versión ya no está disponible</string>
     <string name="recording_notification_title">Grabando</string>
     <string name="auto_start_notification_channel">Inicio automático al reactivar</string>
-    <string name="auto_start_notification_text">MyTV se abre cuando la TV se reactiva</string>
+    <string name="auto_start_notification_text">MaorTV se abre cuando la TV se reactiva</string>
     <string name="recording_failed_no_space">Detenida: no queda espacio</string>
     <string name="recording_failed_no_connection">Tu proveedor no tiene conexiones libres</string>
     <string name="recording_failed_clash">Otra grabación estaba usando la conexión</string>
@@ -241,14 +241,14 @@
     <string name="settings_recording_pre_roll_description">Empezar este tiempo antes de la hora indicada, para que una guía algo adelantada no se pierda el principio.</string>
     <string name="settings_recording_post_roll">Seguir tras el final</string>
     <string name="settings_recording_post_roll_description">Seguir este tiempo después de la hora de fin indicada, para que un programa que se alargue no se corte.</string>
-    <string name="settings_recording_timers_inexact">Este dispositivo no permite que MyTV programe alarmas exactas, así que una grabación puede empezar unos minutos tarde. Las grabaciones empiezan antes para compensarlo.</string>
+    <string name="settings_recording_timers_inexact">Este dispositivo no permite que MaorTV programe alarmas exactas, así que una grabación puede empezar unos minutos tarde. Las grabaciones empiezan antes para compensarlo.</string>
     <plurals name="recording_minutes">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> minuto</item>
         <item quantity="many"><xliff:g id="count">%1$d</xliff:g> minutos</item>
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> minutos</item>
     </plurals>
     <string name="recording_failed_encrypted">Este canal está cifrado y no se puede grabar</string>
-    <string name="recording_failed_drm">Este canal está protegido con DRM, así que se puede ver pero no grabar. La protección la aplica tu proveedor, no MyTV.</string>
+    <string name="recording_failed_drm">Este canal está protegido con DRM, así que se puede ver pero no grabar. La protección la aplica tu proveedor, no MaorTV.</string>
     <string name="recording_failed_metered">No se grabó con datos móviles</string>
     <string name="recording_card_empty_title">Aún no hay grabaciones</string>
     <string name="recording_card_body">Elige un programa en la guía de TV y pulsa Grabar, o mantén pulsado un canal y programa una hora. Aparece aquí, incluso mientras ves otra cosa.</string>
@@ -518,7 +518,7 @@
     <string name="sports_live_refresh_description">Solo mientras se ve una pantalla de deportes o un marcador</string>
     <string name="sports_about">Acerca de los datos deportivos</string>
     <string name="sports_about_summary">Marcadores: ESPN · canales: tu lista y tu guía</string>
-    <string name="sports_alerts_when_closed">Alertas con MyTV cerrado</string>
+    <string name="sports_alerts_when_closed">Alertas con MaorTV cerrado</string>
     <string name="sports_alerts_when_closed_description">Pide permiso de notificaciones una vez</string>
     <string name="sports_alert_me_about">Avisarme de</string>
     <string name="sports_kind_goals">Goles y wickets</string>
@@ -529,7 +529,7 @@
     <string name="sports_live_card">Tarjeta de marcador en directo</string>
     <string name="sports_live_card_offer">Ofrecer tarjeta de marcador en directo</string>
     <string name="sports_live_card_description">Se actualiza cada 30 s hasta el final; se inicia desde un partido</string>
-    <string name="sports_alerts_footnote">Con MyTV cerrado, las alertas suelen llegar en menos de un minuto. Si el móvil pasa mucho tiempo quieto con la pantalla apagada, Android puede retenerlas hasta unos 15 minutos. La tarjeta de marcador en directo no se retiene.</string>
+    <string name="sports_alerts_footnote">Con MaorTV cerrado, las alertas suelen llegar en menos de un minuto. Si el móvil pasa mucho tiempo quieto con la pantalla apagada, Android puede retenerlas hasta unos 15 minutos. La tarjeta de marcador en directo no se retiene.</string>
     <string name="sports_search_teams">Buscar equipos, jugadores, ligas</string>
     <string name="sports_suggested">Sugerencias según lo que ves</string>
     <plurals name="sports_watched_matches">
@@ -539,7 +539,7 @@
     </plurals>
     <string name="sports_league_label">Liga</string>
     <string name="sports_no_playlist_title">Añade una lista para ver los partidos</string>
-    <string name="sports_no_playlist_body">Los marcadores, clasificaciones y alertas funcionan sin ella. Con una lista, MyTV encuentra todos los canales que emiten este partido.</string>
+    <string name="sports_no_playlist_body">Los marcadores, clasificaciones y alertas funcionan sin ella. Con una lista, MaorTV encuentra todos los canales que emiten este partido.</string>
     <string name="sports_add_playlist">Añadir lista</string>
     <string name="sports_home_row">Deportes en directo</string>
     <string name="sports_home_row_description">Partidos seguidos, mientras uno está en directo o a punto de empezar</string>
@@ -549,7 +549,7 @@
     <string name="sports_sport_buttons">Botones de deportes</string>
     <string name="sports_sport_buttons_mine">Mis deportes</string>
     <string name="sports_sport_buttons_all">Todos los deportes</string>
-    <string name="sports_sport_buttons_description">Mis deportes: solo lo que has elegido. Todos los deportes: todas las ligas que MyTV conoce, lo que tarda más en cargar.</string>
+    <string name="sports_sport_buttons_description">Mis deportes: solo lo que has elegido. Todos los deportes: todas las ligas que MaorTV conoce, lo que tarda más en cargar.</string>
     <string name="sports_auto_rebuild">Reconstrucción automática</string>
     <string name="sports_auto_rebuild_description">Cada cuánto se vuelven a obtener solos los marcadores, los detalles de los partidos y las clasificaciones</string>
     <plurals name="sports_auto_rebuild_hours">

@@ -31,7 +31,7 @@
     <string name="settings_static">ثابت</string>
     <string name="settings_dynamic">ديناميكي</string>
     <string name="settings_use_proxy">استخدام الوكيل</string>
-    <string name="settings_proxy_description">إرسال كل حركة بيانات MyTV والتشغيل عبر وكيل HTTP.</string>
+    <string name="settings_proxy_description">إرسال كل حركة بيانات MaorTV والتشغيل عبر وكيل HTTP.</string>
     <string name="settings_host">المضيف</string>
     <string name="settings_proxy_host_hint">proxy.example.com</string>
     <string name="settings_port">المنفذ</string>
@@ -150,15 +150,15 @@
         <item quantity="other"><xliff:g id="remaining">%1$d</xliff:g> / <xliff:g id="limit">%2$d</xliff:g> متبقٍ</item>
     </plurals>
     <string name="settings_metadata_active_source">المصدر النشط</string>
-    <string name="settings_metadata_shared_worker_description">MyTV Worker · بدون إعداد</string>
+    <string name="settings_metadata_shared_worker_description">MaorTV Worker · بدون إعداد</string>
     <string name="settings_metadata_connection">الاتصال</string>
     <string name="settings_metadata_remote_advanced">الحصول على بيانات TMDB المتقدمة</string>
     <string name="settings_metadata_remote_advanced_description">استخدم مفتاح TMDB API الخاص بك أو Worker مستضافًا بنفسك بدلًا من الافتراضي المشترك.</string>
     <string name="settings_metadata_key_label">المفتاح</string>
     <string name="settings_metadata_server_label">الخادم</string>
     <string name="settings_metadata_clear_advanced_title">هل تريد التوقف عن استخدام مفتاحك؟</string>
-    <string name="settings_metadata_clear_advanced_message">سيتم حذف مفتاح TMDB API وعنوان خادمك من هذا الجهاز، وسيعود MyTV إلى الخدمة المشتركة المدمجة بحصتها اليومية.</string>
-    <string name="settings_metadata_fair_share">خدمة البيانات الوصفية المدمجة يشترك فيها جميع مستخدمي MyTV، لذا يحصل كل جهاز على حصته الخاصة كل يوم. إذا استنفدت حصتك، تتوقف الملصقات والأوصاف مؤقتًا حتى تتجدد — وتظل معلومات قائمة التشغيل الخاصة بك تعمل كالمعتاد. إضافة مفتاح TMDB API الخاص بك أو خادمك تلغي هذا الحد: فهو مجاني، والمفتاح الشخصي لا حد له عمليًا.</string>
+    <string name="settings_metadata_clear_advanced_message">سيتم حذف مفتاح TMDB API وعنوان خادمك من هذا الجهاز، وسيعود MaorTV إلى الخدمة المشتركة المدمجة بحصتها اليومية.</string>
+    <string name="settings_metadata_fair_share">خدمة البيانات الوصفية المدمجة يشترك فيها جميع مستخدمي MaorTV، لذا يحصل كل جهاز على حصته الخاصة كل يوم. إذا استنفدت حصتك، تتوقف الملصقات والأوصاف مؤقتًا حتى تتجدد — وتظل معلومات قائمة التشغيل الخاصة بك تعمل كالمعتاد. إضافة مفتاح TMDB API الخاص بك أو خادمك تلغي هذا الحد: فهو مجاني، والمفتاح الشخصي لا حد له عمليًا.</string>
     <string name="settings_metadata_limit_reached">نفدت حصتك اليومية من البيانات الوصفية — أضف مفتاح TMDB الخاص بك من الإعدادات → البيانات الوصفية لإلغاء هذا الحد.</string>
     <string name="settings_metadata_language">لغة البيانات الوصفية</string>
     <string name="settings_metadata_language_description">لغة الملخصات والأنواع والعناوين من TMDB. الحقول التي لم يترجمها TMDB تبقى بالإنجليزية. يتم تخزين التفاصيل مؤقتًا لكل لغة، لذا فإن التبديل مرة أخرى فوري.</string>
@@ -261,9 +261,9 @@
     <string name="settings_audio_passthrough">تمرير Dolby وDTS</string>
     <string name="settings_audio_passthrough_description">تشغيل: يُرسَل Dolby وDTS دون فك ترميز إلى التلفزيون أو مكبر الصوت الشريطي أو جهاز الاستقبال عندما يفيد بأنه يستطيع تشغيلهما (ExoPlayer). إيقاف: يفك التطبيق ترميزهما، ويظل الصوت محيطيًا حيث يسمح الصوت المحيطي. يفك mpv الترميز دائمًا. لا يُستخدم أثناء تشغيل الوضع الليلي أو موازنة مستوى الصوت.</string>
     <string name="settings_ffmpeg_audio">صوت FFmpeg لمشغّل ExoPlayer</string>
-    <string name="settings_ffmpeg_audio_description">تشغيل: يمكن لـ ExoPlayer أيضًا فك ترميز الصوت الذي لا يملك الجهاز وحدة فك ترميز له، مثل DTS أو TrueHD أو MP2. تبقى الأولوية لوحدات فك الترميز الخاصة بالجهاز. إيقاف: يستخدم ExoPlayer وحدات فك ترميز الجهاز فقط. يفك mpv الترميز دائمًا باستخدام FFmpeg. يؤدي تغيير هذا الإعداد إلى إعادة تشغيل MyTV.</string>
+    <string name="settings_ffmpeg_audio_description">تشغيل: يمكن لـ ExoPlayer أيضًا فك ترميز الصوت الذي لا يملك الجهاز وحدة فك ترميز له، مثل DTS أو TrueHD أو MP2. تبقى الأولوية لوحدات فك الترميز الخاصة بالجهاز. إيقاف: يستخدم ExoPlayer وحدات فك ترميز الجهاز فقط. يفك mpv الترميز دائمًا باستخدام FFmpeg. يؤدي تغيير هذا الإعداد إلى إعادة تشغيل MaorTV.</string>
     <string name="settings_line_ffmpeg_audio">للصوت الذي لا يستطيع الجهاز فك ترميزه</string>
-    <string name="settings_ffmpeg_audio_restart_message">تتغير وحدة فك ترميز الصوت بعد إعادة تشغيل MyTV.</string>
+    <string name="settings_ffmpeg_audio_restart_message">تتغير وحدة فك ترميز الصوت بعد إعادة تشغيل MaorTV.</string>
     <string name="settings_night_mode">الوضع الليلي</string>
     <string name="settings_night_mode_description">يخفض المشاهد الصاخبة ويرفع الحوار الهادئ، للمشاهدة بصوت منخفض.</string>
     <string name="settings_volume_leveling">موازنة مستوى الصوت</string>
@@ -293,15 +293,15 @@
     <string name="settings_player_zoom">تكبير المشغّل</string>
     <string name="settings_app_group">التطبيق</string>
     <string name="settings_app_startup">بدء تشغيل التطبيق</string>
-    <string name="settings_app_startup_description">ما يفتحه MyTV عند بدء تشغيله</string>
+    <string name="settings_app_startup_description">ما يفتحه MaorTV عند بدء تشغيله</string>
     <string name="settings_check_updates">التحقق من وجود تحديثات</string>
     <string name="settings_check_updates_description">الحصول على أحدث إصدار من GitHub Releases</string>
     <string name="settings_update_startup">التحقق من التحديثات عند بدء التشغيل</string>
     <string name="settings_update_startup_description">البحث عن إصدار جديد عند فتح التطبيق</string>
     <string name="settings_auto_start_boot">التشغيل التلقائي عند الإقلاع</string>
-    <string name="settings_auto_start_boot_description">فتح MyTV عند تشغيل التلفزيون</string>
+    <string name="settings_auto_start_boot_description">فتح MaorTV عند تشغيل التلفزيون</string>
     <string name="settings_auto_start_wake">التشغيل التلقائي عند الاستيقاظ</string>
-    <string name="settings_auto_start_wake_description">فتح MyTV عندما يستيقظ التلفزيون من السكون</string>
+    <string name="settings_auto_start_wake_description">فتح MaorTV عندما يستيقظ التلفزيون من السكون</string>
     <string name="settings_auto_start_needs_overlay">يتطلب “الظهور فوق التطبيقات الأخرى”</string>
     <string name="settings_about">حول</string>
     <string name="settings_live_latency">زمن استجابة البث المباشر</string>
@@ -518,7 +518,7 @@
     <string name="settings_open_subtitles_api_key">مفتاح API لتطبيق OpenSubtitles</string>
     <string name="settings_worker_server_url">عنوان Worker / الخادم</string>
     <string name="settings_shared">مشترك</string>
-    <string name="settings_open_subtitles_access_priority">اترك الحقلين فارغين لاستخدام Worker المشترك من MyTV. عنوان Worker المخصص له أولوية على مفتاح API المباشر. جلسات الحساب تبقى خاصة بكل ملف شخصي.</string>
+    <string name="settings_open_subtitles_access_priority">اترك الحقلين فارغين لاستخدام Worker المشترك من MaorTV. عنوان Worker المخصص له أولوية على مفتاح API المباشر. جلسات الحساب تبقى خاصة بكل ملف شخصي.</string>
     <string name="settings_remove_custom_access">إزالة الوصول المخصص</string>
     <string name="settings_preferred_audio_language">لغة الصوت المفضّلة</string>
     <string name="settings_audio_sync">مزامنة الصوت</string>
@@ -606,7 +606,7 @@
     <string name="settings_guide_synced">تمت مزامنة دليل البرامج التلفزيونية</string>
     <string name="settings_guide_sync_failed">فشلت مزامنة دليل البرامج التلفزيونية</string>
     <string name="settings_restore_remote_title">الاستعادة من جهاز آخر</string>
-    <string name="settings_restore_remote_description">على أي جهاز فيه متصفح على شبكة Wi-Fi نفسها — هاتف أو حاسوب أو تلفاز آخر — امسح رمز QR (أو افتح العنوان)، وأدخل رمز PIN هذا، واختر ملف النسخة الاحتياطية من MyTV وأرسله. ثم تختار هنا ما تريد استعادته.</string>
+    <string name="settings_restore_remote_description">على أي جهاز فيه متصفح على شبكة Wi-Fi نفسها — هاتف أو حاسوب أو تلفاز آخر — امسح رمز QR (أو افتح العنوان)، وأدخل رمز PIN هذا، واختر ملف النسخة الاحتياطية من MaorTV وأرسله. ثم تختار هنا ما تريد استعادته.</string>
     <string name="settings_try_again">إعادة المحاولة</string>
     <string name="settings_new_pin">البدء من جديد باستخدام PIN جديد</string>
     <string name="settings_download_remote_title">التنزيل على جهاز آخر</string>
@@ -621,7 +621,7 @@
     <string name="settings_catchup_timezone_automatic">تلقائي</string>
     <string name="settings_catchup_timezone_device">الجهاز</string>
     <string name="settings_catchup_player_ask">السؤال دائمًا</string>
-    <string name="settings_catchup_player_internal">مشغّل MyTV</string>
+    <string name="settings_catchup_player_internal">مشغّل MaorTV</string>
     <string name="settings_catchup_player_external">مشغّل خارجي</string>
     <string name="settings_download_folder_title">اختيار مجلد التنزيل</string>
     <string name="settings_pick_background_title">اختيار صورة خلفية</string>
@@ -771,9 +771,9 @@
     <string name="settings_sources_ignore_limit">تجاهل حد الاتصالات</string>
     <string name="settings_sources_ignore_limit_on">تم تجاهل حد الاتصالات: قد يفتح العرض المتعدد والتسجيلات بثًا أكثر مما تذكره قائمة التشغيل هذه. وإذا رفض المزوّد بثًا فسيظهر ذلك كالمعتاد.</string>
     <string name="settings_sources_probe_title">اختبار هذه القائمة؟</string>
-    <string name="settings_sources_probe_warning">لا يذكر كثير من المزوّدين عدد القنوات التي يمكنك مشاهدتها في وقت واحد، لذا يكتشف MyTV ذلك بفتح بضع قنوات ومعرفة أيها يستمر. سيتوقف كل ما يعمل الآن، وقد يستغرق هذا حتى دقيقتين.</string>
+    <string name="settings_sources_probe_warning">لا يذكر كثير من المزوّدين عدد القنوات التي يمكنك مشاهدتها في وقت واحد، لذا يكتشف MaorTV ذلك بفتح بضع قنوات ومعرفة أيها يستمر. سيتوقف كل ما يعمل الآن، وقد يستغرق هذا حتى دقيقتين.</string>
     <string name="settings_sources_probe_running">جارٍ التحقق من عدد القنوات التي يسمح بها هذا المزوّد… (<xliff:g id="current">%1$d</xliff:g> من <xliff:g id="total">%2$d</xliff:g>)</string>
-    <string name="settings_sources_probe_unknown">تعذّر على MyTV تحديد عدد القنوات التي يسمح بها هذا المزوّد.</string>
+    <string name="settings_sources_probe_unknown">تعذّر على MaorTV تحديد عدد القنوات التي يسمح بها هذا المزوّد.</string>
     <string name="settings_sources_probe_skip">تخطّي</string>
     <string name="settings_sources_auto_refresh">⟳ <xliff:g id="mode">%1$s</xliff:g></string>
     <string name="settings_sources_default">افتراضي</string>
@@ -1074,7 +1074,7 @@
     <string name="settings_move_category_keep">أبقِه أيضًا ضمن «<xliff:g id="name">%1$s</xliff:g>»</string>
     <string name="settings_move_category_action">نقل</string>
     <string name="settings_dns_description">استخدام خادم DNS مخصص لاستعلامات النطاقات</string>
-    <string name="settings_dns_toggle_description">حلّ جميع أسماء النطاقات التي يستعلم عنها MyTV عبر خادم DNS مخصص.</string>
+    <string name="settings_dns_toggle_description">حلّ جميع أسماء النطاقات التي يستعلم عنها MaorTV عبر خادم DNS مخصص.</string>
     <string name="settings_dns_use_custom">استخدام DNS مخصص</string>
     <string name="settings_dns_server_missing">تم تمكين DNS المخصص، ولكن لم تتم تهيئة أي خادم. أدخل عنوان خادم وحدد حفظ، أو أوقف هذا الخيار.</string>
     <string name="settings_dns_server">خادم DNS</string>
@@ -1120,7 +1120,7 @@
     <string name="settings_live_preroll">التخزين المسبق للبث المباشر</string>
     <string name="settings_live_preroll_description">اجمع هذا القدر من الفيديو قبل أن تبدأ القناة المباشرة في التشغيل، ومرة أخرى بعد أي توقف مؤقت. هذه كمية فيديو وليست عدًّا تنازليًا. الإيقاف يضمن أسرع بداية ممكنة.</string>
     <string name="settings_live_tune_timeout">التخلي عن القناة بعد</string>
-    <string name="settings_live_tune_timeout_description">إذا لم تظهر أي صورة على قناة مباشرة خلال هذه المدة، يتوقف MyTV عن المحاولة ويخبرك بذلك، بدلاً من ترك شاشة سوداء بينما يجرّب كل مشغّل لديه. الخيار «أبدًا» يواصل المحاولة، وقد يستغرق ذلك أكثر من دقيقة على قناة أزالها مزوّدك. لا تُحتسب فترات الانتظار التي يطلبها المزوّد.</string>
+    <string name="settings_live_tune_timeout_description">إذا لم تظهر أي صورة على قناة مباشرة خلال هذه المدة، يتوقف MaorTV عن المحاولة ويخبرك بذلك، بدلاً من ترك شاشة سوداء بينما يجرّب كل مشغّل لديه. الخيار «أبدًا» يواصل المحاولة، وقد يستغرق ذلك أكثر من دقيقة على قناة أزالها مزوّدك. لا تُحتسب فترات الانتظار التي يطلبها المزوّد.</string>
     <string name="settings_live_preroll_per_playlist">التخزين المسبق لكل قائمة تشغيل</string>
     <string name="settings_live_preroll_per_playlist_description">تجاوز الإعداد أعلاه لقائمة تشغيل واحدة مع الحفاظ على سرعة بقية قوائم التشغيل.</string>
     <string name="settings_live_engine_per_playlist">مشغّل البث المباشر لكل قائمة تشغيل</string>
@@ -1146,7 +1146,7 @@
     <string name="settings_surround_auto_description_mobile">تلقائي — جرّب صوت Dolby/DTS المحيطي، وارجع إلى الستيريو تلقائيًا إذا لم تشغّله السماعة أو سماعات الرأس أو جهاز الاستقبال المتصل. موصى به.</string>
     <string name="settings_surround_stereo_description">ستيريو فقط — فكّ الترميز دائمًا داخل التطبيق وأرسل صوت 2.0 عاديًا. استخدم هذا مع مكبرات صوت التلفزيون أو شريط ستيريو، أو إذا تأخر الصوت خلف الصورة.</string>
     <string name="settings_surround_stereo_description_mobile">ستيريو فقط — فكّ الترميز دائمًا داخل التطبيق وأرسل صوت 2.0 عاديًا. استخدم هذا مع السماعة المدمجة أو سماعات الرأس أو شريط ستيريو، أو إذا تأخر الصوت خلف الصورة.</string>
-    <string name="settings_surround_forced_description">صوت محيطي — أرسل Dolby/DTS إلى مستقبل 5.1/7.1 حقيقي. إذا انقطع الصوت أو تذبذب، يعود MyTV إلى الستيريو ويخبرك.</string>
+    <string name="settings_surround_forced_description">صوت محيطي — أرسل Dolby/DTS إلى مستقبل 5.1/7.1 حقيقي. إذا انقطع الصوت أو تذبذب، يعود MaorTV إلى الستيريو ويخبرك.</string>
     <string name="settings_panel_width">ضبط عرض اللوحة</string>
     <string name="settings_panel_width_description">غيّر حجم لوحات الفئة والقائمة والمعاينة في تلفزيون مباشر والأفلام والمسلسلات.</string>
     <string name="settings_vod_layout">تخطيط الأفلام والمسلسلات</string>
@@ -1197,8 +1197,8 @@
     <string name="settings_auto_frame_rate_warning_suffix">غير موصى به على هذا التلفزيون: لا يمكن تغيير معدل الإطارات بسلاسة على الإصدارات الأقدم من Android 12.</string>
     <string name="settings_auto_frame_rate_warning_title">غير موصى به على هذا التلفزيون</string>
     <string name="settings_auto_frame_rate_warning_title_mobile">غير موصى به على هذا الجهاز</string>
-    <string name="settings_auto_frame_rate_warning_description">يعمل هذا الجهاز بنظام Android <xliff:g id="android_version">%1$s</xliff:g>. على الإصدارات الأقدم من Android 12، لا يستطيع التلفزيون إخبار MyTV بمعدلات التحديث التي يمكنه التبديل إليها بسلاسة، لذا قد يؤدي تغيير معدل الإطارات إلى اسوداد الشاشة لثانية أو ثانيتين — وأحيانًا أكثر من مرة أثناء البرنامج.\n\nنوصي بترك معدل الإطارات التلقائي معطّلًا هنا. إذا كان تلفزيونك ينتقل بين معدلات التحديث بسلاسة، فعّله وجرّب: يمكنك تغييره مرة أخرى في أي وقت.</string>
-    <string name="settings_auto_frame_rate_warning_description_mobile">يعمل هذا الجهاز بنظام Android <xliff:g id="android_version">%1$s</xliff:g>. على الإصدارات الأقدم من Android 12، لا يستطيع الجهاز إخبار MyTV بمعدلات التحديث التي يمكنه التبديل إليها بسلاسة، لذا قد يؤدي تغيير معدل الإطارات إلى اسوداد الشاشة لثانية أو ثانيتين — وأحيانًا أكثر من مرة أثناء البرنامج.\n\nنوصي بترك معدل الإطارات التلقائي معطّلًا هنا. إذا كانت شاشتك تنتقل بين معدلات التحديث بسلاسة، فعّله وجرّب: يمكنك تغييره مرة أخرى في أي وقت.</string>
+    <string name="settings_auto_frame_rate_warning_description">يعمل هذا الجهاز بنظام Android <xliff:g id="android_version">%1$s</xliff:g>. على الإصدارات الأقدم من Android 12، لا يستطيع التلفزيون إخبار MaorTV بمعدلات التحديث التي يمكنه التبديل إليها بسلاسة، لذا قد يؤدي تغيير معدل الإطارات إلى اسوداد الشاشة لثانية أو ثانيتين — وأحيانًا أكثر من مرة أثناء البرنامج.\n\nنوصي بترك معدل الإطارات التلقائي معطّلًا هنا. إذا كان تلفزيونك ينتقل بين معدلات التحديث بسلاسة، فعّله وجرّب: يمكنك تغييره مرة أخرى في أي وقت.</string>
+    <string name="settings_auto_frame_rate_warning_description_mobile">يعمل هذا الجهاز بنظام Android <xliff:g id="android_version">%1$s</xliff:g>. على الإصدارات الأقدم من Android 12، لا يستطيع الجهاز إخبار MaorTV بمعدلات التحديث التي يمكنه التبديل إليها بسلاسة، لذا قد يؤدي تغيير معدل الإطارات إلى اسوداد الشاشة لثانية أو ثانيتين — وأحيانًا أكثر من مرة أثناء البرنامج.\n\nنوصي بترك معدل الإطارات التلقائي معطّلًا هنا. إذا كانت شاشتك تنتقل بين معدلات التحديث بسلاسة، فعّله وجرّب: يمكنك تغييره مرة أخرى في أي وقت.</string>
     <string name="settings_auto_frame_rate_keep_off">إبقاؤه معطّلًا</string>
     <string name="settings_auto_frame_rate_turn_on_anyway">تفعيله على أي حال</string>
     <string name="settings_language_request_workflow">هل تريد إضافة لغة غير مدرجة؟ قدّم طلب لغة أولاً. سيقوم أحد المشرفين بتسجيلها وتجهيز ملفات الترجمة الأساسية؛ وبمجرد ظهورها على Hosted Weblate، يمكنك البدء في المساهمة.</string>
@@ -1341,7 +1341,7 @@
     <string name="local_sync_received_items">عناصر مستلمة: <xliff:g id="count">%1$d</xliff:g></string>
     <string name="local_sync_sent">تم إرسال بياناتك</string>
     <string name="local_sync_failed">فشلت المزامنة</string>
-    <string name="local_sync_error_unreachable">تعذّر الوصول إلى هذا الجهاز. افتح عليه MyTV ← المزيد ← المزامنة المحلية وفعّل وضع المزامنة. يجب أن يكون الجهازان على نفس شبكة الواي فاي.</string>
+    <string name="local_sync_error_unreachable">تعذّر الوصول إلى هذا الجهاز. افتح عليه MaorTV ← المزيد ← المزامنة المحلية وفعّل وضع المزامنة. يجب أن يكون الجهازان على نفس شبكة الواي فاي.</string>
     <string name="local_sync_error_unauthorized">رفض الجهاز الآخر الاتصال. قد يكون رمز PIN خاطئًا أو ربما نسي هذا الجهاز.</string>
     <string name="local_sync_error_bad_payload">تعذّرت قراءة ما وصل. إذا استخدمت كلمة مرور، فتأكد من أنها نفسها على الجهازين.</string>
     <string name="local_sync_error_unknown">حدث خطأ ما. حاول مرة أخرى.</string>
@@ -1359,7 +1359,7 @@
     <string name="local_auto_sync_waiting">في انتظار سماح <xliff:g id="device">%1$s</xliff:g>…</string>
     <string name="local_auto_sync_declined">لم يسمح <xliff:g id="device">%1$s</xliff:g> بالمزامنة التلقائية.</string>
     <string name="local_auto_sync_accept_title">السماح بالمزامنة التلقائية؟</string>
-    <string name="local_auto_sync_accept_body">يريد <xliff:g id="device">%1$s</xliff:g> المزامنة تلقائيًا مع هذا الجهاز كلما كان MyTV مفتوحًا على كليهما. لا يدخل إلا ما تسمح به على هذا الجهاز، ويمكن لأي منهما إيقافها.</string>
+    <string name="local_auto_sync_accept_body">يريد <xliff:g id="device">%1$s</xliff:g> المزامنة تلقائيًا مع هذا الجهاز كلما كان MaorTV مفتوحًا على كليهما. لا يدخل إلا ما تسمح به على هذا الجهاز، ويمكن لأي منهما إيقافها.</string>
     <string name="local_auto_sync_accept">السماح</string>
     <string name="local_auto_sync_decline">عدم السماح</string>
     <string name="local_auto_sync_what_to_sync">ما يزامنه هذا الجهاز</string>
@@ -1375,7 +1375,7 @@
     <string name="local_auto_sync_turned_off">أُوقفت المزامنة التلقائية على <xliff:g id="device">%1$s</xliff:g></string>
     <string name="local_auto_sync_unreachable">تعذّر الوصول إلى <xliff:g id="device">%1$s</xliff:g>، ستُعاد المحاولة</string>
     <string name="local_auto_sync_listen">إبقاء المزامنة التلقائية في وضع الاستماع</string>
-    <string name="local_auto_sync_listen_description">تشغيل: يمكن للأجهزة المقترنة المزامنة مع هذا الجهاز كلما كان MyTV مفتوحًا هنا. إيقاف: فقط أثناء تشغيل وضع المزامنة.</string>
+    <string name="local_auto_sync_listen_description">تشغيل: يمكن للأجهزة المقترنة المزامنة مع هذا الجهاز كلما كان MaorTV مفتوحًا هنا. إيقاف: فقط أثناء تشغيل وضع المزامنة.</string>
     <string name="local_auto_sync_listening">في وضع الاستماع</string>
     <string name="more_pane_last_backup">آخر نسخة احتياطية</string>
     <string name="more_pane_encrypted">مشفّرة</string>
@@ -1479,8 +1479,8 @@
     <string name="settings_multiview_keep_two">أبقِ 2</string>
     <string name="settings_multiview_use_anyway">استخدم على أي حال</string>
     <string name="settings_app_icon">أيقونة التطبيق</string>
-    <string name="settings_app_icon_summary">لون أيقونة MyTV وشعاره</string>
-    <string name="settings_app_icon_sheet_mobile">طريقة ظهور MyTV على شاشتك الرئيسية. يُعاد تشغيل التطبيق مرة واحدة.</string>
+    <string name="settings_app_icon_summary">لون أيقونة MaorTV وشعاره</string>
+    <string name="settings_app_icon_sheet_mobile">طريقة ظهور MaorTV على شاشتك الرئيسية. يُعاد تشغيل التطبيق مرة واحدة.</string>
     <string name="settings_brand_accent">شعار بلون التمييز</string>
     <string name="app_icon_petrol">بترولي</string>
     <string name="app_icon_sunflower">عبّاد الشمس</string>
@@ -1491,8 +1491,8 @@
     <string name="app_icon_olive">زيتوني</string>
     <string name="app_icon_olive_cream">زيتوني على كريمي</string>
     <string name="app_icon_pixel">Pixel</string>
-    <string name="app_icon_restart_title">إعادة تشغيل MyTV؟</string>
-    <string name="app_icon_restart_message">اخترت أيقونة وشعارًا جديدين. سيُطبَّقان بعد إعادة تشغيل MyTV.</string>
+    <string name="app_icon_restart_title">إعادة تشغيل MaorTV؟</string>
+    <string name="app_icon_restart_message">اخترت أيقونة وشعارًا جديدين. سيُطبَّقان بعد إعادة تشغيل MaorTV.</string>
     <string name="app_icon_restart_now">إعادة التشغيل الآن</string>
     <string name="settings_navigation">التنقل</string>
     <string name="settings_navigation_description">كيف تتصرف القائمة الجانبية</string>
@@ -1666,10 +1666,10 @@
     <string name="settings_help_epg_sources">أضف مصدر دليل XMLTV عبر رابطه، أو حدّثه، أو احذفه. تملأ المصادر دليل التلفاز وسطور البرامج في البث المباشر.</string>
     <string name="settings_help_guide_days">عدد أيام البرامج التي يخزنها الدليل مسبقًا. أيام أقل تعني تحديثًا أسرع للدليل وقاعدة بيانات أصغر.</string>
     <string name="settings_help_catchup_timezone">تشغّل المشاهدة الاستدراكية البرامج من أرشيف مزوّدك. يستخدم الوضع التلقائي المنطقة الزمنية التي يعلنها مزوّدك، أو ساعة التلفاز نفسها إن لم يعلن عنها؛ اختر إزاحة UTC ثابتة إذا ظلت المشاهدة تبدأ في وقت خاطئ. ومن هنا أيضًا تختار المشغّل الذي تستخدمه.</string>
-    <string name="settings_help_theme">صُمّم MyTV للوضع الداكن. يتبع خيار النظام إعداد التلفاز إن وُجد، ويناسب الوضع الفاتح الغرف المضيئة.</string>
+    <string name="settings_help_theme">صُمّم MaorTV للوضع الداكن. يتبع خيار النظام إعداد التلفاز إن وُجد، ويناسب الوضع الفاتح الغرف المضيئة.</string>
     <string name="settings_help_accent">يلوّن الأزرار وتوهج التركيز وأشرطة التقدم والتمييزات في كل مكان. اختر لونًا جاهزًا، أو اضغط OK لفتح لوحة الألوان وإدخال أي رمز سداسي.</string>
     <string name="settings_help_focus">الحلقة المرسومة حول العنصر المحدد. اختر لونها وسُمكها لتبقى سهلة التتبع من الأريكة.</string>
-    <string name="settings_help_fonts">الخط المستخدم في كل MyTV وحجم النص. تستخدم النوافذ المنبثقة الخط نفسه.</string>
+    <string name="settings_help_fonts">الخط المستخدم في كل MaorTV وحجم النص. تستخدم النوافذ المنبثقة الخط نفسه.</string>
     <string name="settings_help_popup_size">يكبّر النوافذ المنبثقة والقوائم ومربعات الحوار أو يصغّرها كاملة. استخدمه عندما تبدو النوافذ ضيقة أو تغطي جزءًا كبيرًا من الشاشة.</string>
     <string name="settings_help_zoom">يغيّر حجم كل شيء على الشاشة. الأكبر أسهل للقراءة من بعيد، والأصغر يعرض محتوى أكثر. تحت ‎85%%‎ قد تنفد ذاكرة أجهزة التلفاز ذات الذاكرة القليلة.</string>
     <string name="settings_help_animations">عند التشغيل تتحرك الألواح والقوائم والتركيز بسلاسة. عند الإيقاف يصبح كل تغيير فوريًا.</string>
@@ -1679,13 +1679,13 @@
     <string name="settings_help_vod_layout">يعرض السينمائي صورة العنوان المحدد خلف شبكة من الملصقات. أما المنفصل فيعرض الفئات والعناوين والتفاصيل جنبًا إلى جنب.</string>
     <string name="settings_help_home">اختر الصفوف التي تعرضها الصفحة الرئيسية وترتيبها، وشكل صف الأكثر رواجًا الآن.</string>
     <string name="settings_help_customize">أخفِ الفئات والعناصر التي لا تشاهدها أبدًا، وامنح الفئات أسماءك الخاصة ورتّبها كما تريد. ما تخفيه يعود من هنا، ولا يضيع أبدًا.</string>
-    <string name="settings_help_app_icon">أيقونة MyTV على الشاشة الرئيسية للتلفاز. قد يحتاج المشغّل لحظة لإظهار التغيير.</string>
-    <string name="settings_help_brand_accent">يعرض شعار MyTV في القائمة وصفحة «حول» والإعداد مثلث التشغيل بلون التمييز الذي اخترته. أما الأيقونة على الشاشة الرئيسية فتحتفظ بألوانها.</string>
-    <string name="settings_help_startup">ما يعرضه MyTV عند بدء تشغيله: الصفحة الرئيسية، أو آخر قناة شاهدتها، أو مفضلاتك، أو قناة تختارها.</string>
-    <string name="settings_help_check_updates">يبحث الآن في GitHub عن إصدار أحدث من MyTV ويعرض تثبيته. تبقى قوائم التشغيل والمفضلات والإعدادات كما هي.</string>
-    <string name="settings_help_update_startup">يبحث عن إصدار جديد في كل مرة يبدأ فيها MyTV ويخبرك عند توفره. لا يُثبَّت أي شيء دون سؤالك.</string>
-    <string name="settings_help_auto_start_boot">يفتح MyTV تلقائيًا بعد اكتمال تشغيل التلفزيون، على الشاشة المختارة في بدء تشغيل التطبيق. لا يسمح Android لتطبيق بأن يفتح نفسه إلا إذا كان مسموحًا له بالظهور فوق التطبيقات الأخرى، لذا يؤدي تفعيل هذا الخيار إلى فتح شاشة هذا الإذن. بعض أجهزة التلفزيون لا توفّره، ولا يمكن للتشغيل التلقائي أن يعمل عليها.</string>
-    <string name="settings_help_auto_start_wake">يفتح MyTV في كل مرة يستيقظ فيها التلفزيون من السكون، حتى لو أيقظته لاستخدام تطبيق آخر. إذا كان بدء تشغيل التطبيق يفتح قناة، فكل استيقاظ يبدأ ذلك البث. ما دام هذا الخيار مفعّلًا، يُبقي MyTV خدمة صغيرة في الخلفية مع إشعار صامت. ومثل التشغيل التلقائي عند الإقلاع، يحتاج إلى إذن الظهور فوق التطبيقات الأخرى.</string>
+    <string name="settings_help_app_icon">أيقونة MaorTV على الشاشة الرئيسية للتلفاز. قد يحتاج المشغّل لحظة لإظهار التغيير.</string>
+    <string name="settings_help_brand_accent">يعرض شعار MaorTV في القائمة وصفحة «حول» والإعداد مثلث التشغيل بلون التمييز الذي اخترته. أما الأيقونة على الشاشة الرئيسية فتحتفظ بألوانها.</string>
+    <string name="settings_help_startup">ما يعرضه MaorTV عند بدء تشغيله: الصفحة الرئيسية، أو آخر قناة شاهدتها، أو مفضلاتك، أو قناة تختارها.</string>
+    <string name="settings_help_check_updates">يبحث الآن في GitHub عن إصدار أحدث من MaorTV ويعرض تثبيته. تبقى قوائم التشغيل والمفضلات والإعدادات كما هي.</string>
+    <string name="settings_help_update_startup">يبحث عن إصدار جديد في كل مرة يبدأ فيها MaorTV ويخبرك عند توفره. لا يُثبَّت أي شيء دون سؤالك.</string>
+    <string name="settings_help_auto_start_boot">يفتح MaorTV تلقائيًا بعد اكتمال تشغيل التلفزيون، على الشاشة المختارة في بدء تشغيل التطبيق. لا يسمح Android لتطبيق بأن يفتح نفسه إلا إذا كان مسموحًا له بالظهور فوق التطبيقات الأخرى، لذا يؤدي تفعيل هذا الخيار إلى فتح شاشة هذا الإذن. بعض أجهزة التلفزيون لا توفّره، ولا يمكن للتشغيل التلقائي أن يعمل عليها.</string>
+    <string name="settings_help_auto_start_wake">يفتح MaorTV في كل مرة يستيقظ فيها التلفزيون من السكون، حتى لو أيقظته لاستخدام تطبيق آخر. إذا كان بدء تشغيل التطبيق يفتح قناة، فكل استيقاظ يبدأ ذلك البث. ما دام هذا الخيار مفعّلًا، يُبقي MaorTV خدمة صغيرة في الخلفية مع إشعار صامت. ومثل التشغيل التلقائي عند الإقلاع، يحتاج إلى إذن الظهور فوق التطبيقات الأخرى.</string>
     <string name="settings_help_dns">يبحث عن عناوين مزوّدك عبر خادم DNS تختاره بدلًا من خادم شبكتك — مفيد عندما تحظرها شبكتك أو تعيد توجيهها.</string>
     <string name="settings_help_live_engine">يفتح ExoPlayer القنوات أسرع بكثير وهو الوحيد الذي يدعم الترجمة المباشرة. يشغّل mpv قنوات لا يستطيع ExoPlayer تشغيلها، ومنها بعض الصوت غير المعتاد. تجرّب الخيارات المركّبة المشغّل الآخر عند فشل الأول.</string>
     <string name="settings_help_hw">يستخدم وحدة فك الترميز في عتاد التلفاز: 4K سلس وحرارة أقل. أوقفه فقط إذا تقطّعت بعض البثوث أو ظهرت فيها مربعات؛ عندها يتولى فك الترميز البرمجي العمل.</string>
@@ -1700,7 +1700,7 @@
     <string name="settings_help_timeshift_window">إلى أي مدى يمكن لميزة الإيقاف المؤقت والترجيع الرجوع في قناة بلا مشاهدة استدراكية. المدة الأطول تحفظ جزءًا أكبر من القناة في تخزين هذا الجهاز.</string>
     <string name="settings_help_resume">يعرض السؤال عن الاستئناف خيارَي استئناف أو البدء من جديد عندما يكون للفيلم أو الحلقة موضع محفوظ. الاستئناف دائمًا يكمل من حيث توقفت، وعدم الاستئناف يبدأ من البداية.</string>
     <string name="settings_help_mini">المشغّل الصغير الذي يُبقي القناة تعمل في زاوية أثناء التصفح. اختر حجمه والزاوية التي يظهر فيها.</string>
-    <string name="settings_help_pip">اضغط على الرئيسية أو افتح تطبيقًا آخر أثناء تشغيل فيديو بملء الشاشة أو في المشغّل المصغّر، فيستمر تشغيله في نافذة صغيرة فوق باقي شاشة التلفزيون. افتح MyTV مجددًا لإعادته إلى ملء الشاشة، وأغلق النافذة لإيقاف التشغيل. يبقى العرض المتعدد داخل MyTV.</string>
+    <string name="settings_help_pip">اضغط على الرئيسية أو افتح تطبيقًا آخر أثناء تشغيل فيديو بملء الشاشة أو في المشغّل المصغّر، فيستمر تشغيله في نافذة صغيرة فوق باقي شاشة التلفزيون. افتح MaorTV مجددًا لإعادته إلى ملء الشاشة، وأغلق النافذة لإيقاف التشغيل. يبقى العرض المتعدد داخل MaorTV.</string>
     <string name="settings_key_palette">لوحة الألوان</string>
     <string name="settings_live_preview_note">تظهر التغييرات هنا أثناء التنقل، قبل أن تغادر الصف.</string>
     <string name="settings_synced_at">المزامنة: <xliff:g id="when">%1$s</xliff:g></string>
@@ -1711,12 +1711,12 @@
     <string name="settings_profile_add">إضافة ملف شخصي</string>
     <string name="settings_profile_add_line">مشاهد له مفضلاته وسجله وإعداداته الخاصة</string>
     <plurals name="settings_help_language">
-        <item quantity="zero">لغة كل القوائم والرسائل في MyTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
-        <item quantity="one">لغة كل القوائم والرسائل في MyTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
-        <item quantity="two">لغة كل القوائم والرسائل في MyTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
-        <item quantity="few">لغة كل القوائم والرسائل في MyTV. <xliff:g id="count">%1$d</xliff:g> لغات؛ تتبع لغة التلفاز حتى تختار لغة.</item>
-        <item quantity="many">لغة كل القوائم والرسائل في MyTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
-        <item quantity="other">لغة كل القوائم والرسائل في MyTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
+        <item quantity="zero">لغة كل القوائم والرسائل في MaorTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
+        <item quantity="one">لغة كل القوائم والرسائل في MaorTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
+        <item quantity="two">لغة كل القوائم والرسائل في MaorTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
+        <item quantity="few">لغة كل القوائم والرسائل في MaorTV. <xliff:g id="count">%1$d</xliff:g> لغات؛ تتبع لغة التلفاز حتى تختار لغة.</item>
+        <item quantity="many">لغة كل القوائم والرسائل في MaorTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
+        <item quantity="other">لغة كل القوائم والرسائل في MaorTV. <xliff:g id="count">%1$d</xliff:g> لغة؛ تتبع لغة التلفاز حتى تختار لغة.</item>
     </plurals>
     <plurals name="settings_profile_count">
         <item quantity="zero"><xliff:g id="count">%1$d</xliff:g> ملف شخصي</item>
@@ -1761,8 +1761,8 @@
     <string name="settings_home_show_row">إظهار هذا الصف</string>
     <string name="settings_home_move_row">نقل (▲ ▼ ثم OK)</string>
     <string name="settings_line_remote_shortcuts_on">الإيقاف يحتفظ بتعييناتك</string>
-    <string name="settings_language_system_help">يتبع MyTV لغة التلفاز (حاليًا <xliff:g id="language">%1$s</xliff:g>). اختر لغة أدناه لاستخدامها في MyTV فقط.</string>
-    <string name="settings_language_pick_help">استخدام <xliff:g id="language">%1$s</xliff:g> في MyTV بغض النظر عن لغة التلفاز.</string>
+    <string name="settings_language_system_help">يتبع MaorTV لغة التلفاز (حاليًا <xliff:g id="language">%1$s</xliff:g>). اختر لغة أدناه لاستخدامها في MaorTV فقط.</string>
+    <string name="settings_language_pick_help">استخدام <xliff:g id="language">%1$s</xliff:g> في MaorTV بغض النظر عن لغة التلفاز.</string>
     <string name="settings_key_use">استخدام</string>
     <string name="settings_line_metadata_source">مصدر تفاصيل الأفلام والمسلسلات</string>
     <string name="settings_line_metadata_language">الملخصات والأنواع والعناوين من TMDB</string>
@@ -1824,7 +1824,7 @@
     <string name="settings_line_glass_bg">الخلفية، مظهر الصورة، الزجاج</string>
     <string name="settings_bg_background">الخلفية</string>
     <string name="settings_line_bg_background">ما يظهر خلف كل شاشة</string>
-    <string name="settings_help_bg_background">يعرض Stage ألوان MyTV الهادئة الخاصة. تعرض صورة صورتك الخاصة خلف كل شاشة. سادة تعبئة داكنة مسطحة.</string>
+    <string name="settings_help_bg_background">يعرض Stage ألوان MaorTV الهادئة الخاصة. تعرض صورة صورتك الخاصة خلف كل شاشة. سادة تعبئة داكنة مسطحة.</string>
     <string name="settings_bg_stage">Stage</string>
     <string name="settings_bg_picture">صورة</string>
     <string name="settings_bg_plain">سادة</string>

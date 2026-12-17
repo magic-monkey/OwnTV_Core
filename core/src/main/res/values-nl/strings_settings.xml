@@ -31,7 +31,7 @@
     <string name="settings_static">Statisch</string>
     <string name="settings_dynamic">Dynamisch</string>
     <string name="settings_use_proxy">Proxy gebruiken</string>
-    <string name="settings_proxy_description">Stuur al het verkeer en afspelen van MyTV via een HTTP-proxy.</string>
+    <string name="settings_proxy_description">Stuur al het verkeer en afspelen van MaorTV via een HTTP-proxy.</string>
     <string name="settings_host">Host</string>
     <string name="settings_proxy_host_hint">proxy.example.com</string>
     <string name="settings_port">Poort</string>
@@ -146,15 +146,15 @@
         <item quantity="other"><xliff:g id="remaining">%1$d</xliff:g> / <xliff:g id="limit">%2$d</xliff:g> over</item>
     </plurals>
     <string name="settings_metadata_active_source">Actieve bron</string>
-    <string name="settings_metadata_shared_worker_description">MyTV Worker · geen installatie</string>
+    <string name="settings_metadata_shared_worker_description">MaorTV Worker · geen installatie</string>
     <string name="settings_metadata_connection">Verbinding</string>
     <string name="settings_metadata_remote_advanced">Geavanceerde TMDB-gegevens ophalen</string>
     <string name="settings_metadata_remote_advanced_description">Gebruik je eigen TMDB-API-sleutel of een zelfgehoste Worker in plaats van de gedeelde standaard.</string>
     <string name="settings_metadata_key_label">Sleutel</string>
     <string name="settings_metadata_server_label">Server</string>
     <string name="settings_metadata_clear_advanced_title">Je eigen sleutel niet meer gebruiken?</string>
-    <string name="settings_metadata_clear_advanced_message">Je TMDB-API-sleutel en het adres van je eigen server worden van dit apparaat verwijderd, en MyTV keert terug naar de ingebouwde gedeelde dienst met het dagelijkse deel.</string>
-    <string name="settings_metadata_fair_share">De ingebouwde metadatadienst wordt gedeeld door iedereen die MyTV gebruikt, dus elk apparaat krijgt elke dag zijn eigen deel. Als je jouw deel opmaakt, pauzeren posters en beschrijvingen tot het weer wordt aangevuld — de informatie uit je eigen afspeellijst blijft gewoon werken. Je eigen TMDB-API-sleutel of server toevoegen heft de limiet op: het is gratis en een persoonlijke sleutel heeft praktisch geen limiet.</string>
+    <string name="settings_metadata_clear_advanced_message">Je TMDB-API-sleutel en het adres van je eigen server worden van dit apparaat verwijderd, en MaorTV keert terug naar de ingebouwde gedeelde dienst met het dagelijkse deel.</string>
+    <string name="settings_metadata_fair_share">De ingebouwde metadatadienst wordt gedeeld door iedereen die MaorTV gebruikt, dus elk apparaat krijgt elke dag zijn eigen deel. Als je jouw deel opmaakt, pauzeren posters en beschrijvingen tot het weer wordt aangevuld — de informatie uit je eigen afspeellijst blijft gewoon werken. Je eigen TMDB-API-sleutel of server toevoegen heft de limiet op: het is gratis en een persoonlijke sleutel heeft praktisch geen limiet.</string>
     <string name="settings_metadata_limit_reached">Dagelijks metadatadeel op — voeg je eigen TMDB-sleutel toe via Instellingen → Metadata om deze limiet op te heffen.</string>
     <string name="settings_metadata_language">Taal van metagegevens</string>
     <string name="settings_metadata_language_description">Taal voor plots, genres en titels van TMDB. Velden die TMDB niet heeft vertaald blijven in het Engels. Details worden per taal gecachet, dus terugschakelen gaat direct.</string>
@@ -257,9 +257,9 @@
     <string name="settings_audio_passthrough">Dolby- en DTS-passthrough</string>
     <string name="settings_audio_passthrough_description">Aan: Dolby en DTS gaan ongedecodeerd naar de tv, soundbar of receiver als die zegt ze te kunnen afspelen (ExoPlayer). Uit: de app decodeert ze, nog steeds als surround waar Surroundsound dat toestaat. mpv decodeert altijd. Niet gebruikt zolang Nachtmodus of Volume-egalisatie aan staat.</string>
     <string name="settings_ffmpeg_audio">FFmpeg-audio voor ExoPlayer</string>
-    <string name="settings_ffmpeg_audio_description">Aan: ExoPlayer kan ook geluid decoderen waarvoor het apparaat geen decoder heeft, zoals DTS, TrueHD of MP2. De eigen decoders van het apparaat gaan nog steeds voor. Uit: ExoPlayer gebruikt alleen de decoders van het apparaat. mpv decodeert altijd met FFmpeg. Wijzigen herstart MyTV.</string>
+    <string name="settings_ffmpeg_audio_description">Aan: ExoPlayer kan ook geluid decoderen waarvoor het apparaat geen decoder heeft, zoals DTS, TrueHD of MP2. De eigen decoders van het apparaat gaan nog steeds voor. Uit: ExoPlayer gebruikt alleen de decoders van het apparaat. mpv decodeert altijd met FFmpeg. Wijzigen herstart MaorTV.</string>
     <string name="settings_line_ffmpeg_audio">Voor geluid dat het apparaat niet kan decoderen</string>
-    <string name="settings_ffmpeg_audio_restart_message">De audiodecoder wisselt nadat MyTV opnieuw is gestart.</string>
+    <string name="settings_ffmpeg_audio_restart_message">De audiodecoder wisselt nadat MaorTV opnieuw is gestart.</string>
     <string name="settings_night_mode">Nachtmodus</string>
     <string name="settings_night_mode_description">Zet luide scènes zachter en zachte dialogen luider, om op laag volume te kijken.</string>
     <string name="settings_volume_leveling">Volume-egalisatie</string>
@@ -285,15 +285,15 @@
     <string name="settings_player_zoom">Zoomniveau van speler</string>
     <string name="settings_app_group">App</string>
     <string name="settings_app_startup">Opstartgedrag van app</string>
-    <string name="settings_app_startup_description">Wat MyTV opent wanneer de app start</string>
+    <string name="settings_app_startup_description">Wat MaorTV opent wanneer de app start</string>
     <string name="settings_check_updates">Controleren op updates</string>
     <string name="settings_check_updates_description">Download de nieuwste versie via GitHub Releases</string>
     <string name="settings_update_startup">Bij opstarten controleren op updates</string>
     <string name="settings_update_startup_description">Zoek naar een nieuwe versie wanneer de app wordt geopend</string>
     <string name="settings_auto_start_boot">Automatisch starten bij opstarten</string>
-    <string name="settings_auto_start_boot_description">MyTV openen wanneer de tv wordt aangezet</string>
+    <string name="settings_auto_start_boot_description">MaorTV openen wanneer de tv wordt aangezet</string>
     <string name="settings_auto_start_wake">Automatisch starten bij ontwaken</string>
-    <string name="settings_auto_start_wake_description">MyTV openen wanneer de tv uit de slaapstand komt</string>
+    <string name="settings_auto_start_wake_description">MaorTV openen wanneer de tv uit de slaapstand komt</string>
     <string name="settings_auto_start_needs_overlay">Vereist “Weergeven vóór andere apps”</string>
     <string name="settings_about">Over</string>
     <string name="settings_live_latency">Livevertraging</string>
@@ -510,7 +510,7 @@
     <string name="settings_open_subtitles_api_key">OpenSubtitles applicatie-API-sleutel</string>
     <string name="settings_worker_server_url">Worker-/server-URL</string>
     <string name="settings_shared">Gedeeld</string>
-    <string name="settings_open_subtitles_access_priority">Laat beide leeg om de gedeelde Worker van MyTV te gebruiken. Een eigen Worker-URL heeft voorrang op een directe API-sleutel. Accountsessies blijven profielspecifiek.</string>
+    <string name="settings_open_subtitles_access_priority">Laat beide leeg om de gedeelde Worker van MaorTV te gebruiken. Een eigen Worker-URL heeft voorrang op een directe API-sleutel. Accountsessies blijven profielspecifiek.</string>
     <string name="settings_remove_custom_access">Aangepaste toegang verwijderen</string>
     <string name="settings_preferred_audio_language">Voorkeurstaal voor audio</string>
     <string name="settings_audio_sync">Audiosynchronisatie</string>
@@ -594,7 +594,7 @@
     <string name="settings_guide_synced">Programmagids gesynchroniseerd</string>
     <string name="settings_guide_sync_failed">Synchroniseren van programmagids mislukt</string>
     <string name="settings_restore_remote_title">Herstellen vanaf een ander apparaat</string>
-    <string name="settings_restore_remote_description">Scan op een apparaat met een browser op hetzelfde wifi-netwerk — telefoon, computer of een andere tv — de QR-code (of open de URL), voer deze pincode in, kies je MyTV-back-upbestand en verstuur het. Daarna kies je hier wat je terugzet.</string>
+    <string name="settings_restore_remote_description">Scan op een apparaat met een browser op hetzelfde wifi-netwerk — telefoon, computer of een andere tv — de QR-code (of open de URL), voer deze pincode in, kies je MaorTV-back-upbestand en verstuur het. Daarna kies je hier wat je terugzet.</string>
     <string name="settings_try_again">Opnieuw proberen</string>
     <string name="settings_new_pin">Opnieuw beginnen met een nieuwe PIN</string>
     <string name="settings_download_remote_title">Downloaden op een ander apparaat</string>
@@ -609,7 +609,7 @@
     <string name="settings_catchup_timezone_automatic">Automatisch</string>
     <string name="settings_catchup_timezone_device">Apparaat</string>
     <string name="settings_catchup_player_ask">Altijd vragen</string>
-    <string name="settings_catchup_player_internal">MyTV-speler</string>
+    <string name="settings_catchup_player_internal">MaorTV-speler</string>
     <string name="settings_catchup_player_external">Externe speler</string>
     <string name="settings_download_folder_title">Downloadmap kiezen</string>
     <string name="settings_pick_background_title">Achtergrondafbeelding kiezen</string>
@@ -751,9 +751,9 @@
     <string name="settings_sources_ignore_limit">Verbindingslimiet negeren</string>
     <string name="settings_sources_ignore_limit_on">Verbindingslimiet genegeerd: Multiview en opnames kunnen meer streams openen dan deze playlist opgeeft. Een stream die de provider weigert, meldt dat nog steeds.</string>
     <string name="settings_sources_probe_title">Deze afspeellijst testen?</string>
-    <string name="settings_sources_probe_warning">Veel providers zeggen nooit hoeveel kanalen je tegelijk mag kijken, dus MyTV zoekt het uit door er een paar te openen en te kijken welke blijven werken. Alles wat nu speelt, stopt en dit kan tot twee minuten duren.</string>
+    <string name="settings_sources_probe_warning">Veel providers zeggen nooit hoeveel kanalen je tegelijk mag kijken, dus MaorTV zoekt het uit door er een paar te openen en te kijken welke blijven werken. Alles wat nu speelt, stopt en dit kan tot twee minuten duren.</string>
     <string name="settings_sources_probe_running">Bezig met nagaan hoeveel kanalen deze provider toestaat… (<xliff:g id="current">%1$d</xliff:g> van <xliff:g id="total">%2$d</xliff:g>)</string>
-    <string name="settings_sources_probe_unknown">MyTV kon niet achterhalen hoeveel kanalen deze provider toestaat.</string>
+    <string name="settings_sources_probe_unknown">MaorTV kon niet achterhalen hoeveel kanalen deze provider toestaat.</string>
     <string name="settings_sources_probe_skip">Overslaan</string>
     <string name="settings_sources_auto_refresh">⟳ <xliff:g id="mode">%1$s</xliff:g></string>
     <string name="settings_sources_default">STANDAARD</string>
@@ -1002,7 +1002,7 @@
     <string name="settings_move_category_keep">Ook in “<xliff:g id="name">%1$s</xliff:g>” behouden</string>
     <string name="settings_move_category_action">Verplaatsen</string>
     <string name="settings_dns_description">Een aangepaste DNS-server gebruiken om domeinnamen op te zoeken</string>
-    <string name="settings_dns_toggle_description">Alle domeinnamen die MyTV opzoekt via een aangepaste DNS-server laten omzetten.</string>
+    <string name="settings_dns_toggle_description">Alle domeinnamen die MaorTV opzoekt via een aangepaste DNS-server laten omzetten.</string>
     <string name="settings_dns_use_custom">Aangepaste DNS gebruiken</string>
     <string name="settings_dns_server_missing">Aangepaste DNS is ingeschakeld, maar er is geen server geconfigureerd. Voer een serveradres in en selecteer Opslaan, of schakel deze optie uit.</string>
     <string name="settings_dns_server">DNS-server</string>
@@ -1048,7 +1048,7 @@
     <string name="settings_live_preroll">Livestreams vooraf bufferen</string>
     <string name="settings_live_preroll_description">Buffer zoveel video voordat een live zender begint met afspelen, en opnieuw na een hapering. Dit is een hoeveelheid video, geen aftelling. Uit zorgt voor de snelst mogelijke start.</string>
     <string name="settings_live_tune_timeout">Kanaal opgeven na</string>
-    <string name="settings_live_tune_timeout_description">Als een livekanaal binnen deze tijd geen beeld heeft laten zien, stopt MyTV met proberen en laat het je weten, in plaats van een zwart scherm te tonen terwijl het alle spelers een voor een afgaat. ‘Nooit’ blijft proberen, wat op een kanaal dat je provider heeft verwijderd ruim een minuut kan duren. Wachttijden waar je provider zelf om vraagt, tellen niet mee.</string>
+    <string name="settings_live_tune_timeout_description">Als een livekanaal binnen deze tijd geen beeld heeft laten zien, stopt MaorTV met proberen en laat het je weten, in plaats van een zwart scherm te tonen terwijl het alle spelers een voor een afgaat. ‘Nooit’ blijft proberen, wat op een kanaal dat je provider heeft verwijderd ruim een minuut kan duren. Wachttijden waar je provider zelf om vraagt, tellen niet mee.</string>
     <string name="settings_live_preroll_per_playlist">Vooraf bufferen per afspeellijst</string>
     <string name="settings_live_preroll_per_playlist_description">Overschrijf de bovenstaande instelling voor één afspeellijst terwijl je andere afspeellijsten snel blijven.</string>
     <string name="settings_live_engine_per_playlist">Speler voor live-tv per afspeellijst</string>
@@ -1070,7 +1070,7 @@
     <string name="settings_surround_auto_description_mobile">Auto — probeer Dolby/DTS-surround en schakel automatisch terug naar stereo als de luidspreker, koptelefoon of aangesloten ontvanger het niet afspeelt. Aanbevolen.</string>
     <string name="settings_surround_stereo_description">Alleen stereo — decodeer altijd in de app en stuur gewoon 2.0-geluid. Gebruik dit op tv-luidsprekers of een stereo-soundbar, of als audio achterloopt op het beeld.</string>
     <string name="settings_surround_stereo_description_mobile">Alleen stereo — decodeer altijd in de app en stuur gewoon 2.0-geluid. Gebruik dit voor de ingebouwde luidspreker, een koptelefoon of een stereo-soundbar, of als audio achterloopt op het beeld.</string>
-    <string name="settings_surround_forced_description">Surround — stuur Dolby/DTS naar een echte 5.1/7.1-receiver. Als het stil wordt of hapert, valt MyTV alsnog terug op stereo en meldt je dat.</string>
+    <string name="settings_surround_forced_description">Surround — stuur Dolby/DTS naar een echte 5.1/7.1-receiver. Als het stil wordt of hapert, valt MaorTV alsnog terug op stereo en meldt je dat.</string>
     <string name="settings_panel_width">Paneelbreedte aanpassen</string>
     <string name="settings_panel_width_description">Pas de categorie-, lijst- en voorbeeldpanelen aan in Live-tv, films en series.</string>
     <string name="settings_vod_layout">Indeling van Films en Series</string>
@@ -1121,8 +1121,8 @@
     <string name="settings_auto_frame_rate_warning_suffix">Niet aanbevolen op deze tv: onder Android 12 kan de framesnelheid niet soepel worden gewijzigd.</string>
     <string name="settings_auto_frame_rate_warning_title">Niet aanbevolen op deze tv</string>
     <string name="settings_auto_frame_rate_warning_title_mobile">Niet aanbevolen op dit apparaat</string>
-    <string name="settings_auto_frame_rate_warning_description">Dit apparaat draait op Android <xliff:g id="android_version">%1$s</xliff:g>. Onder Android 12 kan de tv MyTV niet vertellen naar welke verversingsfrequenties hij soepel kan overschakelen, dus het wijzigen van de frequentie kan het scherm een seconde of twee zwart maken — soms meerdere keren tijdens een programma.\n\nWe raden aan om Automatische framesnelheid hier uit te laten staan. Als je tv probleemloos overschakelt, zet je hem aan en kijk je: je kunt hem op elk moment weer uitzetten.</string>
-    <string name="settings_auto_frame_rate_warning_description_mobile">Dit apparaat draait op Android <xliff:g id="android_version">%1$s</xliff:g>. Onder Android 12 kan het apparaat MyTV niet vertellen naar welke verversingsfrequenties het soepel kan overschakelen, dus het wijzigen van de frequentie kan het scherm een seconde of twee zwart maken — soms meerdere keren tijdens een programma.\n\nWe raden aan om Automatische framesnelheid hier uit te laten staan. Als je scherm probleemloos overschakelt, zet je hem aan en kijk je: je kunt hem op elk moment weer uitzetten.</string>
+    <string name="settings_auto_frame_rate_warning_description">Dit apparaat draait op Android <xliff:g id="android_version">%1$s</xliff:g>. Onder Android 12 kan de tv MaorTV niet vertellen naar welke verversingsfrequenties hij soepel kan overschakelen, dus het wijzigen van de frequentie kan het scherm een seconde of twee zwart maken — soms meerdere keren tijdens een programma.\n\nWe raden aan om Automatische framesnelheid hier uit te laten staan. Als je tv probleemloos overschakelt, zet je hem aan en kijk je: je kunt hem op elk moment weer uitzetten.</string>
+    <string name="settings_auto_frame_rate_warning_description_mobile">Dit apparaat draait op Android <xliff:g id="android_version">%1$s</xliff:g>. Onder Android 12 kan het apparaat MaorTV niet vertellen naar welke verversingsfrequenties het soepel kan overschakelen, dus het wijzigen van de frequentie kan het scherm een seconde of twee zwart maken — soms meerdere keren tijdens een programma.\n\nWe raden aan om Automatische framesnelheid hier uit te laten staan. Als je scherm probleemloos overschakelt, zet je hem aan en kijk je: je kunt hem op elk moment weer uitzetten.</string>
     <string name="settings_auto_frame_rate_keep_off">Uit laten staan</string>
     <string name="settings_auto_frame_rate_turn_on_anyway">Toch inschakelen</string>
     <string name="settings_language_request_workflow">Wil je een taal toevoegen die niet in de lijst staat? Dien dan eerst een taalverzoek in. Een beheerder registreert de taal en bereidt de basisvertalingsbestanden voor; zodra deze op Hosted Weblate verschijnt, kun je beginnen met bijdragen.</string>
@@ -1257,7 +1257,7 @@
     <string name="local_sync_received_items">Ontvangen items: <xliff:g id="count">%1$d</xliff:g></string>
     <string name="local_sync_sent">Je gegevens zijn verstuurd</string>
     <string name="local_sync_failed">Synchroniseren mislukt</string>
-    <string name="local_sync_error_unreachable">Dit apparaat was niet bereikbaar. Open daarop MyTV → Meer → Lokaal synchroniseren en zet Synchronisatiemodus aan. Beide apparaten moeten op hetzelfde wifinetwerk zitten.</string>
+    <string name="local_sync_error_unreachable">Dit apparaat was niet bereikbaar. Open daarop MaorTV → Meer → Lokaal synchroniseren en zet Synchronisatiemodus aan. Beide apparaten moeten op hetzelfde wifinetwerk zitten.</string>
     <string name="local_sync_error_unauthorized">Het andere apparaat weigerde. De pincode klopt mogelijk niet, of het is dit apparaat vergeten.</string>
     <string name="local_sync_error_bad_payload">Wat binnenkwam kon niet worden gelezen. Als je een wachtwoord gebruikte, controleer of het op beide apparaten hetzelfde is.</string>
     <string name="local_sync_error_unknown">Er is iets misgegaan. Probeer het opnieuw.</string>
@@ -1275,7 +1275,7 @@
     <string name="local_auto_sync_waiting">Wachten tot <xliff:g id="device">%1$s</xliff:g> het toestaat…</string>
     <string name="local_auto_sync_declined"><xliff:g id="device">%1$s</xliff:g> heeft automatisch synchroniseren niet toegestaan.</string>
     <string name="local_auto_sync_accept_title">Automatisch synchroniseren toestaan?</string>
-    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> wil vanzelf met dit apparaat synchroniseren wanneer MyTV op beide open is. Alleen wat u op dit apparaat toestaat komt binnen, en elk van beide kan het uitzetten.</string>
+    <string name="local_auto_sync_accept_body"><xliff:g id="device">%1$s</xliff:g> wil vanzelf met dit apparaat synchroniseren wanneer MaorTV op beide open is. Alleen wat u op dit apparaat toestaat komt binnen, en elk van beide kan het uitzetten.</string>
     <string name="local_auto_sync_accept">Toestaan</string>
     <string name="local_auto_sync_decline">Niet toestaan</string>
     <string name="local_auto_sync_what_to_sync">Wat dit apparaat synchroniseert</string>
@@ -1291,7 +1291,7 @@
     <string name="local_auto_sync_turned_off">Automatisch synchroniseren uitgezet op <xliff:g id="device">%1$s</xliff:g></string>
     <string name="local_auto_sync_unreachable"><xliff:g id="device">%1$s</xliff:g> niet bereikbaar, wordt later opnieuw geprobeerd</string>
     <string name="local_auto_sync_listen">Automatisch synchroniseren blijven ontvangen</string>
-    <string name="local_auto_sync_listen_description">Aan: gekoppelde apparaten kunnen met dit apparaat synchroniseren wanneer MyTV hier open is. Uit: alleen terwijl de synchronisatiemodus aan staat.</string>
+    <string name="local_auto_sync_listen_description">Aan: gekoppelde apparaten kunnen met dit apparaat synchroniseren wanneer MaorTV hier open is. Uit: alleen terwijl de synchronisatiemodus aan staat.</string>
     <string name="local_auto_sync_listening">Ontvangt</string>
     <string name="more_pane_last_backup">Laatste back-up</string>
     <string name="more_pane_encrypted">Versleuteld</string>
@@ -1371,8 +1371,8 @@
     <string name="settings_multiview_keep_two">Hou 2</string>
     <string name="settings_multiview_use_anyway">Toch gebruiken</string>
     <string name="settings_app_icon">App-pictogram</string>
-    <string name="settings_app_icon_summary">Kleur van het MyTV-pictogram en -logo</string>
-    <string name="settings_app_icon_sheet_mobile">Hoe MyTV op je startscherm verschijnt. De app start één keer opnieuw.</string>
+    <string name="settings_app_icon_summary">Kleur van het MaorTV-pictogram en -logo</string>
+    <string name="settings_app_icon_sheet_mobile">Hoe MaorTV op je startscherm verschijnt. De app start één keer opnieuw.</string>
     <string name="settings_brand_accent">Logo in accentkleur</string>
     <string name="app_icon_petrol">Petrol</string>
     <string name="app_icon_sunflower">Zonnebloem</string>
@@ -1383,8 +1383,8 @@
     <string name="app_icon_olive">Olijf</string>
     <string name="app_icon_olive_cream">Olijf op crème</string>
     <string name="app_icon_pixel">Pixel</string>
-    <string name="app_icon_restart_title">MyTV opnieuw starten?</string>
-    <string name="app_icon_restart_message">Je hebt een nieuw pictogram en logo gekozen. Ze worden actief nadat MyTV opnieuw is gestart.</string>
+    <string name="app_icon_restart_title">MaorTV opnieuw starten?</string>
+    <string name="app_icon_restart_message">Je hebt een nieuw pictogram en logo gekozen. Ze worden actief nadat MaorTV opnieuw is gestart.</string>
     <string name="app_icon_restart_now">Nu opnieuw starten</string>
     <string name="settings_navigation">Navigatie</string>
     <string name="settings_navigation_description">Hoe het menu links zich gedraagt</string>
@@ -1554,10 +1554,10 @@
     <string name="settings_help_epg_sources">Voeg een XMLTV-gidsbron toe via de link, vernieuw hem of verwijder hem. Bronnen vullen de tv-gids en de programmaregels in Live tv.</string>
     <string name="settings_help_guide_days">Hoeveel dagen aan programma’s de gids vooruit bewaart. Minder dagen maken het vernieuwen sneller en de database kleiner.</string>
     <string name="settings_help_catchup_timezone">Terugkijken speelt programma’s af uit het archief van je aanbieder. Automatisch gebruikt de tijdzone die je aanbieder doorgeeft, of de klok van de tv als hij er geen doorgeeft; kies een vaste UTC-verschuiving als terugkijken nog steeds op het verkeerde moment begint. Hier kies je ook welke speler terugkijken gebruikt.</string>
-    <string name="settings_help_theme">MyTV is ontworpen voor donker. Systeem volgt de instelling van de tv, als die er is; licht past bij een lichte kamer.</string>
+    <string name="settings_help_theme">MaorTV is ontworpen voor donker. Systeem volgt de instelling van de tv, als die er is; licht past bij een lichte kamer.</string>
     <string name="settings_help_accent">Kleurt knoppen, de focusgloed, voortgangsbalken en accenten overal. Kies een voorinstelling of druk op OK voor het palet en elke hexcode.</string>
     <string name="settings_help_focus">De rand rond wat de focus heeft. Kies kleur en dikte zodat je hem vanaf de bank goed kunt volgen.</string>
-    <string name="settings_help_fonts">Het lettertype in heel MyTV en hoe groot tekst is. Pop-ups gebruiken hetzelfde lettertype.</string>
+    <string name="settings_help_fonts">Het lettertype in heel MaorTV en hoe groot tekst is. Pop-ups gebruiken hetzelfde lettertype.</string>
     <string name="settings_help_popup_size">Maakt pop-ups, menu’s en dialogen als geheel groter of kleiner. Handig als ze krap aanvoelen of te veel van het scherm bedekken.</string>
     <string name="settings_help_zoom">Schaalt alles op het scherm. Groter leest makkelijker op afstand; kleiner past meer. Onder 85%% kunnen tv-boxen met weinig geheugen zonder geheugen raken.</string>
     <string name="settings_help_animations">Aan laat panelen, menu’s en focus soepel bewegen. Uit maakt elke wijziging direct.</string>
@@ -1567,13 +1567,13 @@
     <string name="settings_help_vod_layout">Bioscoop toont de afbeelding van de geselecteerde titel achter een raster van posters. Apart toont categorieën, titels en details naast elkaar.</string>
     <string name="settings_help_home">Kies welke rijen Start toont en in welke volgorde, en hoe de rij Nu populair eruitziet.</string>
     <string name="settings_help_customize">Verberg categorieën en items die je nooit bekijkt, geef categorieën je eigen namen en zet ze in jouw volgorde. Verborgen dingen komen hier terug, nooit kwijt.</string>
-    <string name="settings_help_app_icon">Het MyTV-pictogram op het startscherm van je tv. Het kan even duren voordat de launcher de wijziging toont.</string>
-    <string name="settings_help_brand_accent">Het MyTV-logo in het menu, Over en de installatie toont de afspeeldriehoek in je accentkleur. Het pictogram op het startscherm houdt zijn eigen kleuren.</string>
-    <string name="settings_help_startup">Wat MyTV toont bij het starten: Start, het laatst bekeken kanaal, je favorieten of een kanaal naar keuze.</string>
-    <string name="settings_help_check_updates">Zoekt nu op GitHub naar een nieuwere MyTV en biedt aan die te installeren. Je afspeellijsten, favorieten en instellingen blijven zoals ze zijn.</string>
-    <string name="settings_help_update_startup">Zoekt bij elke start van MyTV naar een nieuwe versie en meldt het als die er is. Er wordt niets geïnstalleerd zonder te vragen.</string>
-    <string name="settings_help_auto_start_boot">Opent MyTV vanzelf zodra de tv is opgestart, op het scherm dat bij Opstartgedrag van app is gekozen. Android laat een app alleen vanzelf openen als die vóór andere apps mag worden weergegeven; als je dit aanzet, opent daarom het scherm voor die toestemming. Sommige tv’s bieden dat niet, en daar kan automatisch starten niet werken.</string>
-    <string name="settings_help_auto_start_wake">Opent MyTV telkens wanneer de tv uit de slaapstand komt, ook als je hem voor een andere app hebt gewekt. Opent Opstartgedrag van app een zender, dan start elke keer ontwaken die stream. Zolang dit aan staat, houdt MyTV een kleine achtergronddienst met een stille melding actief. Net als automatisch starten bij opstarten is toestemming nodig om vóór andere apps te worden weergegeven.</string>
+    <string name="settings_help_app_icon">Het MaorTV-pictogram op het startscherm van je tv. Het kan even duren voordat de launcher de wijziging toont.</string>
+    <string name="settings_help_brand_accent">Het MaorTV-logo in het menu, Over en de installatie toont de afspeeldriehoek in je accentkleur. Het pictogram op het startscherm houdt zijn eigen kleuren.</string>
+    <string name="settings_help_startup">Wat MaorTV toont bij het starten: Start, het laatst bekeken kanaal, je favorieten of een kanaal naar keuze.</string>
+    <string name="settings_help_check_updates">Zoekt nu op GitHub naar een nieuwere MaorTV en biedt aan die te installeren. Je afspeellijsten, favorieten en instellingen blijven zoals ze zijn.</string>
+    <string name="settings_help_update_startup">Zoekt bij elke start van MaorTV naar een nieuwe versie en meldt het als die er is. Er wordt niets geïnstalleerd zonder te vragen.</string>
+    <string name="settings_help_auto_start_boot">Opent MaorTV vanzelf zodra de tv is opgestart, op het scherm dat bij Opstartgedrag van app is gekozen. Android laat een app alleen vanzelf openen als die vóór andere apps mag worden weergegeven; als je dit aanzet, opent daarom het scherm voor die toestemming. Sommige tv’s bieden dat niet, en daar kan automatisch starten niet werken.</string>
+    <string name="settings_help_auto_start_wake">Opent MaorTV telkens wanneer de tv uit de slaapstand komt, ook als je hem voor een andere app hebt gewekt. Opent Opstartgedrag van app een zender, dan start elke keer ontwaken die stream. Zolang dit aan staat, houdt MaorTV een kleine achtergronddienst met een stille melding actief. Net als automatisch starten bij opstarten is toestemming nodig om vóór andere apps te worden weergegeven.</string>
     <string name="settings_help_dns">Zoekt de adressen van je aanbieder op met een DNS-server naar keuze in plaats van die van je netwerk — handig als je netwerk ze blokkeert of omleidt.</string>
     <string name="settings_help_live_engine">ExoPlayer opent zenders veel sneller en is de enige met live-ondertitels. mpv speelt zenders af die ExoPlayer niet aankan, ook wat ongebruikelijk geluid. De gecombineerde opties proberen de andere speler als de eerste faalt.</string>
     <string name="settings_help_hw">Gebruikt de hardwaredecoder van de tv: vloeiende 4K en minder warmte. Zet het alleen uit als streams haperen of blokjes tonen; dan doet de softwaredecoder het werk.</string>
@@ -1588,7 +1588,7 @@
     <string name="settings_help_timeshift_window">Hoe ver Live tv pauzeren en terugspoelen terug kan op een zender zonder terugkijken. Langer bewaart meer van de zender in de opslag van dit apparaat.</string>
     <string name="settings_help_resume">Vragen biedt Hervatten of Opnieuw beginnen als een film of aflevering een opgeslagen positie heeft. Altijd hervatten gaat verder waar je was; Nooit hervatten begint vooraan.</string>
     <string name="settings_help_mini">De kleine speler die een zender in een hoek laat doorlopen terwijl je bladert. Kies de grootte en de hoek.</string>
-    <string name="settings_help_pip">Druk op Home of open een andere app terwijl een video schermvullend of in de minispeler speelt, en hij speelt verder in een klein venster boven de rest van de tv. Open MyTV opnieuw om terug te gaan naar schermvullend; sluit het venster om het afspelen te stoppen. Multiview blijft in MyTV.</string>
+    <string name="settings_help_pip">Druk op Home of open een andere app terwijl een video schermvullend of in de minispeler speelt, en hij speelt verder in een klein venster boven de rest van de tv. Open MaorTV opnieuw om terug te gaan naar schermvullend; sluit het venster om het afspelen te stoppen. Multiview blijft in MaorTV.</string>
     <string name="settings_key_palette">Palet</string>
     <string name="settings_live_preview_note">Wijzigingen verschijnen hier terwijl je beweegt, nog voor je de rij verlaat.</string>
     <string name="settings_synced_at">Gesynchroniseerd <xliff:g id="when">%1$s</xliff:g></string>
@@ -1599,8 +1599,8 @@
     <string name="settings_profile_add">Profiel toevoegen</string>
     <string name="settings_profile_add_line">Een kijker met eigen favorieten, geschiedenis en instellingen</string>
     <plurals name="settings_help_language">
-        <item quantity="one">De taal van alle menu’s en meldingen in MyTV. <xliff:g id="count">%1$d</xliff:g> taal; volgt de taal van de tv tot je er een kiest.</item>
-        <item quantity="other">De taal van alle menu’s en meldingen in MyTV. <xliff:g id="count">%1$d</xliff:g> talen; volgt de taal van de tv tot je er een kiest.</item>
+        <item quantity="one">De taal van alle menu’s en meldingen in MaorTV. <xliff:g id="count">%1$d</xliff:g> taal; volgt de taal van de tv tot je er een kiest.</item>
+        <item quantity="other">De taal van alle menu’s en meldingen in MaorTV. <xliff:g id="count">%1$d</xliff:g> talen; volgt de taal van de tv tot je er een kiest.</item>
     </plurals>
     <plurals name="settings_profile_count">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> profiel</item>
@@ -1637,8 +1637,8 @@
     <string name="settings_home_show_row">Deze rij tonen</string>
     <string name="settings_home_move_row">Verplaatsen (▲ ▼, dan OK)</string>
     <string name="settings_line_remote_shortcuts_on">Uit behoudt je toewijzingen</string>
-    <string name="settings_language_system_help">MyTV volgt de taal van de tv (nu <xliff:g id="language">%1$s</xliff:g>). Kies hieronder een taal om die alleen in MyTV te gebruiken.</string>
-    <string name="settings_language_pick_help"><xliff:g id="language">%1$s</xliff:g> gebruiken in MyTV, ongeacht de taal van de tv.</string>
+    <string name="settings_language_system_help">MaorTV volgt de taal van de tv (nu <xliff:g id="language">%1$s</xliff:g>). Kies hieronder een taal om die alleen in MaorTV te gebruiken.</string>
+    <string name="settings_language_pick_help"><xliff:g id="language">%1$s</xliff:g> gebruiken in MaorTV, ongeacht de taal van de tv.</string>
     <string name="settings_key_use">Gebruiken</string>
     <string name="settings_line_metadata_source">Waar de details van films &amp; series vandaan komen</string>
     <string name="settings_line_metadata_language">Plots, genres en titels van TMDB</string>
@@ -1688,7 +1688,7 @@
     <string name="settings_line_glass_bg">Achtergrond, beeldstijl, glas</string>
     <string name="settings_bg_background">Achtergrond</string>
     <string name="settings_line_bg_background">Wat er achter elk scherm staat</string>
-    <string name="settings_help_bg_background">Stage toont de eigen zachte kleuren van MyTV. Afbeelding toont een eigen afbeelding achter elk scherm. Effen is een vlakke donkere vulling.</string>
+    <string name="settings_help_bg_background">Stage toont de eigen zachte kleuren van MaorTV. Afbeelding toont een eigen afbeelding achter elk scherm. Effen is een vlakke donkere vulling.</string>
     <string name="settings_bg_stage">Stage</string>
     <string name="settings_bg_picture">Afbeelding</string>
     <string name="settings_bg_plain">Effen</string>

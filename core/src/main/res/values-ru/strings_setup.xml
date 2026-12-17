@@ -29,15 +29,15 @@
     <string name="setup_get_started">Начать</string>
     <string name="setup_display_size_title">Настройте удобный размер</string>
     <string name="setup_before_you_start">Перед началом</string>
-    <string name="setup_disclaimer">MyTV — это только медиаплеер. В нём нет каналов, плейлистов или контента. Вы самостоятельно добавляете собственные легально доступные источники Xtream, M3U, Stalker или Jellyfin и несёте за них ответственность.</string>
+    <string name="setup_disclaimer">MaorTV — это только медиаплеер. В нём нет каналов, плейлистов или контента. Вы самостоятельно добавляете собственные легально доступные источники Xtream, M3U, Stalker или Jellyfin и несёте за них ответственность.</string>
     <string name="setup_i_understand">Понятно</string>
-    <string name="setup_set_up_owntv">Настройка MyTV</string>
+    <string name="setup_set_up_owntv">Настройка MaorTV</string>
     <string name="setup_setup_choice_description">Начните с нуля или восстановите профили, плейлисты и избранное из файла резервной копии или с другого устройства.</string>
     <string name="setup_new_profile">Новый профиль</string>
     <string name="setup_create_profile_add_sources">Создать профиль и добавить источники</string>
     <string name="setup_import_profiles_playlists">Импортировать профили и плейлисты из файла</string>
     <string name="setup_sync_device">С другого устройства</string>
-    <string name="setup_sync_device_description">Скопируйте всё с другого устройства MyTV по Wi-Fi</string>
+    <string name="setup_sync_device_description">Скопируйте всё с другого устройства MaorTV по Wi-Fi</string>
     <string name="setup_add_playlist">Добавить плейлист</string>
     <string name="setup_add_playlist_description">Добавьте источник для этого профиля или настройте его позже.</string>
     <string name="setup_existing">Существующие</string>
@@ -100,7 +100,7 @@
     <string name="setup_edit_source">Изменить источник</string>
     <string name="setup_edit_from_phone">Изменить с другого устройства</string>
     <string name="setup_edit_source_description">Обновите данные этого источника или измените настройки его автообновления.</string>
-    <string name="setup_byo_source_description">MyTV — это плеер: добавьте собственный источник Xtream, M3U, Stalker или Jellyfin.</string>
+    <string name="setup_byo_source_description">MaorTV — это плеер: добавьте собственный источник Xtream, M3U, Stalker или Jellyfin.</string>
     <string name="setup_xtream">Xtream</string>
     <string name="setup_m3u">M3U / M3U8</string>
     <string name="setup_stalker_mac">Stalker (MAC)</string>
@@ -159,7 +159,7 @@
     <string name="setup_mag254">MAG254</string>
     <string name="setup_mag270">MAG270</string>
     <string name="setup_mag420">MAG420</string>
-    <string name="companion_pin_page_title">MyTV — ввод PIN</string>
+    <string name="companion_pin_page_title">MaorTV — ввод PIN</string>
     <string name="companion_pin_heading">Введите PIN</string>
     <string name="companion_pin_description">Чтобы продолжить, введите 6-значный PIN, показанный на телевизоре.</string>
     <string name="companion_pin_placeholder">••••••</string>
@@ -174,18 +174,18 @@
     <string name="companion_open_subtitles_description">Войдите в OpenSubtitles для своего телевизора. Собственные данные API ниже указывайте, только если они у вас есть.</string>
     <string name="companion_service_config_sent">Данные подключения ожидают на телевизоре. Проверьте и сохраните их там.</string>
     <string name="companion_service_config_again">Отправить другие данные подключения</string>
-    <string name="companion_add_page_title">MyTV — добавить источник</string>
+    <string name="companion_add_page_title">MaorTV — добавить источник</string>
     <string name="companion_add_heading">Добавить источник</string>
     <string name="companion_add_description">Заполните данные одного источника и нажмите «Отправить». Он появится на телевизоре — когда будете готовы, возьмите пульт ДУ и нажмите там «Начать импорт».</string>
     <string name="companion_default_playlist">Плейлист по умолчанию</string>
     <string name="companion_send_to_tv">Отправить на телевизор</string>
     <string name="companion_sync_xtream_hint">Что синхронизировать: «Сейчас» — импорт в первую очередь, «Позже» — синхронизация в фоновом режиме, «Выкл.» — данные не загружаются.</string>
     <string name="companion_sync_stalker_hint">Что синхронизировать: по умолчанию для прямого эфира выбрано «Сейчас», а для фильмов и сериалов — «Позже» (VOD в Stalker работает медленно).</string>
-    <string name="companion_saved_page_title">MyTV — отправлено</string>
+    <string name="companion_saved_page_title">MaorTV — отправлено</string>
     <string name="companion_saved_heading">Отправлено на телевизор ✓</string>
     <string name="companion_saved_source_body">Источник <xliff:g id="name">%1$s</xliff:g> теперь отображается на экране добавления источника на телевизоре. Проверьте там данные и нажмите «Начать импорт» на пульте ДУ.</string>
     <string name="companion_saved_send_another">Отправить другой источник</string>
-    <string name="companion_edit_page_title">MyTV — Изменить источник</string>
+    <string name="companion_edit_page_title">MaorTV — Изменить источник</string>
     <string name="companion_edit_heading">Изменить <xliff:g id="name">%1$s</xliff:g></string>
     <string name="companion_edit_description">Измените что нужно и нажмите «Отправить на телевизор». Пустое поле сохраняет текущее значение. Изменения появятся на телевизоре — нажмите там «Сохранить» на пульте.</string>
     <string name="companion_keep_current">Оставьте пустым, чтобы сохранить текущее значение</string>
@@ -195,9 +195,9 @@
     <string name="companion_saved_backup_link">Отправить другой файл</string>
     <string name="companion_saved_image_body">Изображение теперь используется как фон на телевизоре.</string>
     <string name="companion_saved_image_link">Отправить другое изображение</string>
-    <string name="companion_backup_page_title">MyTV — восстановление резервной копии</string>
+    <string name="companion_backup_page_title">MaorTV — восстановление резервной копии</string>
     <string name="companion_backup_heading">Восстановление резервной копии</string>
-    <string name="companion_backup_description">Выберите файл резервной копии MyTV (.own или более старый .json) и нажмите «Отправить». Он будет передан на телевизор — возьмите пульт ДУ и выберите там, какие данные восстановить.</string>
+    <string name="companion_backup_description">Выберите файл резервной копии MaorTV (.own или более старый .json) и нажмите «Отправить». Он будет передан на телевизор — возьмите пульт ДУ и выберите там, какие данные восстановить.</string>
     <string name="companion_backup_file">Файл резервной копии</string>
     <string name="companion_choose_backup">Сначала выберите файл резервной копии.</string>
     <string name="companion_playlist_file">Или загрузите файл плейлиста</string>
@@ -206,15 +206,15 @@
     <string name="companion_upload_failed">Не удалось загрузить файл (HTTP <xliff:g id="status">%1$d</xliff:g>). Проверьте PIN и повторите попытку.</string>
     <string name="companion_could_not_reach">Не удалось подключиться к телевизору. Оставайтесь в той же сети Wi-Fi и повторите попытку.</string>
     <string name="companion_could_not_read">Не удалось прочитать этот файл.</string>
-    <string name="companion_image_page_title">MyTV — фоновое изображение</string>
+    <string name="companion_image_page_title">MaorTV — фоновое изображение</string>
     <string name="companion_image_heading">Отправка фонового изображения</string>
     <string name="companion_image_description">Выберите фотографию (JPG, PNG или WebP) и нажмите «Отправить». Она станет фоновым изображением за интерфейсом телевизора.</string>
     <string name="companion_image_file">Файл изображения</string>
     <string name="companion_choose_image">Сначала выберите изображение.</string>
     <string name="companion_image_too_large">Это изображение слишком большое (не более 25 МБ).</string>
-    <string name="companion_download_page_title">MyTV — скачать резервную копию</string>
+    <string name="companion_download_page_title">MaorTV — скачать резервную копию</string>
     <string name="companion_download_heading">Скачивание резервной копии</string>
-    <string name="companion_download_description">На вашем телевизоре подготовлен файл резервной копии MyTV. Нажмите кнопку, чтобы сохранить его на этом устройстве (owntv-backup.own). Храните его в надёжном месте — позже с его помощью можно выполнить восстановление.</string>
+    <string name="companion_download_description">На вашем телевизоре подготовлен файл резервной копии MaorTV. Нажмите кнопку, чтобы сохранить его на этом устройстве (owntv-backup.own). Храните его в надёжном месте — позже с его помощью можно выполнить восстановление.</string>
     <string name="companion_download_backup">Скачать резервную копию</string>
     <string name="companion_error_bad_request">Некорректный запрос</string>
     <string name="companion_error_body_too_large">Тело запроса слишком большое.</string>
@@ -258,13 +258,13 @@
     <string name="setup_stalker_device_id2_optional">Идентификатор устройства 2 (необязательно)</string>
     <string name="setup_stalker_signature_optional">Подпись (необязательно)</string>
     <string name="companion_error_pair_failed">Не удалось выполнить сопряжение с этим устройством.</string>
-    <string name="local_sync_browser_title">Локальная синхронизация MyTV</string>
-    <string name="local_sync_browser_body">Этот адрес предназначен для приложения MyTV на другом устройстве. Откройте там локальную синхронизацию и выберите это устройство из списка.</string>
+    <string name="local_sync_browser_title">Локальная синхронизация MaorTV</string>
+    <string name="local_sync_browser_body">Этот адрес предназначен для приложения MaorTV на другом устройстве. Откройте там локальную синхронизацию и выберите это устройство из списка.</string>
     <string name="setup_step_display">Экран</string>
     <string name="setup_step_playlist">Плейлист</string>
     <string name="setup_step_ready">Готово</string>
     <string name="setup_key_previous_step">Предыдущий шаг</string>
-    <string name="setup_welcome_title">Добро пожаловать в MyTV</string>
+    <string name="setup_welcome_title">Добро пожаловать в MaorTV</string>
     <string name="setup_welcome_sub">Ваш собственный IPTV-плеер. Выберите язык, чтобы начать, — его можно изменить позже в настройках.</string>
     <plurals name="setup_languages_all">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> язык</item>
@@ -276,8 +276,8 @@
     <string name="setup_display_sub_mobile">Насколько крупно интерфейс и текст отображаются на этом телефоне. Строка ниже меняется по ходу.</string>
     <string name="setup_line_zoom">Всё на экране</string>
     <string name="setup_line_font">Только текст</string>
-    <string name="setup_line_app_icon">Как MyTV выглядит на главном экране телевизора</string>
-    <string name="setup_line_app_icon_mobile">Как MyTV выглядит на главном экране</string>
+    <string name="setup_line_app_icon">Как MaorTV выглядит на главном экране телевизора</string>
+    <string name="setup_line_app_icon_mobile">Как MaorTV выглядит на главном экране</string>
     <string name="setup_restore_card_line">Из файла или удалённо с другого устройства</string>
     <string name="setup_device_appear">Здесь появятся устройства с включённым режимом синхронизации</string>
     <string name="setup_device_address_hint">или введите адрес другого устройства</string>

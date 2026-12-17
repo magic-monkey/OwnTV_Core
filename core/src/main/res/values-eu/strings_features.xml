@@ -181,8 +181,8 @@
     <string name="update_not_enough_space">Ez dago biltegiratze libre nahikorik eguneraketarako. Askatu gutxi gorabehera <xliff:g id="size">%1$s</xliff:g> eta saiatu berriro.</string>
     <string name="update_damaged_download">Eguneraketa ez da guztiz deskargatu. Egiaztatu konexioa eta saiatu berriro.</string>
     <string name="update_install_rejected">Sistemaren instalatzaileak eguneraketa baztertu du: <xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g> prest dago (v<xliff:g id="current">%2$s</xliff:g> duzu).</string>
-    <string name="recovery_title">MyTVk ezin izan du bere datu-basea ireki</string>
+    <string name="update_ready">MaorTV v<xliff:g id="available">%1$s</xliff:g> prest dago (v<xliff:g id="current">%2$s</xliff:g> duzu).</string>
+    <string name="recovery_title">MaorTVk ezin izan du bere datu-basea ireki</string>
     <string name="recovery_data_safe_full">Zure profilak, erreprodukzio-zerrendak, gogokoak eta historia EZ dira ezabatu — datu-baseen bertsio-berritzeak huts egin du, eta datuak gailu honetan daude oraindik.\n\nInformatu hau konpon dadin, eta sartu beheko mezua.</string>
     <string name="recovery_retry">Saiatu berriro</string>
     <string name="recovery_backup_hint">Babeskopia-fitxategi bat baduzu, aplikazioa berrezarri eta gero leheneratu dezakezu. Berrezartzeak gailu honetan gordetako guztia ezabatzen du.</string>
@@ -190,7 +190,7 @@
     <string name="recovery_reset">Berrezarri aplikazioaren datuak (azken aukera)</string>
     <string name="recording_notification_title">Grabatzen</string>
     <string name="auto_start_notification_channel">Abiarazi automatikoki esnatzean</string>
-    <string name="auto_start_notification_text">MyTV irekiko da telebista esnatzen denean</string>
+    <string name="auto_start_notification_text">MaorTV irekiko da telebista esnatzen denean</string>
     <string name="recording_failed_no_space">Gelditu da: ez dago lekurik</string>
     <string name="recording_failed_no_connection">Zure hornitzaileak ez du konexio librerik</string>
     <string name="recording_failed_clash">Beste grabazio batek konexioa erabiltzen zuen</string>
@@ -231,13 +231,13 @@
     <string name="settings_recording_pre_roll_description">Hasi zerrendatutako hasiera-ordua baino hainbeste lehenago, apur bat goiz doan gida batek hasiera ere harrapa dezan.</string>
     <string name="settings_recording_post_roll">Jarraitu amaiera ondoren</string>
     <string name="settings_recording_post_roll_description">Jarraitu zerrendatutako amaiera-ordua baino hainbeste geroago, luzatzen den programa bat moztu ez dadin.</string>
-    <string name="settings_recording_timers_inexact">Gailu honek ez dio MyTVri alarma zehatzak ezartzen uzten, beraz baliteke grabazio bat minutu batzuk berandu hastea. Grabazioak lehenago hasten dira hori konpentsatzeko.</string>
+    <string name="settings_recording_timers_inexact">Gailu honek ez dio MaorTVri alarma zehatzak ezartzen uzten, beraz baliteke grabazio bat minutu batzuk berandu hastea. Grabazioak lehenago hasten dira hori konpentsatzeko.</string>
     <plurals name="recording_minutes">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> minutu</item>
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> minutu</item>
     </plurals>
     <string name="recording_failed_encrypted">Kanal hau kodetuta dago eta ezin da grabatu</string>
-    <string name="recording_failed_drm">Kanal hau DRM bidez babestuta dago, beraz ikusi daiteke baina ezin da grabatu. Babesa zure hornitzailearengandik dator, ez MyTVtik.</string>
+    <string name="recording_failed_drm">Kanal hau DRM bidez babestuta dago, beraz ikusi daiteke baina ezin da grabatu. Babesa zure hornitzailearengandik dator, ez MaorTVtik.</string>
     <string name="recording_failed_metered">Ez da grabatu datu mugikorrekin</string>
     <string name="recording_card_empty_title">Oraindik ez da ezer grabatu</string>
     <string name="recording_card_body">Aukeratu programa bat Telebista-gidan eta sakatu Grabatu, edo luze sakatu kanal bat eta programatu ordu bat. Hemen agertzen da, beste zerbait ikusten ari zaren bitartean ere.</string>
@@ -497,7 +497,7 @@
     <string name="sports_live_refresh_description">Kirol-pantaila edo emaitza bat ikusten den bitartean soilik</string>
     <string name="sports_about">Kirol-datuei buruz</string>
     <string name="sports_about_summary">Emaitzak: ESPN · kateak: zure zerrenda eta gida</string>
-    <string name="sports_alerts_when_closed">Alertak MyTV itxita dagoenean</string>
+    <string name="sports_alerts_when_closed">Alertak MaorTV itxita dagoenean</string>
     <string name="sports_alerts_when_closed_description">Jakinarazpen-baimena behin eskatzen du</string>
     <string name="sports_alert_me_about">Jakinarazi</string>
     <string name="sports_kind_goals">Golak eta wicketak</string>
@@ -508,7 +508,7 @@
     <string name="sports_live_card">Zuzeneko emaitza-txartela</string>
     <string name="sports_live_card_offer">Eskaini zuzeneko emaitza-txartela</string>
     <string name="sports_live_card_description">30 s-ro eguneratzen da amaiera arte; partida batetik abiarazten duzu</string>
-    <string name="sports_alerts_footnote">MyTV itxita dagoenean, alertak minutu batean iristen dira normalean. Telefonoa denbora luzez geldi eta pantaila itzalita egon bada, Androidek 15 minutu inguru atzera ditzake. Zuzeneko emaitza-txartela ez da atzeratzen.</string>
+    <string name="sports_alerts_footnote">MaorTV itxita dagoenean, alertak minutu batean iristen dira normalean. Telefonoa denbora luzez geldi eta pantaila itzalita egon bada, Androidek 15 minutu inguru atzera ditzake. Zuzeneko emaitza-txartela ez da atzeratzen.</string>
     <string name="sports_search_teams">Bilatu taldeak, jokalariak, ligak</string>
     <string name="sports_suggested">Ikusten duzunaren araberako iradokizunak</string>
     <plurals name="sports_watched_matches">
@@ -517,7 +517,7 @@
     </plurals>
     <string name="sports_league_label">Liga</string>
     <string name="sports_no_playlist_title">Gehitu zerrenda bat partidak ikusteko</string>
-    <string name="sports_no_playlist_body">Emaitzak, sailkapenak eta alertak gabe ere badabiltza. Zerrenda batekin, MyTVk partida hau ematen duen kate oro aurkitzen du.</string>
+    <string name="sports_no_playlist_body">Emaitzak, sailkapenak eta alertak gabe ere badabiltza. Zerrenda batekin, MaorTVk partida hau ematen duen kate oro aurkitzen du.</string>
     <string name="sports_add_playlist">Gehitu zerrenda</string>
     <string name="sports_home_row">Kirola zuzenean</string>
     <string name="sports_home_row_description">Jarraitutako partidak, bat zuzenean edo hastear dagoen bitartean</string>
@@ -527,7 +527,7 @@
     <string name="sports_sport_buttons">Kirol-botoiak</string>
     <string name="sports_sport_buttons_mine">Nire kirolak</string>
     <string name="sports_sport_buttons_all">Kirol guztiak</string>
-    <string name="sports_sport_buttons_description">Nire kirolak: zuk aukeratutakoa soilik. Kirol guztiak: MyTV-k ezagutzen dituen liga guztiak, kargatzeko denbora gehiago behar dute.</string>
+    <string name="sports_sport_buttons_description">Nire kirolak: zuk aukeratutakoa soilik. Kirol guztiak: MaorTV-k ezagutzen dituen liga guztiak, kargatzeko denbora gehiago behar dute.</string>
     <string name="sports_auto_rebuild">Berreraikitze automatikoa</string>
     <string name="sports_auto_rebuild_description">Emaitzak, partiden xehetasunak eta sailkapenak zenbatean behin berriro eskuratzen diren beren kabuz</string>
     <plurals name="sports_auto_rebuild_hours">

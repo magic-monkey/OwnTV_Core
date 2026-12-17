@@ -143,8 +143,8 @@
     <string name="update_not_enough_space">Pro aktualizaci není dost volného místa. Uvolněte přibližně <xliff:g id="size">%1$s</xliff:g> a zkuste to znovu.</string>
     <string name="update_damaged_download">Aktualizace se nestáhla celá. Zkontrolujte připojení a zkuste to znovu.</string>
     <string name="update_install_rejected">Instalátor systému aktualizaci odmítl: <xliff:g id="reason">%1$s</xliff:g></string>
-    <string name="update_ready">MyTV v<xliff:g id="available">%1$s</xliff:g> je připravena (máte v<xliff:g id="current">%2$s</xliff:g>).</string>
-    <string name="recovery_title">MyTV nemohla otevřít svou databázi</string>
+    <string name="update_ready">MaorTV v<xliff:g id="available">%1$s</xliff:g> je připravena (máte v<xliff:g id="current">%2$s</xliff:g>).</string>
+    <string name="recovery_title">MaorTV nemohla otevřít svou databázi</string>
     <string name="recovery_data_safe_full">Vaše profily, playlisty, oblíbené položky ani historie NEBYLY odstraněny — jde o selhání upgradu databáze a data jsou stále v tomto zařízení.\n\nNahlaste prosím tuto chybu, aby ji bylo možné opravit, a přiložte níže uvedenou zprávu.</string>
     <string name="recovery_retry">Zkusit znovu</string>
     <string name="recovery_backup_hint">Pokud máte soubor zálohy, můžete vymazat data aplikace a poté zálohu obnovit. Vymazáním dat se odstraní vše uložené v tomto zařízení.</string>
@@ -210,7 +210,7 @@
     <string name="home_trending_unavailable">Tato verze již není dostupná</string>
     <string name="recording_notification_title">Nahrávání</string>
     <string name="auto_start_notification_channel">Automaticky spustit po probuzení</string>
-    <string name="auto_start_notification_text">MyTV se otevře, když se televize probudí</string>
+    <string name="auto_start_notification_text">MaorTV se otevře, když se televize probudí</string>
     <string name="recording_failed_no_space">Zastaveno: nedostatek místa</string>
     <string name="recording_failed_no_connection">Poskytovatel nemá volné připojení</string>
     <string name="recording_failed_clash">Připojení používalo jiné nahrávání</string>
@@ -251,7 +251,7 @@
     <string name="settings_recording_pre_roll_description">Začít takto dlouho před uvedeným začátkem, aby průvodce, který jde trochu napřed, nezmeškal úvod.</string>
     <string name="settings_recording_post_roll">Pokračovat po konci</string>
     <string name="settings_recording_post_roll_description">Pokračovat takto dlouho po uvedeném konci, aby pořad, který se protáhne, nebyl uříznut.</string>
-    <string name="settings_recording_timers_inexact">Toto zařízení nedovoluje aplikaci MyTV nastavovat přesné budíky, takže nahrávání může začít o pár minut později. Nahrávky proto začínají dříve.</string>
+    <string name="settings_recording_timers_inexact">Toto zařízení nedovoluje aplikaci MaorTV nastavovat přesné budíky, takže nahrávání může začít o pár minut později. Nahrávky proto začínají dříve.</string>
     <plurals name="recording_minutes">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> minuta</item>
         <item quantity="few"><xliff:g id="count">%1$d</xliff:g> minuty</item>
@@ -259,7 +259,7 @@
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> minut</item>
     </plurals>
     <string name="recording_failed_encrypted">Tento kanál je šifrovaný a nelze jej nahrát</string>
-    <string name="recording_failed_drm">Tento kanál je chráněný technologií DRM, takže jej lze sledovat, ale ne nahrávat. Ochranu uplatňuje váš poskytovatel, nikoli MyTV.</string>
+    <string name="recording_failed_drm">Tento kanál je chráněný technologií DRM, takže jej lze sledovat, ale ne nahrávat. Ochranu uplatňuje váš poskytovatel, nikoli MaorTV.</string>
     <string name="recording_failed_metered">Nenahráno přes mobilní data</string>
     <string name="recording_card_empty_title">Zatím nic nenahráno</string>
     <string name="recording_card_body">Vyberte pořad v TV průvodci a zvolte Nahrát, nebo dlouze stiskněte kanál a naplánujte čas. Nahrávka se objeví zde, i když sledujete něco jiného.</string>
@@ -539,7 +539,7 @@
     <string name="sports_live_refresh_description">Jen když je zobrazena sportovní obrazovka nebo výsledek</string>
     <string name="sports_about">O sportovních datech</string>
     <string name="sports_about_summary">Výsledky: ESPN · kanály: váš playlist a program</string>
-    <string name="sports_alerts_when_closed">Upozornění při zavřeném MyTV</string>
+    <string name="sports_alerts_when_closed">Upozornění při zavřeném MaorTV</string>
     <string name="sports_alerts_when_closed_description">Jednou požádá o oprávnění k oznámením</string>
     <string name="sports_alert_me_about">Upozornit na</string>
     <string name="sports_kind_goals">Góly a wickety</string>
@@ -550,7 +550,7 @@
     <string name="sports_live_card">Karta s živým výsledkem</string>
     <string name="sports_live_card_offer">Nabízet kartu s živým výsledkem</string>
     <string name="sports_live_card_description">Obnovuje se každých 30 s do konce; spustíte ho ze zápasu</string>
-    <string name="sports_alerts_footnote">Při zavřeném MyTV dorazí upozornění obvykle do minuty. Pokud telefon dlouho leží se zhasnutou obrazovkou, Android je může zdržet až asi o 15 minut. Karta s živým výsledkem se nezdržuje.</string>
+    <string name="sports_alerts_footnote">Při zavřeném MaorTV dorazí upozornění obvykle do minuty. Pokud telefon dlouho leží se zhasnutou obrazovkou, Android je může zdržet až asi o 15 minut. Karta s živým výsledkem se nezdržuje.</string>
     <string name="sports_search_teams">Hledat týmy, hráče, soutěže</string>
     <string name="sports_suggested">Návrhy podle toho, co sledujete</string>
     <plurals name="sports_watched_matches">
@@ -561,7 +561,7 @@
     </plurals>
     <string name="sports_league_label">Soutěž</string>
     <string name="sports_no_playlist_title">Přidejte playlist a sledujte zápasy</string>
-    <string name="sports_no_playlist_body">Výsledky, tabulky a upozornění fungují i bez něj. S playlistem MyTV najde každý kanál, který zápas vysílá.</string>
+    <string name="sports_no_playlist_body">Výsledky, tabulky a upozornění fungují i bez něj. S playlistem MaorTV najde každý kanál, který zápas vysílá.</string>
     <string name="sports_add_playlist">Přidat playlist</string>
     <string name="sports_home_row">Sport živě</string>
     <string name="sports_home_row_description">Sledované zápasy, když se nějaký hraje nebo brzy začne</string>
@@ -571,7 +571,7 @@
     <string name="sports_sport_buttons">Tlačítka sportů</string>
     <string name="sports_sport_buttons_mine">Moje sporty</string>
     <string name="sports_sport_buttons_all">Všechny sporty</string>
-    <string name="sports_sport_buttons_description">Moje sporty: jen to, co jste vybrali. Všechny sporty: každá soutěž, kterou MyTV zná, načítání trvá déle.</string>
+    <string name="sports_sport_buttons_description">Moje sporty: jen to, co jste vybrali. Všechny sporty: každá soutěž, kterou MaorTV zná, načítání trvá déle.</string>
     <string name="sports_auto_rebuild">Automatické obnovení</string>
     <string name="sports_auto_rebuild_description">Jak často se výsledky, podrobnosti zápasů a tabulky samy znovu načtou</string>
     <plurals name="sports_auto_rebuild_hours">
