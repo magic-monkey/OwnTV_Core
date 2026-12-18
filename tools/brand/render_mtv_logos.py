@@ -11,7 +11,7 @@ ink is dark (eggshell's teal, sunflower's brown), which only reads on the pale d
 against. Geometry is imported from render_mtv.py, so the README mark can never drift from the icon.
 
     python tools/brand/render_mtv_logos.py --out <app>/extras \
-        --font <app>/app/src/main/res/font/poppins_bold.ttf
+        --font /System/Library/Fonts/SFNSRounded.ttf
 """
 import argparse
 import os
@@ -26,6 +26,7 @@ PAD = 10
 GAP_RATIO = 0.26       # gap between mark and wordmark, in mark widths
 WORD_RATIO = 0.60      # the wordmark's cap height as a share of the mark box
 TRACKING_EM = -0.025
+PART_GAP_EM = 0.10     # gap between "Maor" and "TV", in em
 
 DARK_OWN = '#FFF6EE'   # "Maor" on a dark page
 LIGHT_OWN = '#16181D'  # "Maor" on a light page
@@ -56,18 +57,25 @@ def wordmark(font_path, cap_px, own, tv):
     fpx = round(cap_px / 0.72)          # Plus Jakarta Sans' cap height is ~0.72 em
     f = ImageFont.truetype(font_path, fpx)
     try:
-        f.set_variation_by_axes([800, 100])
+        f.set_variation_by_name('Bold')          # SF Rounded variable: pick the Bold named axis
     except Exception:
-        pass
+        try:
+            f.set_variation_by_axes([800, 100])
+        except Exception:
+            pass
     tr = TRACKING_EM * fpx
+    gap = PART_GAP_EM * fpx
     parts = (('Maor', own), ('TV', tv))
-    width = sum(f.getlength(t) for t, _ in parts) + tr * (sum(len(t) for t, _ in parts) - 1)
+    width = (sum(f.getlength(t) for t, _ in parts)
+             + tr * (sum(len(t) for t, _ in parts) - 1) + gap)
     asc, desc = f.getmetrics()
     img = Image.new('RGBA', (int(width) + 8, asc + desc + 8), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     x = 4.0
     baseline = 4 + asc
-    for text, colour in parts:
+    for i, (text, colour) in enumerate(parts):
+        if i:
+            x += gap
         for ch in text:
             d.text((x, baseline), ch, font=f, fill=rgb(colour), anchor='ls')
             x += f.getlength(ch) + tr

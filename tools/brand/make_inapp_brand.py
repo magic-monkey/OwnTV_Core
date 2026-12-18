@@ -13,8 +13,11 @@ monochrome layer). This script owns what the app draws *inside* the UI:
 The owntv_ file names stay: core's AppIcon enum and the adaptive-icon XMLs reference the marks by
 name, so only the artwork inside changes.
 
+The MaorTV wordmark uses SF Rounded Bold (the v12 brand lettering: Maor + TV, aligned baselines,
+with a small gap between the two words).
+
     python tools/brand/make_inapp_brand.py --out core/src/main/res \
-        --font <app>/app/src/main/res/font/plus_jakarta_sans_variable.ttf
+        --font /System/Library/Fonts/SFNSRounded.ttf
 """
 import argparse
 import math
@@ -55,6 +58,8 @@ HEADER = ('<?xml version="1.0" encoding="utf-8"?>\n'
 # 182-unit viewport; matching that keeps the lockup the size it was.
 CAP = 178.0
 TRACKING_EM = -0.025
+WEIGHT = 700
+PART_GAP_EM = 0.10
 PARTS = (('owntv_wordmark_my', 'Maor'), ('owntv_wordmark_tv', 'TV'))
 
 
@@ -185,16 +190,19 @@ def wordmark(font_path):
 
     font = TTFont(font_path)
     if 'fvar' in font:
-        font = instantiateVariableFont(font, {'wght': 800}, inplace=False)
+        font = instantiateVariableFont(font, {'wght': WEIGHT}, inplace=False)
     upm = font['head'].unitsPerEm
     cmap = font.getBestCmap()
     glyphs = font.getGlyphSet()
     track = TRACKING_EM * upm
+    gap = PART_GAP_EM * upm
 
     # ink bounds of the whole lockup, and the cap height that sets the scale
     bp = ControlBoundsPen(glyphs)
     x = 0.0
-    for _, text in PARTS:
+    for i, (_, text) in enumerate(PARTS):
+        if i:
+            x += gap
         for ch in text:
             g = glyphs[cmap[ord(ch)]]
             g.draw(TransformPen(bp, (1, 0, 0, 1, x, 0)))
@@ -210,7 +218,9 @@ def wordmark(font_path):
 
     out = []
     x = 0.0
-    for name, text in PARTS:
+    for i, (name, text) in enumerate(PARTS):
+        if i:
+            x += gap
         body = ''
         for ch in text:
             g = glyphs[cmap[ord(ch)]]
