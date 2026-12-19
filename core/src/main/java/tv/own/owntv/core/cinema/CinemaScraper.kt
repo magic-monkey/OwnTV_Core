@@ -237,6 +237,12 @@ class CinemaScraper(
         val id = art.tmdbId ?: resolveId(card, art) ?: return null
         val details = (if (card.kind == CinemaKind.SERIES) metadata.tvDetails(id) else metadata.movieDetails(id))
             ?: return null
+        // A card whose w500 poster never made it to disk — the download failed when it was matched,
+        // or a manifest picked by hand came without one — gets it here, from the same record the
+        // details belong to, so a title page always has a poster to fall back on.
+        val poster = art.posterPath ?: details.posterPath
+            ?.let { MetadataImages.poster(it, "w500") }
+            ?.let { save(it) }
         val backdrop = details.backdropPath
             ?.let { MetadataImages.backdrop(it, BACKDROP_SIZE) }
             ?.let { save(it) }
@@ -278,6 +284,7 @@ class CinemaScraper(
             year = details.year ?: art.year,
             overview = details.overview?.takeIf { it.isNotBlank() } ?: art.overview,
             rating = details.rating?.let { formatRating(it) } ?: art.rating,
+            posterPath = poster ?: art.posterPath,
             backdropPath = backdrop ?: art.backdropPath,
             posterLargePath = posterLarge ?: art.posterLargePath,
             genres = details.genres,

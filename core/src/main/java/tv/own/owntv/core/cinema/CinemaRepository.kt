@@ -16,7 +16,9 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.Semaphore
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.sync.withPermit
 import tv.own.owntv.core.download.DownloadServer
 import tv.own.owntv.core.download.DownloadServerProfile
@@ -58,6 +60,16 @@ class CinemaRepository(
     private val detailsInFlight = ConcurrentHashMap.newKeySet<String>()
     /** Detail fetches requested while one for the same card is running: id → whether a full ask was pending. */
     private val detailsPending = ConcurrentHashMap<String, Boolean>()
+    /**
+     * Serialises every change to a card's artwork.
+     *
+     * Each writer (a rename, a pick, a scrape answer, a details fetch, a poster download) describes
+     * its change as a function of the LATEST record rather than of the copy it read before its
+     * network call. Without that, a slow scrape that started before the user renamed or re-matched
+     * a card published its stale copy last and silently undid the edit — the exact way a hand-fixed
+     * card used to fall back to the wrongly scraped one.
+     */
+    private val artLock = Mutex()
 
     /** One background metadata job: [full] re-scrapes from the search first, [urgent] bypasses the retry window. */
     private data class MetadataTask(val full: Boolean, val urgent: Boolean)
@@ -137,14 +149,22 @@ class CinemaRepository(
      * Throws away what is known about [id] and asks the sources again.
      *
      * What the user typed as a name is not part of the answer, so it is carried across: a refresh is
-     * meant to fix a wrong match, not to undo the rename that fixed it once already.
+     * meant to fix a wrong match, not to undo the rename that fixed it once already. A record the
+     * user picked by hand is never searched over at all: the pick is the answer, so a refresh only
+     * re-fetches its details (and artwork) from TMDB.
      */
     fun rescrape(id: String) {
         scope.launch {
             val card = _state.value.cards.firstOrNull { it.id == id } ?: return@launch
             val before = knownArt()[id]
-            store.forget(id)
-            _state.update { it.copy(art = it.art - id, pending = it.pending + 1, matches = it.matches - id) }
+            if (before?.manualMatch == true) {
+                fetchDetails(id, force = true, urgent = true)
+                return@launch
+            }
+            artLock.withLock {
+                store.forget(id)
+                _state.update { it.copy(art = it.art - id, pending = it.pending + 1, matches = it.matches - id) }
+            }
             scrapeOne(card, before)
             _state.update { it.copy(pending = (it.pending - 1).coerceAtLeast(0)) }
             // The detail page the refresh came from should show the refreshed facts, not wait for
@@ -174,25 +194,29 @@ class CinemaRepository(
         }
     }
 
-    /** Applies the TMDB record the user picked in the match list: title now, poster and details right after. */
+    /**
+     * Applies the TMDB record the user picked in the match list: title now, poster and details right
+     * after. The pick is flagged [CinemaArt.manualMatch] and saved, so later scans, the background
+     * queue, a refresh and the next launch keep this record instead of re-scraping the card by its
+     * file names into the wrong title again.
+     */
     fun pickMatch(id: String, hit: MetadataSearchResult) {
         scope.launch {
-            val before = knownArt()[id]
             val now = System.currentTimeMillis()
-            val art = scraper.fromMatch(hit).copy(
-                attemptedAt = now,
-                customTitle = before?.customTitle,
-            )
-            publish(id, art)
+            val picked = scraper.fromMatch(hit).copy(attemptedAt = now, manualMatch = true)
+            mutate(id) { current -> picked.copy(customTitle = current?.customTitle) }
             _state.update { it.copy(matches = it.matches - id) }
             loadDetails(id)
             val poster = scraper.posterFor(hit)
             if (poster != null) {
-                val current = knownArt()[id]
-                // Only attach the poster to the record that was picked: a later pick or refresh
-                // owns the card by now and must not be painted with this title's poster.
-                if (current != null && current.tmdbId == hit.tmdbId && current.attemptedAt == now) {
-                    publish(id, current.copy(posterPath = poster))
+                mutate(id) { current ->
+                    // Only attach the poster to the record that was picked: a later pick or refresh
+                    // owns the card by now and must not be painted with this title's poster.
+                    if (current != null && current.tmdbId == hit.tmdbId && current.attemptedAt == now) {
+                        current.copy(posterPath = poster)
+                    } else {
+                        current
+                    }
                 }
             }
         }
@@ -213,8 +237,9 @@ class CinemaRepository(
     fun rename(id: String, title: String?) {
         val typed = title?.trim()?.takeIf { it.isNotEmpty() }
         scope.launch {
-            val before = knownArt()[id] ?: CinemaArt()
-            publish(id, before.copy(customTitle = typed))
+            mutate(id) { current ->
+                if (current == null && typed == null) null else (current ?: CinemaArt()).copy(customTitle = typed)
+            }
         }
     }
 
@@ -245,10 +270,7 @@ class CinemaRepository(
         _state.update { it.copy(scanning = false, cards = shown, failure = failure) }
         if (cards.isNotEmpty() || cached.isEmpty()) store.putCards(cards)
         val now = System.currentTimeMillis()
-        val todo = shown.filter { card ->
-            val art = known[card.id]
-            art == null || (!art.hasPoster && (force || now - art.attemptedAt > RETRY_AFTER_MS))
-        }
+        val todo = shown.filter { card -> shouldScrape(known[card.id], force, now) }
         if (todo.isEmpty()) {
             _state.update { it.copy(pending = 0) }
         } else {
@@ -280,18 +302,23 @@ class CinemaRepository(
         // What is already known, so a source that has nothing to say this time cannot take a poster
         // away: the answer replaces the record, and "no answer" used to replace it with an empty one.
         val before = previous ?: knownArt()[card.id]
+        // A record the user picked by hand is never searched over again; a refresh on such a card
+        // went to [rescrape], which only re-fetches its details.
+        if (before?.manualMatch == true) return
         val sidecarPath = sidecar(card, profiles.byId(card.serverId))
         val scraped = scraper.scrape(card)
         if (scraped != null) {
-            // Same TMDB record as before: keep its backdrop and facts on screen until the details
-            // fetch replaces them, so a refresh never blanks a title page while it works.
-            val carried = before?.takeIf { it.tmdbId == scraped.tmdbId }
-            publish(
-                card.id,
+            mutate(card.id) { latest ->
+                // The user picked a title while this search was running: their pick wins.
+                if (latest?.manualMatch == true) return@mutate latest
+                val current = latest ?: before
+                // Same TMDB record as before: keep its backdrop and facts on screen until the details
+                // fetch replaces them, so a refresh never blanks a title page while it works.
+                val carried = current?.takeIf { it.tmdbId == scraped.tmdbId }
                 scraped.copy(
                     attemptedAt = now,
-                    customTitle = before?.customTitle,
-                    posterPath = sidecarPath ?: scraped.posterPath ?: before?.posterPath,
+                    customTitle = current?.customTitle,
+                    posterPath = sidecarPath ?: scraped.posterPath ?: current?.posterPath,
                     source = if (sidecarPath != null) SOURCE_SIDECAR else scraped.source,
                     rating = carried?.rating ?: scraped.rating,
                     backdropPath = carried?.backdropPath,
@@ -308,19 +335,22 @@ class CinemaRepository(
                     collectionPosterPath = carried?.collectionPosterPath,
                     collectionBackdropPath = carried?.collectionBackdropPath,
                     seasons = carried?.seasons.orEmpty(),
-                ),
-            )
+                )
+            }
             return
         }
         if (sidecarPath != null) {
-            publish(
-                card.id,
-                (before ?: CinemaArt()).copy(posterPath = sidecarPath, source = SOURCE_SIDECAR, attemptedAt = now),
-            )
+            mutate(card.id) { latest ->
+                if (latest?.manualMatch == true) return@mutate latest
+                (latest ?: before ?: CinemaArt()).copy(posterPath = sidecarPath, source = SOURCE_SIDECAR, attemptedAt = now)
+            }
             return
         }
         // A miss is recorded too, so an unmatchable file is not asked about on every single scan.
-        publish(card.id, (before ?: CinemaArt()).copy(attemptedAt = now))
+        mutate(card.id) { latest ->
+            if (latest?.manualMatch == true) return@mutate latest
+            (latest ?: before ?: CinemaArt()).copy(attemptedAt = now)
+        }
     }
 
     /**
@@ -402,7 +432,7 @@ class CinemaRepository(
             return
         }
         var art = knownArt()[id] ?: return
-        if (art.tmdbId == null) {
+        if (art.tmdbId == null && !art.manualMatch) {
             // A record from an older build (or a sidecar-only one) with no saved TMDB id: match it
             // again with the current scorer before asking for details.
             scrapeOne(card)
@@ -438,32 +468,38 @@ class CinemaRepository(
         }
         try {
             val enriched = scraper.details(card, art)
-            val current = knownArt()[id]
             val finishedAt = System.currentTimeMillis()
             if (enriched == null) {
                 // Remember the miss so it waits out the retry window instead of hammering TMDB.
-                if (current != null && current.tmdbId == art.tmdbId && current.attemptedAt == art.attemptedAt) {
-                    publish(id, current.copy(detailsAttemptedAt = finishedAt))
+                mutate(id) { current ->
+                    if (current != null && current.tmdbId == art.tmdbId && current.attemptedAt == art.attemptedAt) {
+                        current.copy(detailsAttemptedAt = finishedAt)
+                    } else {
+                        current
+                    }
                 }
                 return
             }
-            // The user matched or refreshed the card while the request ran: never write the
-            // old title's facts over the new record.
-            if (current == null || current.tmdbId != art.tmdbId || current.attemptedAt != art.attemptedAt) return
-            // The poster may have arrived, or the name been typed, while the details were on
-            // their way: carry both across instead of restoring the copy this call started from.
-            publish(
-                id,
+            mutate(id) { current ->
+                // The user matched or refreshed the card while the request ran: never write the
+                // old title's facts over the new record.
+                if (current == null || current.tmdbId != art.tmdbId || current.attemptedAt != art.attemptedAt) {
+                    return@mutate current
+                }
+                // The poster may have arrived, or the name been typed, while the details were on
+                // their way: carry both across instead of restoring the copy this call started from.
                 enriched.copy(
                     posterPath = current.posterPath ?: enriched.posterPath,
                     posterLargePath = enriched.posterLargePath ?: current.posterLargePath,
                     backdropPath = enriched.backdropPath ?: current.backdropPath,
                     rating = enriched.rating ?: current.rating,
                     customTitle = current.customTitle,
+                    manualMatch = current.manualMatch,
+                    attemptedAt = current.attemptedAt,
                     detailsAt = finishedAt,
                     detailsAttemptedAt = finishedAt,
-                ),
-            )
+                )
+            }
         } finally {
             detailsInFlight.remove(id)
             val pendingForce = detailsPending.remove(id)
@@ -480,12 +516,25 @@ class CinemaRepository(
         return scraper.saveBytes(url, name, bytes)
     }
 
-    private suspend fun publish(id: String, art: CinemaArt) {
-        store.put(id, art)
-        _state.update { it.copy(art = it.art + (id to art)) }
+    /**
+     * Applies [transform] to the latest record of [id] and saves the result.
+     *
+     * The transform sees the record as it stands NOW rather than what the caller read before its
+     * network call, and runs under [artLock], so two writers can no longer publish an old copy over
+     * each other's edit. Returning the same instance (or null) leaves the record untouched; a null
+     * current record is the card's first record.
+     */
+    private suspend fun mutate(id: String, transform: (CinemaArt?) -> CinemaArt?) {
+        artLock.withLock {
+            val current = knownArt()[id]
+            val next = transform(current) ?: return
+            if (next == current) return
+            store.put(id, next)
+            _state.update { it.copy(art = it.art + (id to next)) }
+        }
     }
 
-    private companion object {
+    internal companion object {
         /**
          * A card nothing was found for is asked again an hour later, never on every scan. An hour
          * rather than a day because "nothing" also covers a TMDB key that was not in Settings yet —
@@ -503,5 +552,18 @@ class CinemaRepository(
         const val MAX_PARALLEL_SCRAPES = 3
         const val MAX_POSTER_BYTES = 8L * 1024 * 1024
         const val SOURCE_SIDECAR = "sidecar"
+
+        /**
+         * Whether a scan should ask TMDB about a card again with its own file names.
+         *
+         * A card the user matched by hand is never scraped over, poster or not: its title came from
+         * the user, and a search by the file name is what got it wrong in the first place. Any other
+         * card is scraped until it has a poster, then only on a forced scan.
+         */
+        internal fun shouldScrape(art: CinemaArt?, force: Boolean, now: Long): Boolean {
+            if (art == null) return true
+            if (art.manualMatch) return false
+            return !art.hasPoster && (force || now - art.attemptedAt > RETRY_AFTER_MS)
+        }
     }
 }

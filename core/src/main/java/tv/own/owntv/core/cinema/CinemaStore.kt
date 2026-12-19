@@ -164,6 +164,7 @@ class CinemaStore(private val file: File) {
                         attemptedAt = entry.optLong("a"),
                         customTitle = entry.optString("n").takeIf { it.isNotBlank() },
                         tmdbId = entry.optInt("i", 0).takeIf { it > 0 },
+                        manualMatch = entry.optInt("mm", 0) != 0,
                         backdropPath = entry.optString("b").takeIf { it.isNotBlank() },
                         posterLargePath = entry.optString("lp").takeIf { it.isNotBlank() },
                         genres = entry.optJSONArray("g")?.let { arr ->
@@ -216,6 +217,7 @@ class CinemaStore(private val file: File) {
                 art.source?.let { put("s", it) }
                 art.customTitle?.let { put("n", it) }
                 art.tmdbId?.let { put("i", it) }
+                if (art.manualMatch) put("mm", 1)
                 art.backdropPath?.let { put("b", it) }
                 art.posterLargePath?.let { put("lp", it) }
                 if (art.genres.isNotEmpty()) put("g", JSONArray(art.genres))

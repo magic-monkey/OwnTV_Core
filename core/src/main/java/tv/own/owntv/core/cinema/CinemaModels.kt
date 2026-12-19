@@ -67,8 +67,17 @@ data class CinemaArt(
      * it, so a later scrape (the source correcting itself, a language change) does not eat the edit.
      */
     val customTitle: String? = null,
-    /** TMDB id the search matched, so the title page can ask for its full details later. */
+    /** TMDB id the search matched, or the user picked by hand, so the title page can ask for its full details later. */
     val tmdbId: Int? = null,
+    /**
+     * True once the user picked this TMDB record in "match another title".
+     *
+     * A manual pick is an instruction, not a guess: the automatic scraper (a scan, the periodic
+     * check, the metadata queue, a refresh) must never replace it with its own search result. Only
+     * another pick by the user changes it; a refresh merely fetches details for [tmdbId] again.
+     * Persisted in the store, or it would last only until the next launch re-scraped the card.
+     */
+    val manualMatch: Boolean = false,
     /** A backdrop already copied onto this device, like [posterPath]; the original size, for the title page. */
     val backdropPath: String? = null,
     /** The poster at its original size, for the title page when TMDB has no backdrop; wall keeps [posterPath]. */

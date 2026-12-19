@@ -388,7 +388,7 @@
 1	technical	core/src/main/java/tv/own/owntv/core/cinema/CinemaScraper.kt	poster too large
 1	technical	core/src/main/java/tv/own/owntv/core/cinema/CinemaScraper.kt	tmdb
 1	technical	core/src/main/java/tv/own/owntv/core/cinema/CinemaScraper.kt	w1280
-3	technical	core/src/main/java/tv/own/owntv/core/cinema/CinemaScraper.kt	w500
+4	technical	core/src/main/java/tv/own/owntv/core/cinema/CinemaScraper.kt	w500
 1	regex	core/src/main/java/tv/own/owntv/core/cinema/CinemaSeasons.kt	(?i)(?:^|[\\s\\-_.:：·])(?:season\\s*(\\d{1,2})|s(\\d{1,2})|第\\s*([0-9一二三四五六七八九十百零两]+)\\s*季)\\s*$
 1	regex	core/src/main/java/tv/own/owntv/core/cinema/CinemaSeasons.kt	(?i)(?:^|[^a-z0-9])s(\\d{1,2})\\s*e\\d{1,4}|(?:^|[^0-9])(\\d{1,2})x(\\d{2,3})(?![0-9])|第\\s*([0-9一二三四五六七八九十百零两]+)\\s*季
 1	technical	core/src/main/java/tv/own/owntv/core/cinema/CinemaSeasons.kt	s:$n
@@ -413,6 +413,7 @@
 4	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	i
 2	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	k
 2	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	m
+2	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	mm
 1	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	movie
 6	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	n
 2	json	core/src/main/java/tv/own/owntv/core/cinema/CinemaStore.kt	nm
