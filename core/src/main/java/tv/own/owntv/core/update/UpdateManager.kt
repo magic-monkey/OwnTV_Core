@@ -9,6 +9,7 @@ import android.content.pm.PackageInstaller
 import android.util.Log
 import androidx.core.content.ContextCompat
 import androidx.core.content.IntentCompat
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -22,6 +23,7 @@ import okhttp3.Request
 import tv.own.owntv.core.CoreBuildInfo
 import java.io.File
 import java.io.IOException
+import java.util.concurrent.TimeUnit
 
 /**
  * In-app updates straight from GitHub Releases: checks the repo's latest release, compares its tag
@@ -71,6 +73,28 @@ class UpdateManager(
 
     private val _state = MutableStateFlow<State>(State.Idle)
     val state: StateFlow<State> = _state.asStateFlow()
+
+    /**
+     * Text requests (feed and asset page) are tiny, and a dead or blocked host must fail over to
+     * the next route quickly instead of holding the "Checking…" card for the base client's full
+     * timeout. Derived from [client] so proxy, custom DNS and trust settings still apply.
+     */
+    private val probeClient: OkHttpClient = client.newBuilder()
+        .connectTimeout(6, TimeUnit.SECONDS)
+        .readTimeout(8, TimeUnit.SECONDS)
+        .callTimeout(15, TimeUnit.SECONDS)
+        .build()
+
+    /**
+     * Route that last answered: "" for github.com directly, otherwise a mirror prefix. Asked
+     * first next time, so a network where github.com is unreachable does not pay its timeout on
+     * every later request (asset page, APK download, the next check).
+     */
+    @Volatile
+    private var preferredRoute: String? = null
+
+    private fun routes(): List<String> =
+        ReleaseFeed.routeOrder(preferredRoute, CoreBuildInfo.releaseMirrors)
 
     private class CheckHttpException(val code: Int) : IOException()
     private class DownloadHttpException(val code: Int) : IOException()
@@ -122,29 +146,33 @@ class UpdateManager(
      * restarted app or a shared/proxied home IP runs into. The release Atom feed and the asset list
      * page are ordinary github.com pages with no such quota, and the APK download itself is a plain
      * release link that redirects to GitHub's CDN.
+     *
+     * Requests go to github.com directly first and fall back to the configured public mirrors
+     * ([CoreBuildInfo.releaseMirrors]) only when that route fails or answers with something that is
+     * not the expected page — a blocked home network still checks for updates, as the mirrors
+     * forward the same release pages. The asset list page is only read from github.com directly
+     * (mirrors do not proxy it reliably); via a mirror the release workflow's file naming gives the
+     * same download link.
      */
     private suspend fun latestRelease(): UpdateInfo {
         val repo = CoreBuildInfo.releaseRepo
-        val feed = getText(
-            Request.Builder()
-                .url("https://github.com/$repo/releases.atom")
-                .header("Accept", "application/atom+xml")
-                .header("User-Agent", "OwnTV")
-                .build(),
+        val (release, feedRoute) = fetchRouted(
+            url = "https://github.com/$repo/releases.atom",
+            accept = "application/atom+xml",
+            parse = ReleaseFeed::parseLatest,
         )
-        val release = ReleaseFeed.parseLatest(feed) ?: throw InvalidReleaseResponseException()
         // Releases carry one APK per ABI flavor (arm = generic, x86_64 suffixed). Never silently
         // install an APK for the wrong ABI.
         val wantX86 = android.os.Build.SUPPORTED_ABIS.firstOrNull() == "x86_64"
-        val assetsPage = runCatching {
-            getText(
-                Request.Builder()
-                    .url("https://github.com/$repo/releases/expanded_assets/${release.tag}")
-                    .header("Accept", "text/html")
-                    .header("User-Agent", "OwnTV")
-                    .build(),
-            )
-        }.getOrNull()
+        val assetsPage = if (feedRoute.isEmpty()) {
+            runCatching {
+                getTextOn(
+                    route = "",
+                    url = "https://github.com/$repo/releases/expanded_assets/${release.tag}",
+                    accept = "text/html",
+                )
+            }.getOrNull()
+        } else null
         val assets = assetsPage?.let { ReleaseFeed.parseAssets(it, release.tag) }.orEmpty()
         val apkUrl = if (assets.isNotEmpty()) {
             ReleaseFeed.pickApk(assets, wantX86)?.url ?: throw NoCompatibleApkException()
@@ -159,6 +187,49 @@ class UpdateManager(
     }
 
     /**
+     * Fetches [url] and parses it with [parse], trying the routes in order until one answers with
+     * something [parse] accepts — a mirror that returns a landing page with HTTP 200 is skipped
+     * just like a refused connection. Returns the parsed value and the route that served it.
+     */
+    private suspend fun <T : Any> fetchRouted(
+        url: String,
+        accept: String,
+        parse: (String) -> T?,
+    ): Pair<T, String> {
+        var directError: Throwable? = null
+        var lastError: Throwable? = null
+        for (route in routes()) {
+            try {
+                val parsed = parse(getTextOn(route, url, accept))
+                if (parsed != null) {
+                    preferredRoute = route
+                    return parsed to route
+                }
+                lastError = InvalidReleaseResponseException()
+            } catch (e: IOException) {
+                lastError = e
+            }
+            if (route.isEmpty()) directError = lastError
+            val error = lastError
+            Log.i(
+                TAG,
+                "update fetch via ${if (route.isEmpty()) "github.com" else route} failed: " +
+                    "${error.javaClass.simpleName} ${error.message}",
+            )
+        }
+        throw (directError ?: lastError ?: IOException())
+    }
+
+    private suspend fun getTextOn(route: String, url: String, accept: String): String {
+        val request = Request.Builder()
+            .url(ReleaseFeed.routeUrl(route, url))
+            .header("Accept", accept)
+            .header("User-Agent", "OwnTV")
+            .build()
+        return getText(request)
+    }
+
+    /**
      * Fetches [request] as text. A 5xx is GitHub itself briefly failing — it happens for a few
      * seconds at a time — so it is asked again before the user is shown the code; anything else
      * (a 404, a 403) would answer the same again and fails at once.
@@ -166,7 +237,7 @@ class UpdateManager(
     private suspend fun getText(request: Request): String {
         var attempt = 0
         while (true) {
-            val (code, retryAfter, body) = client.newCall(request).execute().use { resp ->
+            val (code, retryAfter, body) = probeClient.newCall(request).execute().use { resp ->
                 Triple(resp.code, resp.header("Retry-After"), if (resp.isSuccessful) resp.body.string() else null)
             }
             if (body != null) return body
@@ -186,35 +257,8 @@ class UpdateManager(
                 val dir = File(context.filesDir, "updates").apply { mkdirs() }
                 val out = File(dir, "owntv-update.apk")
                 out.delete() // never build on top of a previous half-download
-                val request = Request.Builder().url(info.apkUrl).header("User-Agent", "OwnTV").build()
                 try {
-                    client.newCall(request).execute().use { resp ->
-                        if (!resp.isSuccessful) throw DownloadHttpException(resp.code)
-                        val body = resp.body
-                        val total = body.contentLength()
-                        // The APK is written once here and copied again into the install session, so
-                        // the download needs room for two of it. Checking up front turns a silent short
-                        // write — which reaches the installer as "App not installed" — into a real message.
-                        if (total > 0 && dir.usableSpace < total * 2) throw NotEnoughSpaceException(total * 2)
-                        var copied = 0L
-                        body.byteStream().use { input ->
-                            out.outputStream().use { output ->
-                                val buf = ByteArray(64 * 1024)
-                                while (true) {
-                                    val n = input.read(buf)
-                                    if (n < 0) break
-                                    output.write(buf, 0, n)
-                                    copied += n
-                                    if (total > 0) _state.value = State.Downloading((copied * 100 / total).toInt())
-                                }
-                            }
-                        }
-                        if (copied == 0L) throw EmptyDownloadException()
-                        if (total > 0 && copied != total) {
-                            throw DamagedDownloadException("truncated: got $copied of $total bytes")
-                        }
-                    }
-                    verifyApk(out)
+                    downloadWithFallback(info.apkUrl, dir, out)
                     install(out)
                 } catch (e: Throwable) {
                     out.delete() // a bad file must not linger and be retried as-is
@@ -225,6 +269,71 @@ class UpdateManager(
                 Log.w(TAG, "update download failed: ${error.message}", error)
                 val failure = if (error is InstallException) Failure.Install else failureFor(error, checking = false)
                 _state.value = State.Failed(failure, retryInfo = info)
+            }
+        }
+    }
+
+    /**
+     * Downloads the APK through the first route that delivers a readable update package: the route
+     * that answered the check, github.com directly, then the configured mirrors. A mirror that
+     * answers with an error page, truncates the file or hands over something that is not this
+     * app's APK is skipped and the next route is asked — only a verified file reaches the installer.
+     */
+    private suspend fun downloadWithFallback(apkUrl: String, dir: File, out: File) {
+        var directError: Throwable? = null
+        var lastError: Throwable? = null
+        for (route in routes()) {
+            _state.value = State.Downloading(0)
+            try {
+                downloadFrom(ReleaseFeed.routeUrl(route, apkUrl), dir, out)
+                verifyApk(out)
+                preferredRoute = route
+                return
+            } catch (e: Throwable) {
+                out.delete()
+                if (e is CancellationException) throw e
+                // Disk space does not change between mirrors; asking again would download the whole
+                // file only to fail at the same byte count.
+                if (e is NotEnoughSpaceException) throw e
+                lastError = e
+                if (route.isEmpty()) directError = e
+                Log.i(
+                    TAG,
+                    "update download via ${if (route.isEmpty()) "github.com" else route} failed: " +
+                        "${e.javaClass.simpleName} ${e.message}",
+                )
+            }
+        }
+        throw (directError ?: lastError ?: IOException())
+    }
+
+    /** One route's download attempt: writes [out] completely or throws and leaves the cleanup to the caller. */
+    private fun downloadFrom(url: String, dir: File, out: File) {
+        val request = Request.Builder().url(url).header("User-Agent", "OwnTV").build()
+        client.newCall(request).execute().use { resp ->
+            if (!resp.isSuccessful) throw DownloadHttpException(resp.code)
+            val body = resp.body
+            val total = body.contentLength()
+            // The APK is written once here and copied again into the install session, so
+            // the download needs room for two of it. Checking up front turns a silent short
+            // write — which reaches the installer as "App not installed" — into a real message.
+            if (total > 0 && dir.usableSpace < total * 2) throw NotEnoughSpaceException(total * 2)
+            var copied = 0L
+            body.byteStream().use { input ->
+                out.outputStream().use { output ->
+                    val buf = ByteArray(64 * 1024)
+                    while (true) {
+                        val n = input.read(buf)
+                        if (n < 0) break
+                        output.write(buf, 0, n)
+                        copied += n
+                        if (total > 0) _state.value = State.Downloading((copied * 100 / total).toInt())
+                    }
+                }
+            }
+            if (copied == 0L) throw EmptyDownloadException()
+            if (total > 0 && copied != total) {
+                throw DamagedDownloadException("truncated: got $copied of $total bytes")
             }
         }
     }

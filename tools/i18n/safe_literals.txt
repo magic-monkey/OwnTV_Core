@@ -6682,9 +6682,10 @@
 1	technical	core/src/main/java/tv/own/owntv/core/ui/stage/StageGlyph.kt	M8 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0zM4 21a8 8 0 0 1 16 0
 1	technical	core/src/main/java/tv/own/owntv/core/ui/stage/StageGlyph.kt	M9 18l6-6-6-6
 1	technical	core/src/main/java/tv/own/owntv/core/ui/stage/StageGlyph.kt	M9.5 2.5H14.5A2.5 2.5 0 0 1 17 5V19A2.5 2.5 0 0 1 14.5 21.5H9.5A2.5 2.5 0 0 1 7 19V5A2.5 2.5 0 0 1 9.5 2.5zM11 18.5h2
-8	empty	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	\0
+9	empty	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	\0
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	"
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	###
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	$base/$url
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&
 1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&#(?:x([0-9a-fA-F]+)|(\\d+));
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&amp;
@@ -6722,8 +6723,8 @@
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	h4
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	h5
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	h6
-1	uri	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	http://
-1	uri	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	https://
+2	uri	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	http://
+2	uri	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	https://
 1	uri	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	https://github.com$raw
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	li
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	ol
@@ -6734,14 +6735,18 @@
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	v
 1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	x86_64
 1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	{3,}
+1	empty	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	\0
 1	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	$prefix-${release.version}.apk
 1	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	$prefix-x86_64-${release.version}.apk
-2	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	Accept
-3	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	OwnTV
+1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	${e.javaClass.simpleName} ${e.message}
+1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	${error.javaClass.simpleName} ${error.message}
+1	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	Accept
+2	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	OwnTV
 1	protocol	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	Retry-After
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	UpdateManager
-3	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	User-Agent
+2	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	User-Agent
 1	mime	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	application/atom+xml
+2	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	github.com
 1	uri	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	https://github.com/$repo/releases.atom
 1	uri	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	https://github.com/$repo/releases/download/${release.tag}/$asset
 1	uri	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	https://github.com/$repo/releases/expanded_assets/${release.tag}
@@ -6756,6 +6761,8 @@
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update check failed: ${error.javaClass.simpleName} status=$code: ${error.message}
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update check got HTTP $code — asking again in $wait ms
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update download failed: ${error.message}
+1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update download via ${if (route.isEmpty()) "github.com" else route} failed:
+1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update fetch via ${if (route.isEmpty()) "github.com" else route} failed:
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update installed
 1	file-path	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	updates
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	wrong package ${info.packageName}

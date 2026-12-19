@@ -68,6 +68,26 @@ internal object ReleaseFeed {
     }
 
     /**
+     * The URL to request on a route: `github.com` itself for an empty route, or a mirror that takes
+     * the original URL appended to its prefix (`https://gh-proxy.com/https://github.com/...`).
+     */
+    fun routeUrl(route: String, url: String): String {
+        val base = route.trim().trimEnd('/')
+        return if (base.isEmpty()) url else "$base/$url"
+    }
+
+    /**
+     * The route order the updater asks: the one that answered last (if any), then direct
+     * `github.com`, then the configured mirrors — trimmed, without duplicates.
+     */
+    fun routeOrder(preferred: String?, configuredMirrors: List<String>): List<String> {
+        val mirrors = configuredMirrors.map { it.trim().trimEnd('/') }
+            .filter { it.startsWith("https://") || it.startsWith("http://") }
+        val first = preferred?.trim()?.trimEnd('/')
+        return (listOfNotNull(first) + "" + mirrors).distinct()
+    }
+
+    /**
      * The `.apk` built for this device: the x86_64 one on an x86_64 device, the generic one
      * everywhere else (the same rule the REST API response used).
      */

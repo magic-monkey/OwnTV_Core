@@ -1,5 +1,6 @@
 package tv.own.owntv.core.update
 
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
@@ -106,5 +107,31 @@ class ReleaseFeedTest {
         val armOnly = ReleaseFeed.parseAssets(assetsPage, "v1.5.2").filterNot { it.name.contains("x86_64") }
         assertNull(ReleaseFeed.pickApk(armOnly, wantX86 = true))
         assertTrue(ReleaseFeed.parseAssets("nothing here", "v1.5.2").isEmpty())
+    }
+
+    @Test
+    fun `a mirror route prefixes the original url and direct stays untouched`() {
+        val url = "https://github.com/magic-monkey/MaorTV/releases.atom"
+        assertEquals(url, ReleaseFeed.routeUrl("", url))
+        val routed = ReleaseFeed.routeUrl("https://gh-proxy.com/", url)
+        assertEquals("https://gh-proxy.com/$url", routed)
+        val parsed = routed.toHttpUrlOrNull()
+        assertNotNull(parsed)
+        assertEquals("gh-proxy.com", parsed!!.host)
+        assertEquals("/https://github.com/magic-monkey/MaorTV/releases.atom", parsed.encodedPath)
+    }
+
+    @Test
+    fun `routes prefer the last working route then direct then configured mirrors`() {
+        val mirrors = listOf("https://gh-proxy.com/", " https://gh-proxy.org ", "not-a-url", "https://gh-proxy.com")
+        assertEquals(
+            listOf("https://gh-proxy.org", "", "https://gh-proxy.com"),
+            ReleaseFeed.routeOrder("https://gh-proxy.org/", mirrors),
+        )
+        assertEquals(
+            listOf("", "https://gh-proxy.com", "https://gh-proxy.org"),
+            ReleaseFeed.routeOrder(null, mirrors),
+        )
+        assertEquals(listOf(""), ReleaseFeed.routeOrder(null, emptyList()))
     }
 }

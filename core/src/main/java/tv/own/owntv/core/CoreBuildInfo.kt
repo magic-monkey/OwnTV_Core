@@ -93,4 +93,14 @@ object CoreBuildInfo {
      * list page cannot be read; the updater normally reads the real asset links from GitHub.
      */
     var releaseAssetPrefix: String = "OwnTV"
+
+    /**
+     * Public GitHub mirrors the updater falls back to when `github.com` itself cannot be reached
+     * (blocked, reset, or timing out). Each is a prefix such as `https://gh-proxy.com`; a request
+     * URL is appended to it (`https://gh-proxy.com/https://github.com/...`), the same shape the
+     * mirror services document. Direct `github.com` is always asked first; a mirror answers only
+     * after it failed, and the feed text and APK download are both checked for real content before
+     * being trusted. Empty means direct only.
+     */
+    var releaseMirrors: List<String> = emptyList()
 }
