@@ -86,4 +86,11 @@ object CoreBuildInfo {
      * marker, which both repositories' release names carry.
      */
     var releaseRepo: String = "ahXN00/OwnTV"
+
+    /**
+     * File name prefix of the release APKs in [releaseRepo], e.g. `MaorTV` for `MaorTV-1.5.2.apk`
+     * and `MaorTV-x86_64-1.5.2.apk`. Only used as the direct-link fallback when the release's asset
+     * list page cannot be read; the updater normally reads the real asset links from GitHub.
+     */
+    var releaseAssetPrefix: String = "OwnTV"
 }

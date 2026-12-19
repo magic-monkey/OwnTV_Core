@@ -20,6 +20,7 @@
 # category technical: Reviewed non-user-facing technical literal.
 
 3	empty	core/src/main/java/tv/own/owntv/core/CoreBuildInfo.kt	\0
+1	technical	core/src/main/java/tv/own/owntv/core/CoreBuildInfo.kt	OwnTV
 1	technical	core/src/main/java/tv/own/owntv/core/CoreBuildInfo.kt	ahXN00/OwnTV
 1	log	core/src/main/java/tv/own/owntv/core/CorePerf.kt	OwnTVPerf
 3	technical	core/src/main/java/tv/own/owntv/core/backup/BackupContainer.kt	..
@@ -6681,33 +6682,84 @@
 1	technical	core/src/main/java/tv/own/owntv/core/ui/stage/StageGlyph.kt	M8 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0zM4 21a8 8 0 0 1 16 0
 1	technical	core/src/main/java/tv/own/owntv/core/ui/stage/StageGlyph.kt	M9 18l6-6-6-6
 1	technical	core/src/main/java/tv/own/owntv/core/ui/stage/StageGlyph.kt	M9.5 2.5H14.5A2.5 2.5 0 0 1 17 5V19A2.5 2.5 0 0 1 14.5 21.5H9.5A2.5 2.5 0 0 1 7 19V5A2.5 2.5 0 0 1 9.5 2.5zM11 18.5h2
-1	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	.apk
-1	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	Accept
-2	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	OwnTV
+8	empty	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	\0
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	"
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	###
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&
+1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&#(?:x([0-9a-fA-F]+)|(\\d+));
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&amp;
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&apos;
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&gt;
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&lt;
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&nbsp;
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	&quot;
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	'
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	**
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	-
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	.apk
+2	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	/
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	/releases/download/$tag/
+1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	/releases/tag/([^/?#"<\\s]+)
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	<
+2	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	<![CDATA[
+1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	<a\\b[^>]*\\bhref="([^"]*/releases/download/[^"]+)"
+1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	<content\\b[^>]*>(.*?)</content>
+1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	<entry\\b[^>]*>(.*?)</entry>
+1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	<link\\b[^>]*\\bhref="([^"]+)"
+1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	<title\\b[^>]*>(.*?)</title>
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	>
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	UTF-8
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	V
+1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	\\s+
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	]]>
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	b
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	blockquote
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	br
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	div
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	h1
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	h2
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	h3
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	h4
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	h5
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	h6
+1	uri	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	http://
+1	uri	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	https://
+1	uri	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	https://github.com$raw
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	li
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	ol
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	p
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	pre
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	strong
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	ul
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	v
+1	technical	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	x86_64
+1	regex	core/src/main/java/tv/own/owntv/core/update/ReleaseFeed.kt	{3,}
+1	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	$prefix-${release.version}.apk
+1	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	$prefix-x86_64-${release.version}.apk
+2	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	Accept
+3	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	OwnTV
 1	protocol	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	Retry-After
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	UpdateManager
-2	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	User-Agent
-1	mime	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	application/vnd.github+json
-1	json	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	assets
-1	json	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	body
-1	json	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	browser_download_url
-1	url	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	https://api.github.com/repos/${CoreBuildInfo.releaseRepo}/releases/latest
+3	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	User-Agent
+1	mime	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	application/atom+xml
+1	uri	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	https://github.com/$repo/releases.atom
+1	uri	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	https://github.com/$repo/releases/download/${release.tag}/$asset
+1	uri	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	https://github.com/$repo/releases/expanded_assets/${release.tag}
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	install cancelled by user
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	install refused status=$status message=$message
-1	json	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	name
 1	file-path	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	owntv-update
 1	file-path	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	owntv-update.apk
-1	json	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	tag_name
+1	mime	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	text/html
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	truncated: got $copied of $total bytes
 1	uri	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	tv.own.owntv.UPDATE_INSTALL_STATUS
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	unparseable APK (${apk.length()} bytes)
+1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update check failed: ${error.javaClass.simpleName} status=$code: ${error.message}
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update check got HTTP $code — asking again in $wait ms
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update download failed: ${error.message}
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	update installed
 1	file-path	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	updates
-1	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	v
 1	log	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	wrong package ${info.packageName}
-2	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	x86_64
+1	technical	core/src/main/java/tv/own/owntv/core/update/UpdateManager.kt	x86_64
 1	technical	core/src/main/java/tv/own/owntv/core/util/CrashRecorder.kt	Crashed $stamp on thread "${thread.name}"
 1	technical	core/src/main/java/tv/own/owntv/core/util/CrashRecorder.kt	OwnTV ${CoreBuildInfo.versionName} (${CoreBuildInfo.versionCode})
 1	file-path	core/src/main/java/tv/own/owntv/core/util/CrashRecorder.kt	diagnostics

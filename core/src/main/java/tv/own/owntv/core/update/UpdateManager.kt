@@ -19,7 +19,6 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import okhttp3.OkHttpClient
 import okhttp3.Request
-import org.json.JSONObject
 import tv.own.owntv.core.CoreBuildInfo
 import java.io.File
 import java.io.IOException
@@ -100,39 +99,10 @@ class UpdateManager(
         _state.value = State.Checking
         scope.launch {
             runCatching {
-                val request = Request.Builder()
-                    .url("https://api.github.com/repos/${CoreBuildInfo.releaseRepo}/releases/latest")
-                    .header("Accept", "application/vnd.github+json")
-                    .header("User-Agent", "OwnTV")
-                    .build()
-                run {
-                    val body = latestReleaseBody(request)
-                    if (body.isBlank()) throw InvalidReleaseResponseException()
-                    val o = runCatching { JSONObject(body) }.getOrElse { throw InvalidReleaseResponseException() }
-                    val version = o.optString("tag_name").removePrefix("v").takeIf { it.isNotBlank() }
-                        ?: throw InvalidReleaseResponseException()
-                    val notes = o.optString("body").take(16_000)
-                    val assets = o.optJSONArray("assets") ?: throw InvalidReleaseResponseException()
-                    // Releases carry one APK per ABI flavor (arm = generic, x86_64 suffixed). Never
-                    // silently install an APK for the wrong ABI.
-                    val wantX86 = android.os.Build.SUPPORTED_ABIS.firstOrNull() == "x86_64"
-                    val apkUrl = (0 until assets.length())
-                        .asSequence()
-                        .mapNotNull { assets.optJSONObject(it) }
-                        .mapNotNull { asset ->
-                            val name = asset.optString("name")
-                            val url = asset.optString("browser_download_url")
-                            if (!name.endsWith(".apk") || url.isBlank()) return@mapNotNull null
-                            val isX86 = name.contains("x86_64", ignoreCase = true)
-                            if (isX86 == wantX86) url else null
-                        }
-                        .firstOrNull()
-                        ?: throw NoCompatibleApkException()
-                    val info = UpdateInfo(version, notes, apkUrl)
-                    settings.recordUpdateCheck(System.currentTimeMillis())
-                    if (isNewer(version, currentVersion)) _state.value = State.Available(info)
-                    else _state.value = State.UpToDate
-                }
+                val info = latestRelease()
+                settings.recordUpdateCheck(System.currentTimeMillis())
+                if (isNewer(info.version, currentVersion)) _state.value = State.Available(info)
+                else _state.value = State.UpToDate
             }.onFailure { error ->
                 // The class name and the status are worth carrying: a refused connection, a TLS refusal
                 // and a rate-limited API all report a null message from OkHttp, and those two values
@@ -145,11 +115,55 @@ class UpdateManager(
     }
 
     /**
-     * The latest-release answer. A 5xx is GitHub itself briefly failing — it happens for a few
-     * seconds at a time — so it is asked again before the user is shown the code; anything else
-     * (a 403 rate limit, a 404) would answer the same again and fails at once.
+     * Resolves the newest release without touching `api.github.com`.
+     *
+     * That API grants an unauthenticated client only 60 requests per hour per public IP, and answers
+     * `403 rate limit exceeded` once they are used up — which is what an hourly television, a
+     * restarted app or a shared/proxied home IP runs into. The release Atom feed and the asset list
+     * page are ordinary github.com pages with no such quota, and the APK download itself is a plain
+     * release link that redirects to GitHub's CDN.
      */
-    private suspend fun latestReleaseBody(request: Request): String {
+    private suspend fun latestRelease(): UpdateInfo {
+        val repo = CoreBuildInfo.releaseRepo
+        val feed = getText(
+            Request.Builder()
+                .url("https://github.com/$repo/releases.atom")
+                .header("Accept", "application/atom+xml")
+                .header("User-Agent", "OwnTV")
+                .build(),
+        )
+        val release = ReleaseFeed.parseLatest(feed) ?: throw InvalidReleaseResponseException()
+        // Releases carry one APK per ABI flavor (arm = generic, x86_64 suffixed). Never silently
+        // install an APK for the wrong ABI.
+        val wantX86 = android.os.Build.SUPPORTED_ABIS.firstOrNull() == "x86_64"
+        val assetsPage = runCatching {
+            getText(
+                Request.Builder()
+                    .url("https://github.com/$repo/releases/expanded_assets/${release.tag}")
+                    .header("Accept", "text/html")
+                    .header("User-Agent", "OwnTV")
+                    .build(),
+            )
+        }.getOrNull()
+        val assets = assetsPage?.let { ReleaseFeed.parseAssets(it, release.tag) }.orEmpty()
+        val apkUrl = if (assets.isNotEmpty()) {
+            ReleaseFeed.pickApk(assets, wantX86)?.url ?: throw NoCompatibleApkException()
+        } else {
+            // The asset list is one extra page; if it could not be read, the names the release
+            // workflow publishes still give the same download link.
+            val prefix = CoreBuildInfo.releaseAssetPrefix
+            val asset = if (wantX86) "$prefix-x86_64-${release.version}.apk" else "$prefix-${release.version}.apk"
+            "https://github.com/$repo/releases/download/${release.tag}/$asset"
+        }
+        return UpdateInfo(release.version, release.notes.take(16_000), apkUrl)
+    }
+
+    /**
+     * Fetches [request] as text. A 5xx is GitHub itself briefly failing — it happens for a few
+     * seconds at a time — so it is asked again before the user is shown the code; anything else
+     * (a 404, a 403) would answer the same again and fails at once.
+     */
+    private suspend fun getText(request: Request): String {
         var attempt = 0
         while (true) {
             val (code, retryAfter, body) = client.newCall(request).execute().use { resp ->
