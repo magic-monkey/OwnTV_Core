@@ -158,9 +158,9 @@
     <!-- Translators: Setting label: a switch that swaps which way the channel up/down buttons change channel. -->
     <string name="settings_player_swap_channel_keys">Swap channel up/down</string>
     <!-- Translators: One-line description under the "Swap channel up/down" setting. -->
-    <string name="settings_player_swap_channel_keys_description">CH+ and Up go to the previous channel</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ and Down go to the previous channel</string>
     <!-- Translators: Explanation shown in the panel beside the Settings rows while "Swap channel up/down" has focus. -->
-    <string name="settings_help_player_swap_channel_keys">Normally CH+ and D-pad Up go to the next channel and CH− and Down to the previous one. Turn this on to swap them while you watch, in full screen and in the mini player. Browsing lists are not affected.</string>
+    <string name="settings_help_player_swap_channel_keys">Normally CH+ and Down go to the next channel and CH− and Up to the previous one. Turn this on to swap them while you watch, in full screen and in the mini player. Browsing lists are not affected.</string>
     <!-- Translators: Setting label: a switch that lets the remote's number buttons type a channel number in the player. -->
     <string name="settings_player_number_keys_tune">Number keys tune channels</string>
     <!-- Translators: One-line description under the "Number keys tune channels" setting. -->

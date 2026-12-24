@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Co robi krótkie naciśnięcie OK w odtwarzaczu na pełnym ekranie</string>
     <string name="settings_help_player_short_ok">Krótkie naciśnięcie OK w odtwarzaczu na pełnym ekranie pokazuje elementy sterujące. Wybierz Lista kanałów lub Przewodnik, aby na kanałach na żywo otwierać zamiast tego tę opcję; każdy inny przycisk, którego odtwarzacz nie używa, nadal pokazuje elementy sterujące. Filmy i odcinki zawsze pokazują elementy sterujące.</string>
     <string name="settings_player_swap_channel_keys">Zamień kanał w górę/w dół</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ i W górę przechodzą do poprzedniego kanału</string>
-    <string name="settings_help_player_swap_channel_keys">Zwykle CH+ i W górę przechodzą do następnego kanału, a CH− i W dół do poprzedniego. Włącz, aby zamienić je podczas oglądania, na pełnym ekranie i w miniodtwarzaczu. Listy przeglądania się nie zmieniają.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ i W dół przechodzą do poprzedniego kanału</string>
+    <string name="settings_help_player_swap_channel_keys">Zwykle CH+ i W dół przechodzą do następnego kanału, a CH− i W górę do poprzedniego. Włącz, aby zamienić je podczas oglądania, na pełnym ekranie i w miniodtwarzaczu. Listy przeglądania się nie zmieniają.</string>
     <string name="settings_player_number_keys_tune">Cyfry przełączają kanały</string>
     <string name="settings_player_number_keys_tune_description">Wpisz numer kanału w odtwarzaczu na żywo</string>
     <string name="settings_help_player_number_keys_tune">Wpisz numer kanału na pilocie w odtwarzaczu na żywo na pełnym ekranie, aby przejść do tego kanału. Wyłącz, aby zostawić przyciski cyfr dla skrótów pilota. Wpisywanie numeru wymaga też włączenia opcji Numery kanałów w ustawieniach Telewizji na żywo.</string>

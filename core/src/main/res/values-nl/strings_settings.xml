@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Wat een korte druk op OK doet in de speler op volledig scherm</string>
     <string name="settings_help_player_short_ok">Een korte druk op OK in de speler op volledig scherm toont de bediening. Kies Zenderlijst of Gids om dat bij livezenders te openen; elke andere knop die de speler niet gebruikt, toont nog steeds de bediening. Films en afleveringen tonen altijd de bediening.</string>
     <string name="settings_player_swap_channel_keys">Zender omhoog/omlaag omwisselen</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ en Omhoog gaan naar de vorige zender</string>
-    <string name="settings_help_player_swap_channel_keys">Normaal gaan CH+ en Omhoog naar de volgende zender en CH− en Omlaag naar de vorige. Zet dit aan om ze tijdens het kijken om te wisselen, op volledig scherm en in de minispeler. Bladerlijsten veranderen niet.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ en Omlaag gaan naar de vorige zender</string>
+    <string name="settings_help_player_swap_channel_keys">Normaal gaan CH+ en Omlaag naar de volgende zender en CH− en Omhoog naar de vorige. Zet dit aan om ze tijdens het kijken om te wisselen, op volledig scherm en in de minispeler. Bladerlijsten veranderen niet.</string>
     <string name="settings_player_number_keys_tune">Cijfertoetsen kiezen zenders</string>
     <string name="settings_player_number_keys_tune_description">Een zendernummer typen in de livespeler</string>
     <string name="settings_help_player_number_keys_tune">Typ een zendernummer op de afstandsbediening in de livespeler op volledig scherm om naar die zender te gaan. Zet dit uit om de cijfertoetsen vrij te houden voor je snelkoppelingen. Een nummer typen vraagt ook dat Zendernummers aan staat in de instellingen voor live-tv.</string>

@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Ce que fait un appui court sur OK dans le lecteur plein écran</string>
     <string name="settings_help_player_short_ok">Un appui court sur OK dans le lecteur plein écran affiche les commandes. Choisissez Liste des chaînes ou Guide pour ouvrir plutôt cela sur les chaînes en direct ; toute autre touche que le lecteur n’utilise pas affiche toujours les commandes. Les films et les épisodes affichent toujours les commandes.</string>
     <string name="settings_player_swap_channel_keys">Inverser chaîne haut/bas</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ et Haut passent à la chaîne précédente</string>
-    <string name="settings_help_player_swap_channel_keys">Normalement, CH+ et Haut passent à la chaîne suivante, CH− et Bas à la précédente. Activez cette option pour les inverser pendant le visionnage, en plein écran et dans le mini-lecteur. Les listes de navigation ne changent pas.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ et Bas passent à la chaîne précédente</string>
+    <string name="settings_help_player_swap_channel_keys">Normalement, CH+ et Bas passent à la chaîne suivante, CH− et Haut à la précédente. Activez cette option pour les inverser pendant le visionnage, en plein écran et dans le mini-lecteur. Les listes de navigation ne changent pas.</string>
     <string name="settings_player_number_keys_tune">Les chiffres changent de chaîne</string>
     <string name="settings_player_number_keys_tune_description">Saisir un numéro de chaîne dans le lecteur en direct</string>
     <string name="settings_help_player_number_keys_tune">Tapez un numéro de chaîne sur la télécommande dans le lecteur en direct en plein écran pour aller à cette chaîne. Désactivez cette option pour laisser les touches numériques à vos raccourcis de télécommande. La saisie d’un numéro demande aussi Numéros des chaînes activé dans les réglages TV en direct.</string>

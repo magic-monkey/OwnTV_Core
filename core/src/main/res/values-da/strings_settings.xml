@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Hvad et kort tryk på OK gør i afspilleren i fuld skærm</string>
     <string name="settings_help_player_short_ok">Et kort tryk på OK i afspilleren i fuld skærm viser betjeningen. Vælg Kanalliste eller Guide for i stedet at åbne den på livekanaler; enhver anden knap, afspilleren ikke bruger, viser stadig betjeningen. Film og afsnit viser altid betjeningen.</string>
     <string name="settings_player_swap_channel_keys">Byt kanal op/ned</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ og Op går til forrige kanal</string>
-    <string name="settings_help_player_swap_channel_keys">Normalt går CH+ og Op til næste kanal og CH− og Ned til forrige. Slå dette til for at bytte dem om, mens du ser, i fuld skærm og i miniafspilleren. Lister, du browser i, ændres ikke.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ og Ned går til forrige kanal</string>
+    <string name="settings_help_player_swap_channel_keys">Normalt går CH+ og Ned til næste kanal og CH− og Op til forrige. Slå dette til for at bytte dem om, mens du ser, i fuld skærm og i miniafspilleren. Lister, du browser i, ændres ikke.</string>
     <string name="settings_player_number_keys_tune">Taltaster skifter kanal</string>
     <string name="settings_player_number_keys_tune_description">Indtast et kanalnummer i liveafspilleren</string>
     <string name="settings_help_player_number_keys_tune">Indtast et kanalnummer på fjernbetjeningen i liveafspilleren i fuld skærm for at springe til den kanal. Slå dette fra for at holde taltasterne fri til dine fjernbetjeningsgenveje. Indtastning kræver også, at Kanalnumre er slået til i indstillingerne for Live-tv.</string>

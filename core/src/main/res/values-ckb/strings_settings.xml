@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">دابگرتنی کورتی OK لە لێدەری شاشەی تەواودا چی دەکات</string>
     <string name="settings_help_player_short_ok">دابگرتنی کورتی OK لە لێدەری شاشەی تەواودا کۆنتڕۆڵەکان پیشان دەدات. لیستی کەناڵ یان ڕێنما هەڵبژێرە بۆ ئەوەی لەجیاتی ئەوە لەسەر کەناڵە ڕاستەوخۆکان بکرێتەوە؛ هەر دوگمەیەکی تر کە لێدەر بەکاری نەهێنێت هێشتا کۆنتڕۆڵەکان پیشان دەدات. فیلم و ئەڵقەکان هەمیشە کۆنتڕۆڵەکان پیشان دەدەن.</string>
     <string name="settings_player_swap_channel_keys">گۆڕینی سەرەوە/خوارەوەی کەناڵ</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ و Up دەچنە کەناڵی پێشوو</string>
-    <string name="settings_help_player_swap_channel_keys">بە شێوەی ئاسایی CH+ و D-pad Up دەچنە کەناڵی دواتر و CH− و Down بۆ کەناڵی پێشوو. کراوەی بکە بۆ گۆڕینیان لە کاتی سەیرکردندا، لە شاشەی تەواو و مینی-لێدەردا. لیستەکانی گەڕان کاریان لێ ناکرێت.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ و Down دەچنە کەناڵی پێشوو</string>
+    <string name="settings_help_player_swap_channel_keys">بە شێوەی ئاسایی CH+ و D-pad Down دەچنە کەناڵی دواتر و CH− و Up بۆ کەناڵی پێشوو. کراوەی بکە بۆ گۆڕینیان لە کاتی سەیرکردندا، لە شاشەی تەواو و مینی-لێدەردا. لیستەکانی گەڕان کاریان لێ ناکرێت.</string>
     <string name="settings_player_number_keys_tune">دوگمەی ژمارەکان کەناڵ دەگۆڕن</string>
     <string name="settings_player_number_keys_tune_description">لە لێدەری ڕاستەوخۆدا ژمارەی کەناڵ بنووسە</string>
     <string name="settings_help_player_number_keys_tune">لە لێدەری ڕاستەوخۆی شاشەی تەواودا ژمارەی کەناڵ لەسەر ڕیمۆت بنووسە بۆ بازدان بۆ ئەو کەناڵە. بیکوژێنەوە بۆ ئەوەی دوگمەی ژمارەکان بۆ کورتەبڕەکانی ڕیمۆتەکەت بەتاڵ بمێنن. نووسینی ژمارە هەروەها پێویستی بە کراوەبوونی ژمارەی کەناڵەکان هەیە لە ڕێکخستنەکانی تیڤیی ڕاستەوخۆ.</string>

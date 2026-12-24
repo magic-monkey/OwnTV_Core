@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Что делает короткое нажатие OK в полноэкранном плеере</string>
     <string name="settings_help_player_short_ok">Короткое нажатие OK в полноэкранном плеере показывает элементы управления. Выберите «Список каналов» или «Телегид», чтобы на каналах прямого эфира открывалось это; любая другая кнопка, которую плеер не использует, по-прежнему показывает элементы управления. Фильмы и серии всегда показывают элементы управления.</string>
     <string name="settings_player_swap_channel_keys">Поменять канал вверх/вниз</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ и Вверх переключают на предыдущий канал</string>
-    <string name="settings_help_player_swap_channel_keys">Обычно CH+ и Вверх переключают на следующий канал, а CH− и Вниз — на предыдущий. Включите, чтобы поменять их местами при просмотре, на весь экран и в мини-плеере. Списки при просмотре каталога не меняются.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ и Вниз переключают на предыдущий канал</string>
+    <string name="settings_help_player_swap_channel_keys">Обычно CH+ и Вниз переключают на следующий канал, а CH− и Вверх — на предыдущий. Включите, чтобы поменять их местами при просмотре, на весь экран и в мини-плеере. Списки при просмотре каталога не меняются.</string>
     <string name="settings_player_number_keys_tune">Цифры переключают каналы</string>
     <string name="settings_player_number_keys_tune_description">Ввод номера канала в плеере прямого эфира</string>
     <string name="settings_help_player_number_keys_tune">Введите номер канала на пульте в полноэкранном плеере прямого эфира, чтобы перейти на этот канал. Выключите, чтобы оставить цифровые кнопки для команд пульта. Для ввода номера также нужно включить «Номера каналов» в настройках прямого эфира.</string>

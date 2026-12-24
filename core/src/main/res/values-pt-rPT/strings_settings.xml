@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">O que um toque curto em OK faz no leitor em ecrã inteiro</string>
     <string name="settings_help_player_short_ok">Um toque curto em OK no leitor em ecrã inteiro mostra os controlos. Escolha Lista de canais ou Guia para abrir isso nos canais em direto; qualquer outro botão que o leitor não use continua a mostrar os controlos. Filmes e episódios mostram sempre os controlos.</string>
     <string name="settings_player_swap_channel_keys">Inverter canal acima/abaixo</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ e Cima vão para o canal anterior</string>
-    <string name="settings_help_player_swap_channel_keys">Normalmente CH+ e Cima vão para o canal seguinte, e CH− e Baixo para o anterior. Ative para os inverter enquanto vê, em ecrã inteiro e no minileitor. As listas de navegação não mudam.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ e Baixo vão para o canal anterior</string>
+    <string name="settings_help_player_swap_channel_keys">Normalmente CH+ e Baixo vão para o canal seguinte, e CH− e Cima para o anterior. Ative para os inverter enquanto vê, em ecrã inteiro e no minileitor. As listas de navegação não mudam.</string>
     <string name="settings_player_number_keys_tune">Números mudam de canal</string>
     <string name="settings_player_number_keys_tune_description">Escrever um número de canal no leitor em direto</string>
     <string name="settings_help_player_number_keys_tune">Escreva um número de canal no comando no leitor em direto em ecrã inteiro para ir para esse canal. Desative para deixar os botões numéricos livres para os seus atalhos do comando. Escrever um número também exige Números dos canais ativado nas definições de TV em direto.</string>

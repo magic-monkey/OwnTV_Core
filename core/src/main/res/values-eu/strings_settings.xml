@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">OK labur batek pantaila osoko erreproduzigailuan egiten duena</string>
     <string name="settings_help_player_short_ok">Pantaila osoko erreproduzigailuan OK labur batek kontrolak erakusten ditu. Aukeratu Kanal-zerrenda edo Gida zuzeneko kanaletan hori irekitzeko; erreproduzigailuak erabiltzen ez duen beste edozein botoik kontrolak erakusten jarraitzen du. Filmek eta atalek beti erakusten dituzte kontrolak.</string>
     <string name="settings_player_swap_channel_keys">Trukatu kanala gora/behera</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ eta Gora aurreko kanalera doaz</string>
-    <string name="settings_help_player_swap_channel_keys">Normalean CH+ eta Gora hurrengo kanalera doaz, eta CH− eta Behera aurrekora. Aktibatu ikusten ari zarela trukatzeko, pantaila osoan eta mini erreproduzigailuan. Arakatze-zerrendak ez dira aldatzen.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ eta Behera aurreko kanalera doaz</string>
+    <string name="settings_help_player_swap_channel_keys">Normalean CH+ eta Behera hurrengo kanalera doaz, eta CH− eta Gora aurrekora. Aktibatu ikusten ari zarela trukatzeko, pantaila osoan eta mini erreproduzigailuan. Arakatze-zerrendak ez dira aldatzen.</string>
     <string name="settings_player_number_keys_tune">Zenbaki-teklek kanala aldatzen dute</string>
     <string name="settings_player_number_keys_tune_description">Idatzi kanal-zenbaki bat zuzeneko erreproduzigailuan</string>
     <string name="settings_help_player_number_keys_tune">Idatzi kanal-zenbaki bat urrutiko agintean pantaila osoko zuzeneko erreproduzigailuan kanal horretara joateko. Desaktibatu zenbaki-botoiak urrutiko aginteko lasterbideetarako libre uzteko. Zenbaki bat idazteko, Kanal-zenbakiak ere aktibatuta egon behar du Zuzeneko telebistaren ezarpenetan.</string>

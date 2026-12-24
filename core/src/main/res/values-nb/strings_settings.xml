@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Hva et kort trykk på OK gjør i spilleren i fullskjerm</string>
     <string name="settings_help_player_short_ok">Et kort trykk på OK i spilleren i fullskjerm viser kontrollene. Velg Kanalliste eller Guide for å åpne den i stedet på direktekanaler; alle andre knapper spilleren ikke bruker, viser fortsatt kontrollene. Filmer og episoder viser alltid kontrollene.</string>
     <string name="settings_player_swap_channel_keys">Bytt kanal opp/ned</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ og Opp går til forrige kanal</string>
-    <string name="settings_help_player_swap_channel_keys">Vanligvis går CH+ og Opp til neste kanal og CH− og Ned til forrige. Slå på for å bytte dem mens du ser, i fullskjerm og i minispilleren. Lister du blar i, endres ikke.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ og Ned går til forrige kanal</string>
+    <string name="settings_help_player_swap_channel_keys">Vanligvis går CH+ og Ned til neste kanal og CH− og Opp til forrige. Slå på for å bytte dem mens du ser, i fullskjerm og i minispilleren. Lister du blar i, endres ikke.</string>
     <string name="settings_player_number_keys_tune">Talltaster bytter kanal</string>
     <string name="settings_player_number_keys_tune_description">Skriv et kanalnummer i direktespilleren</string>
     <string name="settings_help_player_number_keys_tune">Skriv et kanalnummer på fjernkontrollen i direktespilleren i fullskjerm for å hoppe til den kanalen. Slå av for å holde talltastene frie til fjernkontrollsnarveiene dine. Å skrive et nummer krever også at Kanalnumre er på i innstillingene for Direkte-TV.</string>

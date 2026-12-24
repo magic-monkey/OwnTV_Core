@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Co udělá krátké stisknutí OK v přehrávači na celé obrazovce</string>
     <string name="settings_help_player_short_ok">Krátké stisknutí OK v přehrávači na celé obrazovce zobrazí ovládací prvky. Zvolte Seznam kanálů nebo Průvodce a u živých kanálů se otevře to místo nich; jakékoli jiné tlačítko, které přehrávač nepoužívá, ovládací prvky dál zobrazí. Filmy a epizody vždy zobrazí ovládací prvky.</string>
     <string name="settings_player_swap_channel_keys">Prohodit kanál nahoru/dolů</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ a Nahoru přejdou na předchozí kanál</string>
-    <string name="settings_help_player_swap_channel_keys">Obvykle CH+ a Nahoru přejdou na další kanál a CH− a Dolů na předchozí. Zapněte, chcete-li je při sledování prohodit, na celé obrazovce i v mini přehrávači. Seznamy při procházení se nemění.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ a Dolů přejdou na předchozí kanál</string>
+    <string name="settings_help_player_swap_channel_keys">Obvykle CH+ a Dolů přejdou na další kanál a CH− a Nahoru na předchozí. Zapněte, chcete-li je při sledování prohodit, na celé obrazovce i v mini přehrávači. Seznamy při procházení se nemění.</string>
     <string name="settings_player_number_keys_tune">Číslice přepínají kanály</string>
     <string name="settings_player_number_keys_tune_description">Zadat číslo kanálu v živém přehrávači</string>
     <string name="settings_help_player_number_keys_tune">Zadejte číslo kanálu na ovladači v živém přehrávači na celé obrazovce a přejdete na tento kanál. Vypněte, chcete-li číselná tlačítka nechat pro zkratky ovladače. Zadání čísla také vyžaduje zapnutá Čísla kanálů v nastavení Živého vysílání.</string>

@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">ഫുൾ-സ്ക്രീൻ പ്ലെയറിൽ OK ചെറുതായി അമർത്തിയാൽ സംഭവിക്കുന്നത്</string>
     <string name="settings_help_player_short_ok">ഫുൾ-സ്ക്രീൻ പ്ലെയറിൽ OK ചെറുതായി അമർത്തിയാൽ നിയന്ത്രണങ്ങൾ കാണിക്കും. തത്സമയ ചാനലുകളിൽ പകരം അത് തുറക്കാൻ ചാനൽ ലിസ്റ്റ് അല്ലെങ്കിൽ ഗൈഡ് തിരഞ്ഞെടുക്കുക; പ്ലെയർ ഉപയോഗിക്കാത്ത മറ്റേത് ബട്ടണും ഇപ്പോഴും നിയന്ത്രണങ്ങൾ കാണിക്കും. സിനിമകളും എപ്പിസോഡുകളും എപ്പോഴും നിയന്ത്രണങ്ങൾ കാണിക്കും.</string>
     <string name="settings_player_swap_channel_keys">ചാനൽ മുകളിലേക്ക്/താഴേക്ക് മാറ്റുക</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ ഉം മുകളിലേക്കും മുമ്പത്തെ ചാനലിലേക്ക് പോകും</string>
-    <string name="settings_help_player_swap_channel_keys">സാധാരണ CH+ ഉം D-pad മുകളിലേക്കും അടുത്ത ചാനലിലേക്കും CH− ഉം താഴേക്കും മുമ്പത്തേതിലേക്കും പോകും. കാണുമ്പോൾ, ഫുൾ സ്ക്രീനിലും മിനി പ്ലെയറിലും ഇവ പരസ്പരം മാറ്റാൻ ഇത് ഓണാക്കുക. ബ്രൗസ് ലിസ്റ്റുകളെ ബാധിക്കില്ല.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ ഉം താഴേക്കും മുമ്പത്തെ ചാനലിലേക്ക് പോകും</string>
+    <string name="settings_help_player_swap_channel_keys">സാധാരണ CH+ ഉം D-pad താഴേക്കും അടുത്ത ചാനലിലേക്കും CH− ഉം മുകളിലേക്കും മുമ്പത്തേതിലേക്കും പോകും. കാണുമ്പോൾ, ഫുൾ സ്ക്രീനിലും മിനി പ്ലെയറിലും ഇവ പരസ്പരം മാറ്റാൻ ഇത് ഓണാക്കുക. ബ്രൗസ് ലിസ്റ്റുകളെ ബാധിക്കില്ല.</string>
     <string name="settings_player_number_keys_tune">നമ്പർ കീകൾ ചാനൽ മാറ്റും</string>
     <string name="settings_player_number_keys_tune_description">തത്സമയ പ്ലെയറിൽ ചാനൽ നമ്പർ ടൈപ്പ് ചെയ്യുക</string>
     <string name="settings_help_player_number_keys_tune">ആ ചാനലിലേക്ക് പോകാൻ ഫുൾ-സ്ക്രീൻ തത്സമയ പ്ലെയറിൽ റിമോട്ടിൽ ചാനൽ നമ്പർ ടൈപ്പ് ചെയ്യുക. നമ്പർ ബട്ടണുകൾ നിങ്ങളുടെ റിമോട്ട് കുറുക്കുവഴികൾക്കായി ഒഴിച്ചിടാൻ ഇത് ഓഫാക്കുക. നമ്പർ ടൈപ്പ് ചെയ്യാൻ തത്സമയ ടിവി ക്രമീകരണങ്ങളിൽ ചാനൽ നമ്പറുകളും ഓണായിരിക്കണം.</string>

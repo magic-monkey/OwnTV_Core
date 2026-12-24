@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">ফুল-স্ক্রিন প্লেয়ারে OK ছোট করে চাপলে কী হয়</string>
     <string name="settings_help_player_short_ok">ফুল-স্ক্রিন প্লেয়ারে OK ছোট করে চাপলে নিয়ন্ত্রণ দেখায়। লাইভ চ্যানেলে এর বদলে সেটি খুলতে চ্যানেল তালিকা বা গাইড বেছে নিন; প্লেয়ার যে বোতাম ব্যবহার করে না, সেটি এখনও নিয়ন্ত্রণ দেখায়। সিনেমা ও পর্বে সবসময় নিয়ন্ত্রণ দেখায়।</string>
     <string name="settings_player_swap_channel_keys">চ্যানেল উপর/নিচ অদলবদল</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ ও উপর আগের চ্যানেলে যায়</string>
-    <string name="settings_help_player_swap_channel_keys">সাধারণত CH+ ও D-pad উপর পরের চ্যানেলে, আর CH− ও নিচ আগের চ্যানেলে যায়। দেখার সময়, ফুল স্ক্রিনে ও মিনি প্লেয়ারে এগুলো অদলবদল করতে এটি চালু করুন। ব্রাউজ তালিকায় প্রভাব পড়ে না।</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ ও নিচ আগের চ্যানেলে যায়</string>
+    <string name="settings_help_player_swap_channel_keys">সাধারণত CH+ ও D-pad নিচ পরের চ্যানেলে, আর CH− ও উপর আগের চ্যানেলে যায়। দেখার সময়, ফুল স্ক্রিনে ও মিনি প্লেয়ারে এগুলো অদলবদল করতে এটি চালু করুন। ব্রাউজ তালিকায় প্রভাব পড়ে না।</string>
     <string name="settings_player_number_keys_tune">নম্বর বোতাম চ্যানেল বদলায়</string>
     <string name="settings_player_number_keys_tune_description">লাইভ প্লেয়ারে চ্যানেল নম্বর টাইপ করুন</string>
     <string name="settings_help_player_number_keys_tune">সেই চ্যানেলে যেতে ফুল-স্ক্রিন লাইভ প্লেয়ারে রিমোট দিয়ে চ্যানেল নম্বর টাইপ করুন। নম্বর বোতাম আপনার রিমোট শর্টকাটের জন্য ফাঁকা রাখতে এটি বন্ধ করুন। নম্বর টাইপ করতে লাইভ টিভি সেটিংসে চ্যানেল নম্বরও চালু থাকতে হবে।</string>

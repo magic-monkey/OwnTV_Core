@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Mit tesz egy rövid OK a teljes képernyős lejátszóban</string>
     <string name="settings_help_player_short_ok">Egy rövid OK a teljes képernyős lejátszóban megjeleníti a vezérlőket. Válassza a Csatornalista vagy a Műsor lehetőséget, hogy élő csatornákon inkább azt nyissa meg; minden más gomb, amelyet a lejátszó nem használ, továbbra is a vezérlőket jeleníti meg. Filmeknél és epizódoknál mindig a vezérlők jelennek meg.</string>
     <string name="settings_player_swap_channel_keys">Csatorna fel/le felcserélése</string>
-    <string name="settings_player_swap_channel_keys_description">A CH+ és a Fel az előző csatornára vált</string>
-    <string name="settings_help_player_swap_channel_keys">Általában a CH+ és a Fel a következő csatornára, a CH− és a Le az előzőre vált. Kapcsolja be, hogy nézés közben felcserélje őket, teljes képernyőn és a mini lejátszóban is. A böngészési listák nem változnak.</string>
+    <string name="settings_player_swap_channel_keys_description">A CH+ és a Le az előző csatornára vált</string>
+    <string name="settings_help_player_swap_channel_keys">Általában a CH+ és a Le a következő csatornára, a CH− és a Fel az előzőre vált. Kapcsolja be, hogy nézés közben felcserélje őket, teljes képernyőn és a mini lejátszóban is. A böngészési listák nem változnak.</string>
     <string name="settings_player_number_keys_tune">Számgombok csatornát váltanak</string>
     <string name="settings_player_number_keys_tune_description">Csatornaszám beírása az élő lejátszóban</string>
     <string name="settings_help_player_number_keys_tune">Írjon be egy csatornaszámot a távirányítón a teljes képernyős élő lejátszóban, és arra a csatornára ugrik. Kapcsolja ki, hogy a számgombok szabadon maradjanak a távirányító-gyorsbillentyűknek. A szám beírásához a Csatornaszámok beállításnak is bekapcsolva kell lennie az Élő TV beállításaiban.</string>

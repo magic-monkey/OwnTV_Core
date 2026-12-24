@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">O que um toque curto em OK faz no player em tela cheia</string>
     <string name="settings_help_player_short_ok">Um toque curto em OK no player em tela cheia mostra os controles. Escolha Lista de canais ou Guia para abrir isso nos canais ao vivo; qualquer outro botão que o player não usa continua mostrando os controles. Filmes e episódios sempre mostram os controles.</string>
     <string name="settings_player_swap_channel_keys">Inverter canal acima/abaixo</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ e Cima vão para o canal anterior</string>
-    <string name="settings_help_player_swap_channel_keys">Normalmente CH+ e Cima vão para o próximo canal, e CH− e Baixo para o anterior. Ative para invertê-los enquanto assiste, em tela cheia e no miniplayer. As listas de navegação não mudam.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ e Baixo vão para o canal anterior</string>
+    <string name="settings_help_player_swap_channel_keys">Normalmente CH+ e Baixo vão para o próximo canal, e CH− e Cima para o anterior. Ative para invertê-los enquanto assiste, em tela cheia e no miniplayer. As listas de navegação não mudam.</string>
     <string name="settings_player_number_keys_tune">Números trocam de canal</string>
     <string name="settings_player_number_keys_tune_description">Digitar um número de canal no player ao vivo</string>
     <string name="settings_help_player_number_keys_tune">Digite um número de canal no controle remoto no player ao vivo em tela cheia para ir até esse canal. Desative para deixar os botões numéricos livres para seus atalhos do controle remoto. Digitar um número também exige Números dos canais ativado nas configurações de TV ao vivo.</string>

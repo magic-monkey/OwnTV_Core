@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Vad ett kort tryck på OK gör i spelaren i helskärm</string>
     <string name="settings_help_player_short_ok">Ett kort tryck på OK i spelaren i helskärm visar kontrollerna. Välj Kanallista eller Guide för att öppna den i stället på livekanaler; alla andra knappar som spelaren inte använder visar fortfarande kontrollerna. Filmer och avsnitt visar alltid kontrollerna.</string>
     <string name="settings_player_swap_channel_keys">Byt kanal upp/ned</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ och Upp går till föregående kanal</string>
-    <string name="settings_help_player_swap_channel_keys">Normalt går CH+ och Upp till nästa kanal och CH− och Ned till föregående. Slå på för att byta dem medan du tittar, i helskärm och i minispelaren. Listor du bläddrar i påverkas inte.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ och Ned går till föregående kanal</string>
+    <string name="settings_help_player_swap_channel_keys">Normalt går CH+ och Ned till nästa kanal och CH− och Upp till föregående. Slå på för att byta dem medan du tittar, i helskärm och i minispelaren. Listor du bläddrar i påverkas inte.</string>
     <string name="settings_player_number_keys_tune">Siffertangenter byter kanal</string>
     <string name="settings_player_number_keys_tune_description">Skriv ett kanalnummer i livespelaren</string>
     <string name="settings_help_player_number_keys_tune">Skriv ett kanalnummer på fjärrkontrollen i livespelaren i helskärm för att hoppa till den kanalen. Slå av för att hålla siffertangenterna fria för dina fjärrkontrollsgenvägar. Att skriva ett nummer kräver också att Kanalnummer är på i inställningarna för Live-tv.</string>

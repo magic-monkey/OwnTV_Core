@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Was ein kurzes Drücken von OK im Vollbild-Player bewirkt</string>
     <string name="settings_help_player_short_ok">Ein kurzes OK im Vollbild-Player blendet die Steuerung ein. Wählen Sie Senderliste oder Programmübersicht, um bei Live-Sendern stattdessen diese zu öffnen; jede andere Taste, die der Player nicht nutzt, blendet weiterhin die Steuerung ein. Filme und Episoden zeigen immer die Steuerung.</string>
     <string name="settings_player_swap_channel_keys">Sender hoch/runter tauschen</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ und Hoch wechseln zum vorherigen Sender</string>
-    <string name="settings_help_player_swap_channel_keys">Normalerweise wechseln CH+ und Steuerkreuz-Hoch zum nächsten Sender, CH− und Runter zum vorherigen. Schalten Sie dies ein, um beides beim Fernsehen zu tauschen, im Vollbild und im Mini-Player. Listen beim Stöbern sind nicht betroffen.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ und Runter wechseln zum vorherigen Sender</string>
+    <string name="settings_help_player_swap_channel_keys">Normalerweise wechseln CH+ und Steuerkreuz-Runter zum nächsten Sender, CH− und Hoch zum vorherigen. Schalten Sie dies ein, um beides beim Fernsehen zu tauschen, im Vollbild und im Mini-Player. Listen beim Stöbern sind nicht betroffen.</string>
     <string name="settings_player_number_keys_tune">Zifferntasten wählen Sender</string>
     <string name="settings_player_number_keys_tune_description">Eine Sendernummer im Live-Player eingeben</string>
     <string name="settings_help_player_number_keys_tune">Geben Sie im Live-Player im Vollbild eine Sendernummer auf der Fernbedienung ein, um zu diesem Sender zu springen. Schalten Sie dies aus, um die Zifferntasten für Ihre Fernbedienungs-Kurzbefehle freizuhalten. Für die Eingabe muss außerdem Sendernummern in den Live-TV-Einstellungen eingeschaltet sein.</string>

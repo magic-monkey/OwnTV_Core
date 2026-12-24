@@ -82,8 +82,8 @@
     <string name="settings_player_short_ok_description">Що робить коротке натискання OK в повноекранному плеєрі</string>
     <string name="settings_help_player_short_ok">Коротке натискання OK в повноекранному плеєрі показує елементи керування. Виберіть «Список каналів» або «Програма передач», щоб відкривати їх замість цього на каналах наживо; будь-яка інша кнопка, яку не використовує плеєр, і далі показує керування. Фільми й епізоди завжди показують керування.</string>
     <string name="settings_player_swap_channel_keys">Поміняти місцями канал угору/униз</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ і «Вгору» переходять до попереднього каналу</string>
-    <string name="settings_help_player_swap_channel_keys">Зазвичай CH+ і D-pad «Вгору» переходять до наступного каналу, а CH− і «Вниз» — до попереднього. Увімкніть, щоб поміняти їх місцями під час перегляду, на весь екран і в мініплеєрі. Перегляд списків це не стосується.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ і «Вниз» переходять до попереднього каналу</string>
+    <string name="settings_help_player_swap_channel_keys">Зазвичай CH+ і D-pad «Вниз» переходять до наступного каналу, а CH− і «Вгору» — до попереднього. Увімкніть, щоб поміняти їх місцями під час перегляду, на весь екран і в мініплеєрі. Перегляд списків це не стосується.</string>
     <string name="settings_player_number_keys_tune">Цифрові кнопки перемикають канали</string>
     <string name="settings_player_number_keys_tune_description">Вводьте номер каналу в плеєрі наживо</string>
     <string name="settings_help_player_number_keys_tune">Введіть номер каналу на пульті в повноекранному плеєрі наживо, щоб перейти до цього каналу. Вимкніть, щоб цифрові кнопки лишалися вільними для ваших швидких команд пульта. Для введення номера також має бути ввімкнено «Номери каналів» у налаштуваннях ТБ наживо.</string>

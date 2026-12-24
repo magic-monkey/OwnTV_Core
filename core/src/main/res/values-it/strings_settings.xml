@@ -78,8 +78,8 @@
     <string name="settings_player_short_ok_description">Cosa fa una pressione breve di OK nel lettore a schermo intero</string>
     <string name="settings_help_player_short_ok">Una pressione breve di OK nel lettore a schermo intero mostra i controlli. Scegli Elenco canali o Guida per aprire quello sui canali in diretta; qualsiasi altro tasto che il lettore non usa mostra comunque i controlli. Film ed episodi mostrano sempre i controlli.</string>
     <string name="settings_player_swap_channel_keys">Inverti canale su/giù</string>
-    <string name="settings_player_swap_channel_keys_description">CH+ e Su vanno al canale precedente</string>
-    <string name="settings_help_player_swap_channel_keys">Di solito CH+ e Su vanno al canale successivo, CH− e Giù al precedente. Attivalo per invertirli durante la visione, a schermo intero e nel mini player. Gli elenchi di navigazione non cambiano.</string>
+    <string name="settings_player_swap_channel_keys_description">CH+ e Giù vanno al canale precedente</string>
+    <string name="settings_help_player_swap_channel_keys">Di solito CH+ e Giù vanno al canale successivo, CH− e Su al precedente. Attivalo per invertirli durante la visione, a schermo intero e nel mini player. Gli elenchi di navigazione non cambiano.</string>
     <string name="settings_player_number_keys_tune">I numeri cambiano canale</string>
     <string name="settings_player_number_keys_tune_description">Digita un numero di canale nel lettore in diretta</string>
     <string name="settings_help_player_number_keys_tune">Digita un numero di canale sul telecomando nel lettore in diretta a schermo intero per passare a quel canale. Disattivalo per lasciare i tasti numerici liberi per le scorciatoie del telecomando. Per digitare un numero serve anche Numeri dei canali attivo nelle impostazioni TV in diretta.</string>
